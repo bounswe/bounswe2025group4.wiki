@@ -7,3 +7,4 @@
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/Gökberk-Yavuz)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
