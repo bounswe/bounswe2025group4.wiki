@@ -2,7 +2,7 @@
 
 Hello! It's Batuhan. As a computer engineering student at Boğaziçi University, I am currently engaged in exploring diverse fields to discern where my true passions and interests lie. I've worked on AI-driven projects and interned as a data scientist. I enjoy football, running, cycling, hiking, and photography.
 
-# Programming Languages
+# Skills
 
 * Python
 * Java
