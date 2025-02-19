@@ -27,6 +27,11 @@ Via
 
 
 # Agenda
+* Meet with the team
+* Get information about the course from members who have taken it before
+* Decide communication plan
+* Distribute the tasks among team members
+
 
 # Discussion Items
 
