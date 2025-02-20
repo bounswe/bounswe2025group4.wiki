@@ -1,7 +1,7 @@
 ## 👋 Welcome to our wiki page!
 
 ## 📄 Git Usage and Documentation
-- [Git Usage and Documentation]https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know
+- [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
 
 
 ## 👥 Team Members
