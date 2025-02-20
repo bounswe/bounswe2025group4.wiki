@@ -15,3 +15,4 @@
 
 
 ## 💻 Meeting Notes
+1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
