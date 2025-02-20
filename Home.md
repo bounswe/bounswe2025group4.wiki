@@ -13,4 +13,5 @@
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
 
-## 💻 Meeting Notes
+
+## 💻 Meeting Notes
