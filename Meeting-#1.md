@@ -56,7 +56,7 @@ Via
 | # | Action | Assigned To | Issue Links |
 |----|------|------------|------|
 | 1 | Create personal wiki pages | Everyone | - |
-| 2 | Organize the main wiki page | Sezer Çot | - |
+| 2 | Organize the main wiki page | Sezer Çot | [#14](https://github.com/bounswe/bounswe2025group4/issues/14) |
 | 3 | Take meeting notes and upload them to the wiki | Burak Tigin | [#7](https://github.com/bounswe/bounswe2025group4/issues/7)|
 | 4 | Create customized labels | Gökberk Yavuz | [#1](https://github.com/bounswe/bounswe2025group4/issues/1) |
 | 5 | Create issue templates | İsmail Tarık Erkan | [#11](https://github.com/bounswe/bounswe2025group4/issues/11) |
