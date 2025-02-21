@@ -15,4 +15,5 @@
 
 
 ## 💻 Meeting Notes
+0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
 1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
