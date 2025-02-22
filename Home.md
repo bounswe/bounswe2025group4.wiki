@@ -5,6 +5,7 @@
 
 
 ## 👥 Team Members
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-İsmail-Tarık-Erkan)
 - [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
