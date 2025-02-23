@@ -1,0 +1,16 @@
+# 👥 Team Members
+
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-İsmail-Tarık-Erkan)
+- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
+- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/Gökberk-Yavuz)
+- [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
+- [Ufuk Altunbulak](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak)
+
+# 💻 Meeting Notes
+0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
+1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
+2. [Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%232)
