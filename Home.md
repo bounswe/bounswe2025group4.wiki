@@ -13,6 +13,7 @@
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
+- [Ufuk Altunbulak](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak)
 
 
 ## 💻 Meeting Notes
