@@ -3,6 +3,8 @@
 ## 📄 Git Usage and Documentation
 - [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
 
+## 🗂️ Project Documents
+- [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
 
 ## 👥 Team Members
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
