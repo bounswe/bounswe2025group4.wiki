@@ -10,6 +10,9 @@
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak)
 
+# 🗂️ Project Documents
+- [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
+
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
 1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
