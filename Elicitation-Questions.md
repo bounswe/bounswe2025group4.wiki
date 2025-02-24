@@ -50,3 +50,28 @@ This page provides a comprehensive and organized list of elicitation questions d
 23. What kind of moderation will be needed for user-generated content (e.g., reviews, forum posts)?  
 24. How will the platform ensure that companies are truly "ethical"?  
 25. What kind of analytics and reporting features are needed to monitor the platform's performance?  
+
+## General Platform Questions
+26. What is the geographical scope of the platform (e.g., local, national, international)?  
+27. Will the platform support multiple languages?  
+28. What kind of user authentication and data privacy measures are needed?  
+29. How will the platform handle disputes or complaints from users?  
+30. Are there any integrations with other systems or platforms planned (e.g., LinkedIn, applicant tracking systems)?  
+31. What is the expected user base size, and how will the platform scale to accommodate growth?  
+32. What are the security requirements for protecting user data?  
+33. What is the expected availability of the platform (e.g., 99.9% uptime)?  
+34. Are there any specific usability requirements or standards to adhere to?  
+35. What are the performance benchmarks for the platform (e.g., page load times, search query times)?  
+36. What legal considerations need to be addressed for user-generated content?  
+37. How will the platform ensure compliance with relevant laws and regulations?  
+
+## Feature-Specific Questions
+
+### Resume Review and Feedback System
+38. How will mentors be matched with job seekers?  
+39. What kind of feedback mechanism will be in place (e.g., rating system, comments)?  
+40. Will there be a way to track revisions and improvements over time?  
+41. What qualifications or experience levels are required for mentors?  
+42. How will the platform vet or select mentors?  
+43. Will there be a training program for mentors?  
+
