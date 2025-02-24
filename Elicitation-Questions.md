@@ -5,12 +5,21 @@ This page provides a comprehensive and organized list of elicitation questions d
 ---
 
 ## Table of Contents
+
 - [Stakeholder-Specific Questions](#stakeholder-specific-questions)
   - [Job Seekers](#job-seekers)
   - [Ethical Companies](#ethical-companies)
   - [Mentors](#mentors)
   - [Employees](#employees)
   - [Platform Administrators](#platform-administrators)
+- [General Platform Questions](#general-platform-questions)
+- [Feature-Specific Questions](#feature-specific-questions)
+  - [Resume Review and Feedback System](#resume-review-and-feedback-system)
+  - [Job Search Filters Based on Ethical Work Policies](#job-search-filters-based-on-ethical-work-policies)
+  - [Networking Forum for Career Advice](#networking-forum-for-career-advice)
+- [Value Proposition Questions](#value-proposition-questions)
+- [Scope Boundary Questions](#scope-boundary-questions)
+- [Additional Questions](#additional-questions)
 
 ---
 
@@ -51,6 +60,8 @@ This page provides a comprehensive and organized list of elicitation questions d
 24. How will the platform ensure that companies are truly "ethical"?  
 25. What kind of analytics and reporting features are needed to monitor the platform's performance?  
 
+---
+
 ## General Platform Questions
 26. What is the geographical scope of the platform (e.g., local, national, international)?  
 27. Will the platform support multiple languages?  
@@ -65,6 +76,8 @@ This page provides a comprehensive and organized list of elicitation questions d
 36. What legal considerations need to be addressed for user-generated content?  
 37. How will the platform ensure compliance with relevant laws and regulations?  
 
+---
+
 ## Feature-Specific Questions
 
 ### Resume Review and Feedback System
@@ -75,3 +88,39 @@ This page provides a comprehensive and organized list of elicitation questions d
 42. How will the platform vet or select mentors?  
 43. Will there be a training program for mentors?  
 
+### Job Search Filters Based on Ethical Work Policies
+44. What specific ethical work policies will be used as filters (e.g., diversity and inclusion, environmental sustainability, fair wages)?  
+45. How will the platform verify that companies adhere to these policies?  
+46. Will job seekers be able to customize their filter preferences?  
+47. How will the platform define and verify a company's ethical standards?  
+48. Will there be a certification process or a set of criteria that companies must meet?  
+49. How will the platform handle companies that do not meet the ethical standards?  
+
+### Networking Forum for Career Advice
+50. What kind of forums or discussion boards will be available (e.g., by industry, by career level)?  
+51. How will the platform encourage participation and engagement in the forum?  
+52. Will there be any gamification elements, like badges or reputation points?  
+53. How will the platform moderate the forum to ensure constructive discussions?  
+
+---
+
+## Value Proposition Questions
+54. How will the platform educate users about fair employment practices?  
+55. What resources will be available for career growth (e.g., online courses, webinars)?  
+56. How will the platform measure its impact on fair employment and career growth?  
+
+---
+
+## Scope Boundary Questions
+57. Will the platform provide job placement services or just job listings?  
+58. Will the platform offer any guarantees or warranties regarding the jobs or companies listed?  
+59. Are there any features that are explicitly out of scope for the initial release?  
+
+---
+
+## Additional Questions
+60. What are the biggest challenges you foresee with this platform?  
+61. What would make this platform stand out from existing job listing sites?  
+62. Are there any specific success stories or use cases you have in mind?  
+63. How will the platform generate revenue (e.g., subscription fees from companies, fees from job seekers, advertising)?  
+64. Are there any partnerships or collaborations planned that could affect the platform's features?  
