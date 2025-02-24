@@ -12,6 +12,7 @@
 
 # 🗂️ Project Documents
 - [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
