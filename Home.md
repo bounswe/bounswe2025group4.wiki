@@ -5,6 +5,7 @@
 
 ## 🗂️ Project Documents
 - [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 
 ## 👥 Team Members
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
