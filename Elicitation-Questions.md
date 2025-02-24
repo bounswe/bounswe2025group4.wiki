@@ -1,0 +1,52 @@
+# Elicitation Questions
+
+This page provides a comprehensive and organized list of elicitation questions designed to gather detailed information for developing a job listing platform focused on fair employment and career growth. These questions are categorized for clarity, making it easy for stakeholders and team members to navigate and understand the needs, expectations, and constraints of the project.
+
+---
+
+## Table of Contents
+- [Stakeholder-Specific Questions](#stakeholder-specific-questions)
+  - [Job Seekers](#job-seekers)
+  - [Ethical Companies](#ethical-companies)
+  - [Mentors](#mentors)
+  - [Employees](#employees)
+  - [Platform Administrators](#platform-administrators)
+
+---
+
+## Stakeholder-Specific Questions
+
+### Job Seekers
+1. What are the most important features you look for in a job listing platform?  
+2. How do you currently search for jobs, and what frustrations do you encounter?  
+3. What kind of ethical work policies are important to you when considering a job?  
+4. How would you like to receive feedback on your resume?  
+5. What kind of career advice are you seeking, and how would you prefer to receive it?  
+6. Would you be willing to pay for premium features, like one-on-one mentoring sessions?  
+
+### Ethical Companies
+7. What makes your company "ethical," and how do you want to showcase that on the platform?  
+8. What information do you typically include in your job postings?  
+9. How do you currently attract candidates who value fair employment practices?  
+10. What kind of filters or categories would help candidates find your job postings more easily?  
+11. Are there any specific compliance or legal requirements you need the platform to address?  
+
+### Mentors
+12. What motivates you to help job seekers with their resumes and interview skills?  
+13. What kind of tools or features would make it easier for you to provide feedback on resumes?  
+14. How do you prefer to communicate with mentees (e.g., email, chat, video calls)?  
+15. Would you be interested in being compensated for your time, or is this purely voluntary?  
+16. What kind of support or resources would you need from the platform to be effective?  
+
+### Employees
+17. What kind of workplace experiences are you willing to share (e.g., company culture, work-life balance, management style)?  
+18. How would you like to share your experiences (e.g., anonymous reviews, forums, direct messages)?  
+19. What concerns do you have about sharing your experiences, and how can the platform address them?  
+20. Would you be interested in mentoring job seekers or just sharing experiences?  
+
+### Platform Administrators
+21. What are the primary goals of the platform (e.g., number of users, job placements, revenue)?  
+22. How will the platform be funded (e.g., subscription fees, advertising, commissions)?  
+23. What kind of moderation will be needed for user-generated content (e.g., reviews, forum posts)?  
+24. How will the platform ensure that companies are truly "ethical"?  
+25. What kind of analytics and reporting features are needed to monitor the platform's performance?  
