@@ -30,3 +30,10 @@ Below is the itemized list of functional and non-functional requirements for the
 * The platform shall include reporting and moderation tools to flag unethical job postings.
 * The system shall allow users to set job alerts for new opportunities matching their criteria.
 ### Non-Functional Requirements
+* The application shall be available for both web and mobile platforms.
+* The system shall implement secure data protection to protect user information.
+* The user interface shall be intuitive and accessible, providing a seamless experience across devices.
+* The application shall maintain consistent performance with minimal downtime.
+* The system shall be designed to accommodate an increasing number of users over time.
+* The system shall include comprehensive monitoring and logging capabilities to track performance, errors, and security events, with alerts for critical issues.
+* The system shall include robust backup and disaster recovery processes to ensure data integrity and rapid restoration in the event of failures.
