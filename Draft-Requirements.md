@@ -13,4 +13,20 @@ The platform includes job search filters based on ethical work policies, ensurin
 ## Draft Requirements
 Below is the itemized list of functional and non-functional requirements for the job listing platform. At this stage, they are not grouped or enumerated.
 ### Functional Requirements
+* The system shall allow users to create accounts and manage profiles.
+* The platform shall enable companies to register and verify their ethical employment practices.
+* Employers shall be able to post job listings with detailed descriptions.
+* Users shall be able to search for jobs with filters based on ethical work policies.
+* The platform shall provide a resume review system that allows users to upload and receive feedback.
+* Users shall be able to apply for jobs directly through the platform.
+* The system shall allow mentors to provide career guidance and interview preparation.
+* Employees shall be able to share anonymous or public workplace experiences.
+* The platform shall provide a networking forum for job seekers and industry professionals.
+* Users shall be able to bookmark and track job applications.
+* Employers shall be able to filter applicants based on skills, experience, and preferences.
+* Job seekers shall have the option to indicate salary expectations and work preferences.
+* The platform shall include a job listing expiration and auto-renewal system.
+* Users shall be able to rate and review companies based on work conditions.
+* The platform shall include reporting and moderation tools to flag unethical job postings.
+* The system shall allow users to set job alerts for new opportunities matching their criteria.
 ### Non-Functional Requirements
