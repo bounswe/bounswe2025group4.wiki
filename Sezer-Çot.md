@@ -1,1 +1,0 @@
-Sezer Çot
