@@ -46,7 +46,7 @@ Via
 | # | Action | Assigned To | Issue Links |
 |----|------|------------|------|
 | 1 | Create the draft requirements. | Enver, Burak, Ömer | - |
-| 2 | Create a list of elicitation questions | Gökberk, Mehmet, Tarık | [#20](https://github.com/bounswe/bounswe2025group4/issues/20) |
+| 2 | Create a list of elicitation questions | Gökberk, Mehmet, Tarık | [#28](https://github.com/bounswe/bounswe2025group4/issues/28) |
 | 3 | Prepare scenarios | Sezer, Yağız, Asaf | - |
 
 
