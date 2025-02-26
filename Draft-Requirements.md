@@ -1,39 +1,64 @@
-
-# Job Listing Platform - Draft Requirements Document
+# Job Listing Platform: Requirements Document
 
 ## Platform Summary
-The Job Listing Platform for Fair Employment and Career Growth is designed to connect job seekers with ethical companies that prioritize fair labor practices. The platform ensures transparency in employment opportunities by allowing companies to post job openings that align with ethical work policies.
+The **Job Listing Platform** is designed to connect job seekers with ethical companies that prioritize fair labor practices. It ensures transparency in employment opportunities by allowing companies to post job openings aligned with ethical work policies.
 
-To support career development, the platform provides a resume review and feedback system, enabling users to refine their applications with the help of experienced mentors. Additionally, users can access mentorship programs to improve their resume writing and interview skills, enhancing their chances of securing meaningful employment.
+To support career development, the platform provides a **resume review system** and **mentorship programs**, helping users refine applications, improve resume writing, and enhance interview skills.
 
-A networking forum for career advice allows job seekers and professionals to engage in discussions, share experiences, and seek guidance on career growth. Employees can also share workplace experiences, fostering a transparent and informed job-seeking environment.
+A **networking forum** allows job seekers and professionals to engage in discussions and share experiences. The system also includes **job search filters** based on ethical work policies, ensuring users can find opportunities that align with their values.
 
-The platform includes job search filters based on ethical work policies, ensuring that users can find opportunities that align with their values. By integrating these features, the platform empowers individuals to build their careers while promoting fair employment practices.
+By integrating these features, the platform empowers individuals to build their careers while promoting fair employment practices.
 
-## Draft Requirements
-Below is the itemized list of functional and non-functional requirements for the job listing platform. At this stage, they are not grouped or enumerated.
-### Functional Requirements
-* The system shall allow users to create accounts and manage profiles.
-* The platform shall enable companies to register and verify their ethical employment practices.
-* Employers shall be able to post job listings with detailed descriptions.
-* Users shall be able to search for jobs with filters based on ethical work policies.
-* The platform shall provide a resume review system that allows users to upload and receive feedback.
-* Users shall be able to apply for jobs directly through the platform.
-* The system shall allow mentors to provide career guidance and interview preparation.
-* Employees shall be able to share anonymous or public workplace experiences.
-* The platform shall provide a networking forum for job seekers and industry professionals.
-* Users shall be able to bookmark and track job applications.
-* Employers shall be able to filter applicants based on skills, experience, and preferences.
-* Job seekers shall have the option to indicate salary expectations and work preferences.
-* The platform shall include a job listing expiration and auto-renewal system.
-* Users shall be able to rate and review companies based on work conditions.
-* The platform shall include reporting and moderation tools to flag unethical job postings.
-* The system shall allow users to set job alerts for new opportunities matching their criteria.
-### Non-Functional Requirements
-* The application shall be available for both web and mobile platforms.
-* The system shall implement secure data protection to protect user information.
-* The user interface shall be intuitive and accessible, providing a seamless experience across devices.
-* The application shall maintain consistent performance with minimal downtime.
-* The system shall be designed to accommodate an increasing number of users over time.
-* The system shall include comprehensive monitoring and logging capabilities to track performance, errors, and security events, with alerts for critical issues.
-* The system shall include robust backup and disaster recovery processes to ensure data integrity and rapid restoration in the event of failures.
+---
+
+## Glossary
+- **User**: A job seeker using the platform to find job opportunities. 
+- **Employer**: A company or organization posting job listings. 
+- **System**: The job listing platform that facilitates job searching, posting, and mentorship services. 
+- **Mentor**: An experienced professional providing guidance on resume writing and interview skills. 
+- **Resume Review**: A feature allowing users to submit resumes and receive feedback. 
+- **Networking Forum**: A discussion space for job seekers and professionals to share experiences. 
+- **Ethical Work Policies**: Employment policies that ensure fair labor practices and worker rights. 
+
+---
+
+## 1. Functional Requirements
+
+### 1.1 User Requirements
+- **1.1.1** The user shall be able to create an account.
+- **1.1.2** The user shall be able to manage their profile.
+- **1.1.3** The user shall be able to search for job listings using filters based on ethical work policies.
+- **1.1.4** The user shall be able to apply for jobs through the system.
+- **1.1.5** The user shall be able to upload a resume for review.
+- **1.1.6** The user shall be able to receive feedback on uploaded resumes.
+- **1.1.7** The user shall be able to participate in mentorship programs.
+- **1.1.8** The user shall be able to share workplace experiences anonymously or publicly.
+- **1.1.9** The user shall be able to participate in networking discussions.
+- **1.1.10** The user shall be able to bookmark job listings.
+- **1.1.11** The user shall be able to track their job applications.
+- **1.1.12** The user shall be able to rate and review companies based on work conditions.
+- **1.1.13** The user shall be able to set job alerts for new opportunities matching their criteria.
+- **1.1.14** The user shall be able to indicate salary expectations and work preferences.
+
+### 1.2 System Requirements
+- **1.2.1** The system shall allow companies to register.
+- **1.2.2** The system shall verify companies' ethical employment practices. 
+- **1.2.3** The system shall allow employers to post job listings.
+- **1.2.4** The system shall allow employers to filter applicants based on skills, experience, and preferences.
+- **1.2.5** The system shall provide a resume review feature.
+- **1.2.6** The system shall allow mentors to provide career guidance.
+- **1.2.7** The system shall handle job listing expiration and auto-renewal.
+- **1.2.8** The system shall include reporting and moderation tools for flagging unethical job postings.
+
+---
+
+## 2. Non-Functional Requirements
+- **2.1** The system must be available for both web and mobile platforms.
+- **2.2** The system must implement secure data protection to protect user information. 
+- **2.3** The system should provide an intuitive and accessible user interface.
+- **2.4** The system must maintain consistent performance with minimal downtime.
+- **2.5** The system must be scalable to accommodate increasing users over time.
+- **2.6** The system should include monitoring and logging capabilities for performance tracking, error detection, and security events.
+- **2.7** The system must include backup and disaster recovery processes to ensure data integrity and restoration in case of failures.
+
+---
