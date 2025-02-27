@@ -53,12 +53,13 @@ By integrating these features, the platform empowers individuals to build their 
 ---
 
 ## 2. Non-Functional Requirements
-- **2.1** The system must be available for both web and mobile platforms.
-- **2.2** The system must implement secure data protection to protect user information. 
-- **2.3** The system should provide an intuitive and accessible user interface.
-- **2.4** The system must maintain consistent performance with minimal downtime.
-- **2.5** The system must be scalable to accommodate increasing users over time.
-- **2.6** The system should include monitoring and logging capabilities for performance tracking, error detection, and security events.
-- **2.7** The system must include backup and disaster recovery processes to ensure data integrity and restoration in case of failures.
+- **2.1** The system should be accessible via both web browsers and mobile device (Android), ensuring support for major browsers and latest versions of Android.
+- **2.2** The system should use secure communication protocols (HTTPS).
+- **2.3** The system should enforce strong authentication methods, such as password or multi-factor authentication.
+- **2.4** The system should provide an intuitive and accessible user interface.
+- **2.5** The system should maintain consistent performance with minimal downtime, providing acceptable response times for all user interactions.
+- **2.6** The system should be scalable to accommodate increasing users over time.
+- **2.7** The system should include monitoring and logging capabilities for performance tracking, error detection, and security events.
+- **2.8** The system should include backup and disaster recovery processes to ensure data integrity and restoration in case of failures.
 
 ---
