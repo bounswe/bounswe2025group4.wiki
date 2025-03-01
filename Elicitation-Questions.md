@@ -22,7 +22,7 @@ This page provides a comprehensive and organized list of elicitation questions d
 
 
 ## 1. User Roles and Authentication
-1. What are the different user roles in the system (e.g., job seekers, employers, mentors, employees sharing experiences, administrators)?
+1. What are the different user roles in the system and what permissions will each user role have? (e.g., job seekers, employers, mentors, employees sharing experiences, administrators)?
 2. What features will be available for user account management (e.g., profile creation, password reset, account deletion)?
 3. How will new users register and verify their accounts, especially for mentor roles?
 
@@ -31,10 +31,12 @@ This page provides a comprehensive and organized list of elicitation questions d
 2. Will job applications be submitted through the platform, or will users be directed to external sites?
    - 1.1. If applications are submitted through the platform, what information will be required (e.g., resume, cover letter, answers to specific questions)?
 3. Will employers be able to manage applications (e.g., view, sort, filter) and communicate with applicants through the platform?
+4. Will applicants be able to track their application status and get feedback from the employers?
 
 ## 3. Ethical Company Verification
 1. What criteria must a company meet to be considered "ethical" and allowed to post job openings on the platform?
 2. Is there a verification process for companies to ensure they meet the ethical standards over time? If so, please describe the process.
+3. Can users report companies for unethical practices? If so, how will these reports be handled?
 
 ## 4. Job Search and Filters
 1. What specific ethical work policies will be available as filters for job searches (e.g., diversity and inclusion, environmental sustainability, fair wages)?
@@ -63,6 +65,7 @@ This page provides a comprehensive and organized list of elicitation questions d
 
 ## 9. Data Privacy and Security
 1. Will users have control over what information is visible to employers or other users (e.g., privacy settings for profiles)?
+2. Will it be possible for users to comment anonymously on some sections in the app? (e.g., networking forum, workplace reviews)
 
 ## 10. Notifications and Communication
 1. What types of notifications will users receive and how they will receive? (e.g., new job postings, application status updates, messages from mentors / email, in-app notifications, SMS)?
