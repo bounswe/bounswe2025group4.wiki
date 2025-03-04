@@ -10,6 +10,7 @@
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak)
 - [Sezer Cot](https://github.com/bounswe/bounswe2025group4/wiki/Sezer-Cot)
+- [Battal Hazar](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR)
 
 
 # 🗂️ Project Documents
