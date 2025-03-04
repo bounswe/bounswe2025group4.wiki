@@ -1,5 +1,5 @@
 # About Me
-I’m a Computer Engineering student at Boğaziçi University. My academic and internship experiences revolve around data analytics, optimization, and smart manufacturing. I enjoy building data-driven solutions, from learning algorithms to operations research models.
+Hi. I am Battal, a 3rd year student at Boğaziçi University, computer engineering. I entered the school in 2019. At first, I was studying electrical and electronics engineering. In 2022, I decided that computer engineering was more suitable for me and changed my department. So far I'm happy with my decision. I work as an intern at IBtech.
 # Skills
 * Python
 * C/C++/C#
