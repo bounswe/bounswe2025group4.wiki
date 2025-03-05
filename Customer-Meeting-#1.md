@@ -29,6 +29,7 @@ Via
 - Clarification of platform features and requirements.
 
 # Discussion Items  
+- **Ethical Company Criteria**: Team will conduct a research to determine categories about being _ethical_.
 - **Forum Reporting System**: Users will be able to report inappropriate content.
 - **Salary Range in Job Listings**: Salary range will be optional.
 - **Job Applications**: Applications can include an external link (e.g., LinkedIn, company websites).
@@ -42,12 +43,6 @@ Via
 - **Multi-language Support**: Only English will be supported.
 - **Account Management**: Account deletion will be available. Password reset is optional.
 - **Non-Technical Requirements**: The team will define non-technical requirements.
-
-# Actions  
-
-| # | Action | Assigned To | Issue Links |
-|----|--------|------------|-------------|
-| 1  | Action | TBD | #IssueLink |
 
 # Elicitation Questions  
 This section contains elicitation questions alongside their generated answers based on the meeting discussion.
