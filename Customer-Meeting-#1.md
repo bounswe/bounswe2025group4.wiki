@@ -82,6 +82,7 @@ This section contains elicitation questions alongside their generated answers ba
 
 ## 5. Resume Review and Feedback
 1. How will resume reviews be handled?
+   - Any user can be a mentor. We can then give them some indicators about them being mentors based on their ratings.
    - Users select a mentor from a list.
    - Mentor ratings and activity will be visible.
 2. What type of feedback will be given?
