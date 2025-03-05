@@ -25,3 +25,4 @@
 1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
 2. [Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%232)
 3. [Meeting #3](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%233)
+4. [Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Meeting-%231)
