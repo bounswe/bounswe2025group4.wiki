@@ -15,6 +15,7 @@
 
 # 🗂️ Project Documents
 - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
+- [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 
