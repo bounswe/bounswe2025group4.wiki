@@ -78,4 +78,20 @@ A topic created by a user in the networking forum, allowing others to comment an
 
 ## 2. Non-Functional Requirements
 
+### 2.1 Performance Requirements
+- **2.1.1** The system shall support up to XXX concurrent users without performance degradation.
+- **2.1.2** The job search functionality shall return results within XX seconds.
+
+### 2.2 Security and Privacy
+- **2.2.1** Users shall be able to control the visibility of their personal information.
+- **2.2.2** Anonymous reviews shall not store personally identifiable information.
+
+### 2.3 Usability
+- **2.3.1** The platform shall be accessible on desktop and mobile devices.
+- **2.3.2** The user interface shall be designed following accessibility guidelines.
+- **2.3.3** Users shall be able to navigate the platform with minimal training.
+
+### 2.4 Compliance
+- **2.4.1** Ethical job postings shall comply with predefined ethical standards.
+
 ---
