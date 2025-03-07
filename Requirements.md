@@ -30,7 +30,17 @@ By integrating these features, the platform empowers individuals to build their 
 - **1.1.2.8** Employers shall be able to reject applications.
   - **1.1.2.8.1** Employers shall be able to provide optional feedback when rejecting an application.
 
-
+#### **1.1.5 Resume Review and Feedback**
+- **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
+- **1.1.5.2** Mentor profiles shall display their average rating, comments and the number of reviews they have provided.
+- **1.1.5.3** Mentors shall be able to choose how many people they want to mentor.
+- **1.1.5.4** Mentors shall be notified via in-app notifications when they receive a resume review request.
+- **1.1.5.5** Mentors shall be able to accept or decline resume review requests.
+- **1.1.5.6** Once a Mentor accepts a review request, a direct messaging channel shall be opened between the Mentor and Job Seeker for that specific review.
+- **1.1.5.7** The direct messaging channel shall remain open until the review process is completed or closed by either party.
+- **1.1.5.8** Users shall be able to see how many people a mentor is mentoring and their capacity on the Mentorship screen.
+- **1.1.5.9** Users shall be able to send a mentorship request to an available mentor they select on the Mentorship screen.
+- **1.1.5.10** Users shall be able to rate and comment on the mentor from whom they received mentorship services.
 
 #### **1.1.6 Networking Forum**
 - **1.1.6.1** Users shall be able to create discussion threads with predefined or custom tags.
@@ -44,6 +54,11 @@ By integrating these features, the platform empowers individuals to build their 
 - **1.1.7.2** Employees shall be able to post anonymous workplace reviews.
 - **1.1.7.3** Workplace reviews shall include written comments and ratings.
 - **1.1.7.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
+
+#### **1.1.11 User Profiles**
+- **1.1.11.1** Users shall have profiles and be able to add their past workplaces.
+- **1.1.11.2** Users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
+- **1.1.11.3** Users shall be able to earn badges based on their activity in the application. These badges shall be displayed on their profiles for everyone to see.
 ---
 
 ## 2. Non-Functional Requirements
