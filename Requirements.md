@@ -37,7 +37,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.2.1** Employers shall be able to create job posts by providing a title and description.
 - **1.1.2.2** Job posts shall include ethical policy compliance information, selected from a predefined list.
 - **1.1.2.3** Employers shall be required to provide contact information in job posts.
-- **1.1.2.4** Employers should be able to include a salary range in job posts.
+- **1.1.2.4** Employers shall be able to include a salary range in job posts.
 - **1.1.2.5** Employees shall be able to filter job searches based on ethical work policies.
 - **1.1.2.6** Employees shall be able to apply for job postings.
 - **1.1.2.7** Employers shall be able to approve applications.
