@@ -80,7 +80,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 ### **2.1 Performance Requirements**
 - **2.1.1** The system shall support up to XXX concurrent users without performance degradation.
 - **2.1.2** Job search results shall be retrieved within XX seconds under normal load conditions.
-- **2.1.3** The job applications, excluding those with external links, shall be processed and displayed within 3 seconds after submission.
+- **2.1.3** The job applications, excluding those with external links, shall be processed and displayed within XX seconds after submission.
 - **2.1.4** The networking forum shall handle up to XX new posts per hour without affecting system response time.
 - **2.1.5** Resume reviews and mentorship requests shall be processed within XX seconds after submission.
 
@@ -95,7 +95,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 
 ### **2.4 Quality**
 - #### **2.4.1 Availability**
-  - **2.4.1.1** The system shall maintain 99.9% uptime, with scheduled maintenance occurring during non-peak hours. 
+  - **2.4.1.1** The system shall maintain XX% uptime, with scheduled maintenance occurring during non-peak hours. 
 - #### **2.4.2 Maintainability**
   - **2.4.2.1** The system shall follow a modular architecture, allowing independent updates while minimizing downtime.
 - #### **2.4.3 Compatibility**
