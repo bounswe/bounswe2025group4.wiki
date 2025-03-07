@@ -12,6 +12,21 @@ By integrating these features, the platform empowers individuals to build their 
 ---
 
 ## Glossary
+- **User**: All individuals using the platform.
+- **Job Seeker**: An individual using the platform to search for job opportunities, apply to job postings, and engage in career development resources such as resume reviews and mentorship.
+- **Employer**: A company or individual responsible for posting job listings, reviewing applications, and interacting with job seekers through the platform.
+- **Ethical Work Policies**: A set of predefined principles that companies must comply with to post job listings on the platform. These may include fair wages, diversity and inclusion policies, employee well-being programs, and sustainability commitments.
+- **Job Posting**: A listing created by an employer that includes job details such as title, description, ethical policy compliance, salary range, and contact information.
+- **Application**: A submission made by a job seeker in response to a job posting, which can be accepted or rejected by an employer.
+- **Mentor**: A user who volunteers to provide resume feedback and career guidance to job seekers through the platform.
+- **Mentorship Request**: A request sent by a job seeker to a mentor seeking guidance, which can be accepted or declined by the mentor.
+- **Resume Review**: A process where mentors evaluate and provide feedback on job seekers’ resumes to improve their quality and effectiveness.
+- **Networking Forum**: A discussion space where users can create and engage in conversations about career-related topics using predefined or custom tags.
+- **Discussion Thread**
+A topic created by a user in the networking forum, allowing others to comment and share insights.
+- **Workplace Review**: A review submitted by an employee about their workplace, including ratings and written comments, which can be posted anonymously.
+- **Company Profile**: A public page for an employer, displaying job postings, ethical compliance details, and aggregated workplace ratings.
+- **User Profile**: A personalized space for users, displaying their activity history, past workplaces, mentorship status, and forum contributions.
 
 ---
 
