@@ -75,23 +75,38 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.11.2** Users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
 - **1.1.11.3** Users shall be able to earn badges based on their activity in the application. These badges shall be displayed on their profiles for everyone to see.
 ---
+## **2. Non-Functional Requirements**
 
-## 2. Non-Functional Requirements
-
-### 2.1 Performance Requirements
+### **2.1 Performance Requirements**
 - **2.1.1** The system shall support up to XXX concurrent users without performance degradation.
-- **2.1.2** The job search functionality shall return results within XX seconds.
+- **2.1.2** Job search results shall be retrieved within XX seconds under normal load conditions.
+- **2.1.3** The job applications, excluding those with external links, shall be processed and displayed within 3 seconds after submission.
+- **2.1.4** The networking forum shall handle up to XX new posts per hour without affecting system response time.
+- **2.1.5** Resume reviews and mentorship requests shall be processed within XX seconds after submission.
 
-### 2.2 Security and Privacy
-- **2.2.1** Users shall be able to control the visibility of their personal information.
-- **2.2.2** Anonymous reviews shall not store personally identifiable information.
+### **2.2 Security and Privacy**
+- **2.2.1** User data, including password, shall be encrypted in transit and at rest.
+- **2.2.2** The platform shall comply with GDPR and KVKK regulations for data protection and user privacy.
+- **2.2.3** The system shall log all security-related activities, including failed login attempts, account modifications, and reports of inappropriate content for auditing purposes.
 
-### 2.3 Usability
-- **2.3.1** The platform shall be accessible on desktop and mobile devices.
-- **2.3.2** The user interface shall be designed following accessibility guidelines.
-- **2.3.3** Users shall be able to navigate the platform with minimal training.
+### **2.3 Safety**
+- **2.3.1** All critical user data shall be securely backed up daily, with incremental backups every XX hours.
+- **2.3.2** The system shall implement failure recovery mechanism, ensuring service restoration within XX minutes in case of a crash.
 
-### 2.4 Compliance
-- **2.4.1** Ethical job postings shall comply with predefined ethical standards.
+### **2.4 Quality**
+- #### **2.4.1 Availability**
+  - **2.4.1.1** The system shall maintain 99.9% uptime, with scheduled maintenance occurring during non-peak hours. 
+- #### **2.4.2 Maintainability**
+  - **2.4.2.1** The system shall follow a modular architecture, allowing independent updates while minimizing downtime.
+- #### **2.4.3 Compatibility**
+  - **2.4.3.1** The platform shall be accessible on both mobile devices (Android) and desktop browsers (cross-browser compatibility).
+- #### **2.4.4 Reusability**
+  - **2.4.4.1** The software components shall be designed for reusability, ensuring efficient development of future features without code duplication.
+- #### **2.4.5 Robustness**
+  - **2.4.5.1** The system shall handle unexpected errors gracefully, ensuring that failures do not cause data loss or system crashes. Logging and exception handling mechanisms shall be implemented.
+- #### **2.4.6 Usability**
+  - **2.4.6.1** The user interface shall be designed following accessibility guidelines.
 
+### **2.5 Compliance**
+- **2.5.1** Ethical job postings shall comply with predefined ethical standards.
 ---
