@@ -151,5 +151,6 @@ Maria, a 23-year-old recent graduate, wants to find a job at a company that prio
       - ✅ (1.1.6.1) Users shall be able to create discussion threads with predefined or custom tags.  
       - ✅ (1.1.7.1) Employees shall be able to post workplace reviews.
 
----
+## Mock-up
+<img src="https://github.com/user-attachments/assets/8dd27907-5c04-43e8-899f-5630e742a219" width="600" height="auto" alt="image">
 
