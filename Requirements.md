@@ -47,7 +47,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.2.3** Registered users shall be able to list their past work experiences on their profile page.
 - **1.1.2.4** Registered users shall be able to edit their profile.
 - **1.1.2.5** Registered users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
-- **1.1.2.6** Users shall be able to earn badges based on their activity in the application. 
+- **1.1.2.6** Registered users shall be able to earn badges based on their activity in the application. 
   - **1.1.2.6.1** These badges shall be displayed on their profiles for everyone to see.
 
 
