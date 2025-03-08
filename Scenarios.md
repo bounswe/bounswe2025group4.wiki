@@ -32,7 +32,7 @@ Eren, who is actively searching for a job hears about a new Ethical Job Board & 
 
 ---
 
-### **Scenario 3: New Grad Seeking First Full-Time Job**
+# **Scenario 3: New Grad Seeking First Full-Time Job**
 
 #### **User Profile**
 - **Name:** Alex (22 years old)  
@@ -59,7 +59,7 @@ He clicks on the company profile, reads reviews from employees about their mento
 
 ---
 
-### **Scenario 4: Career Changer Moving into Tech**
+# **Scenario 4: Career Changer Moving into Tech**
 
 #### **User Profile**  
 - **Name:** Priya (30 years old)  
@@ -87,7 +87,7 @@ Priya clicks on the company profile and reads testimonials from other career cha
 
 ---
 
-### **Scenario 5: Experienced Professional Laid Off and Seeking a New Job**
+# **Scenario 5: Experienced Professional Laid Off and Seeking a New Job**
 
 #### **User Profile**  
 - **Name:** James (38 years old)  
@@ -111,6 +111,45 @@ He finds a job listing from **SecureData Corp** that matches his skills and expe
 - **Company Rating:** 9.5/10  
 
 James checks employee feedback on job stability and work culture before submitting his application.
+
+# Scenario 6: The Virtual Career Fair Participant
+
+**Intent:**  
+Maria, a 23-year-old recent graduate, wants to find a job at a company that prioritizes ethical work policies. She participates in a virtual career fair hosted on the platform to connect with employers, and network with professionals.
+
+## How the System Facilitates the User
+
+1. **Event Registration**  
+   Maria registers for the virtual career fair through the platform’s event management features, excited to explore opportunities with ethical employers.
+
+2. **Profile Preparation**  
+   Maria updates her user profile by adding her past internships and uploading her resume, ensuring her information is current and visible to potential employers.  
+   - **Covered Requirement:** ✅ (1.1.11.1) Users shall have profiles and be able to add their past workplaces.
+
+3. **Career Fair Participation**  
+   Maria filters job postings by ethical work policies and reviews job details, including ethical policy compliance information provided by employers.  
+   - **Covered Requirements:**  
+     - ✅ (1.1.2.5) Employees shall be able to filter job searches based on ethical work policies.  
+     - ✅ (1.1.2.2) Job posts shall include ethical policy compliance information, selected from a predefined list.
+
+4. **Job Applications**  
+   Maria applies to three job postings that align with her values, submitting her resume directly through the platform.  
+   - **Covered Requirement:** ✅ (1.1.2.6) Employees shall be able to apply for job postings.
+
+5. **Workplace Reviews**  
+   While researching companies, Maria reads workplace reviews on their profiles, noting average ratings to assess their cultures and reputations.  
+   - **Covered Requirement:** ✅ (1.1.7.4) The average rating calculated from workplace reviews shall be displayed on the company’s profile page.
+
+6. **Follow-up**  
+   Maria receives notifications about her application statuses. For her active participation in the career fair, she earns a badge.
+   - **Covered Requirements:**  
+     - ✅ (1.1.11.3) Users shall be able to earn badges based on their activity in the application. These badges shall be displayed on their profiles for everyone to see.
+
+7. **Success Story**  
+    After securing a job, Maria posts a celebratory thread in the forum, thanking the community, and leaves a positive workplace review about her new employer.  
+    - **Covered Requirements:**  
+      - ✅ (1.1.6.1) Users shall be able to create discussion threads with predefined or custom tags.  
+      - ✅ (1.1.7.1) Employees shall be able to post workplace reviews.
 
 ---
 
