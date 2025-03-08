@@ -14,6 +14,7 @@
 
 
 # 🗂️ Project Documents
+- [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Scenarios)
