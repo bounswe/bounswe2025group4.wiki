@@ -33,17 +33,35 @@ A topic created by a user in the networking forum, allowing others to comment an
 ## **1. Functional Requirements**
 ### **1.1 User Requirements**
 
-#### **1.1.2 Job Postings and Applications**
-- **1.1.2.1** Employers shall be able to create job posts by providing a title and description.
-- **1.1.2.2** Job posts shall include ethical policy compliance information, selected from a predefined list.
-- **1.1.2.3** Employers shall be required to provide contact information in job posts.
-- **1.1.2.4** Employers shall be able to include a salary range in job posts.
-- **1.1.2.5** Employees shall be able to filter job searches based on ethical work policies.
-- **1.1.2.6** Employees shall be able to apply for job postings.
-- **1.1.2.7** Employers shall be able to approve applications.
-  - **1.1.2.7.1** Employers shall be able to provide optional feedback when accepting an application.
-- **1.1.2.8** Employers shall be able to reject applications.
-  - **1.1.2.8.1** Employers shall be able to provide optional feedback when rejecting an application.
+#### **1.1.1 Registration and Login**
+- **1.1.1.1** Users shall be able to register the system by providing username and password.
+- **1.1.1.2** Registered users shall be able to log in to the system by providing username and password.
+- **1.1.1.3** Registered users shall be able to log out from the system.
+- **1.1.1.4** Registered users should be able to reset their passwords.
+- **1.1.1.5** Registered users shall be able to delete their accounts.
+
+
+#### **1.1.2 User Profiles**
+- **1.1.2.1** Registered users shall have a profile page.
+- **1.1.2.2** Registered users should be able to put a profile picture.
+- **1.1.2.3** Registered users shall be able to list their past work experiences on their profile page.
+- **1.1.2.4** Registered users shall be able to edit their profile.
+- **1.1.2.5** Registered users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
+- **1.1.2.6** Users shall be able to earn badges based on their activity in the application. 
+  - **1.1.2.6.1** These badges shall be displayed on their profiles for everyone to see.
+
+
+#### **1.1.3 Job Postings and Applications**
+- **1.1.3.1** Employers shall be able to create job posts by providing a title and description.
+- **1.1.3.2** Job posts shall include ethical policy compliance information, selected from a predefined list.
+- **1.1.3.3** Employers shall be required to provide contact information in job posts.
+- **1.1.3.4** Employers shall be able to include a salary range in job posts.
+- **1.1.3.5** Employees shall be able to filter job searches based on ethical work policies.
+- **1.1.3.6** Employees shall be able to apply for job postings.
+- **1.1.3.7** Employers shall be able to approve applications.
+  - **1.1.3.7.1** Employers shall be able to provide optional feedback when accepting an application.
+- **1.1.3.8** Employers shall be able to reject applications.
+  - **1.1.3.8.1** Employers shall be able to provide optional feedback when rejecting an application.
 
 #### **1.1.5 Resume Review and Feedback**
 - **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
@@ -70,10 +88,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.7.3** Workplace reviews shall include written comments and ratings.
 - **1.1.7.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
 
-#### **1.1.11 User Profiles**
-- **1.1.11.1** Users shall have profiles and be able to add their past workplaces.
-- **1.1.11.2** Users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
-- **1.1.11.3** Users shall be able to earn badges based on their activity in the application. These badges shall be displayed on their profiles for everyone to see.
+
 ---
 ## **2. Non-Functional Requirements**
 
