@@ -88,7 +88,32 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.7.3** Workplace reviews shall include written comments and ratings.
 - **1.1.7.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
 
+### **1.2 System Requirements**
 
+#### **1.2.1 Authentication and Security**
+- **1.2.1.1** The system shall encrypt all user credentials using a secure hashing.
+- **1.2.1.2** The system shall enforce secure password reset mechanisms.
+- **1.2.1.3** The system shall implement role-based access control for different user types.
+- **1.2.1.4** The system shall provide an account deletion process that removes user data in compliance with GDPR/KVKK.
+
+#### **1.2.2 Job Posting & Application**
+- **1.2.2.1** The system shall provide a structured database for storing job postings.
+- **1.2.2.2** The system shall support filtering job searches based on ethical work policies.
+- **1.2.2.3** The system shall enforce that only registered employers can create job postings.
+- **1.2.2.4** The system shall be able to redirect users securely to external job application links (if provided by the employer).
+- **1.2.2.5** The system shall store application statuses (Pending, Approved, Rejected).
+- **1.2.2.6** The system shall allow employers to provide optional feedback on applications.
+
+#### **1.2.3 Resume Review & Mentorship**
+- **1.2.3.1** The system shall log mentor ratings and comments for future reference.
+- **1.2.3.2** The system shall provide a direct messaging channel between mentors and users for resume reviews.
+
+#### **1.2.4 Notification System**
+- **1.2.4.1** The system shall generate in-app notifications for mentorship requests, job applications, and forum interactions.
+
+#### **1.2.5 Forum Management**
+- **1.2.5.1** The system shall provide moderation tools for managing forum content.
+- **1.2.5.2** The system shall log and queue reported content for administrative review.
 ---
 ## **2. Non-Functional Requirements**
 
