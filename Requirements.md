@@ -63,6 +63,12 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.3.8** Employers shall be able to reject applications.
   - **1.1.3.8.1** Employers shall be able to provide optional feedback when rejecting an application.
 
+#### **1.1.4 Workplace Experiences**
+- **1.1.4.1** Employees shall be able to post workplace reviews.
+- **1.1.4.2** Employees shall be able to post anonymous workplace reviews.
+- **1.1.4.3** Workplace reviews shall include written comments and ratings.
+- **1.1.4.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
+
 #### **1.1.5 Resume Review and Feedback**
 - **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
 - **1.1.5.2** Mentor profiles shall display their average rating, comments and the number of reviews they have provided.
@@ -81,12 +87,6 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.6.3** Users shall be able to edit their own content in the forum.
 - **1.1.6.4** Users shall be able to delete their own content in the forum.
 - **1.1.6.5** Users shall be able to report inappropriate content in the forum.
-
-#### **1.1.7 Workplace Experiences**
-- **1.1.7.1** Employees shall be able to post workplace reviews.
-- **1.1.7.2** Employees shall be able to post anonymous workplace reviews.
-- **1.1.7.3** Workplace reviews shall include written comments and ratings.
-- **1.1.7.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
 
 ### **1.2 System Requirements**
 
@@ -146,7 +146,4 @@ A topic created by a user in the networking forum, allowing others to comment an
   - **2.4.5.1** The system shall handle unexpected errors gracefully, ensuring that failures do not cause data loss or system crashes. Logging and exception handling mechanisms shall be implemented.
 - #### **2.4.6 Usability**
   - **2.4.6.1** The user interface shall be designed following accessibility guidelines.
-
-### **2.5 Compliance**
-- **2.5.1** Ethical job postings shall comply with predefined ethical standards.
 ---
