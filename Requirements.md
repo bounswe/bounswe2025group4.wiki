@@ -118,11 +118,11 @@ A topic created by a user in the networking forum, allowing others to comment an
 ## **2. Non-Functional Requirements**
 
 ### **2.1 Performance Requirements**
-- **2.1.1** The system shall support up to XXX concurrent users without performance degradation.
-- **2.1.2** Job search results shall be retrieved within XX seconds under normal load conditions.
-- **2.1.3** The job applications, excluding those with external links, shall be processed and displayed within XX seconds after submission.
-- **2.1.4** The networking forum shall handle up to XX new posts per hour without affecting system response time.
-- **2.1.5** Resume reviews and mentorship requests shall be processed within XX seconds after submission.
+- **2.1.1** The system shall support up to 500 concurrent users without performance degradation.
+- **2.1.2** Job search results shall be retrieved within 3 seconds under normal load conditions.
+- **2.1.3** The job applications, excluding those with external links, shall be processed and displayed within 3 seconds after submission.
+- **2.1.4** The networking forum shall handle up to 50 new posts per hour without affecting system response time.
+- **2.1.5** Resume reviews and mentorship requests shall be processed within 3 seconds after submission.
 
 ### **2.2 Security and Privacy**
 - **2.2.1** User data, including password, shall be encrypted in transit and at rest.
@@ -130,12 +130,12 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **2.2.3** The system shall log all security-related activities, including failed login attempts, account modifications, and reports of inappropriate content for auditing purposes.
 
 ### **2.3 Safety**
-- **2.3.1** All critical user data shall be securely backed up daily, with incremental backups every XX hours.
-- **2.3.2** The system shall implement failure recovery mechanism, ensuring service restoration within XX minutes in case of a crash.
+- **2.3.1** All critical user data shall be securely backed up daily, with incremental backups every 6 hours.
+- **2.3.2** The system shall implement failure recovery mechanism, ensuring service restoration within 15 minutes in case of a crash.
 
 ### **2.4 Quality**
 - #### **2.4.1 Availability**
-  - **2.4.1.1** The system shall maintain XX% uptime, with scheduled maintenance occurring during non-peak hours. 
+  - **2.4.1.1** The system shall maintain 99% uptime, with scheduled maintenance occurring during non-peak hours. 
 - #### **2.4.2 Maintainability**
   - **2.4.2.1** The system shall follow a modular architecture, allowing independent updates while minimizing downtime.
 - #### **2.4.3 Compatibility**
