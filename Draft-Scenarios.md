@@ -151,24 +151,29 @@ Maria, a 23-year-old recent graduate, wants to find a job at a company that prio
       - ✅ (1.1.6.1) Users shall be able to create discussion threads with predefined or custom tags.  
       - ✅ (1.1.7.1) Employees shall be able to post workplace reviews.
 
-## ✅ [Scenario] Ethical Recruiter Finding Mission-Driven Talent  
+# **Scenario 7: Ethical Recruiter Finding Mission-Driven Talent**  
 
-### 📌 User Profile  
+#### **User Profile**  
 - **Name:** Elif (35 years old)  
 - **Background:** Recruitment Manager at GreenFuture Tech, a company committed to sustainability and ethical hiring.  
 - **Goal:** Find candidates aligned with the company's ethical values.  
 
-### 🎯 Narrative  
-Elif is struggling to find software engineers who share **GreenFuture Tech’s** commitment to sustainability. She joins the **Ethical Job Board & Resume Mentorship Platform** and posts a **Full-Stack Developer** job listing, highlighting the company’s ethical policies.  
+#### **Narrative**  
+Elif is struggling to find software engineers who share **GreenFuture Tech’s** commitment to sustainability. She joins the **Ethical Job Board & Resume Mentorship** platform and posts a **Full-Stack Developer** job listing, highlighting the company’s ethical policies.  
 
-To refine her search, she filters candidates by:  
-✅ **Tags:** Sustainability, Fair Wages  
-✅ **Experience Level:** Mid-level  
-✅ **Location:** Remote  
+To refine her search, she filters candidates using the platform’s search tools:  
 
-She finds **Eren**, a developer with open-source experience in **solar panel analytics**. Noticing he recently received **resume mentorship**, she’s impressed by his commitment to growth.  
+- **"Tags"** = Sustainability, Fair Wages  
+- **"Experience Level"** = Mid-level  
+- **"Location"** = Remote  
 
-Elif sends Eren a **direct message**, inviting him to a virtual career fair for an informal chat. After the event, he **applies for the job**, and Elif **reviews his application**, providing positive feedback before scheduling an interview.  
+A candidate named **Eren** catches her attention:  
+
+- **Experience:** Backend developer with open-source contributions to **solar panel data analytics**  
+- **Recent Activity:** Received **resume mentorship**, improving his application quality  
+
+Impressed by his background, Elif sends Eren a **direct message**, inviting him to a **virtual career fair** for an informal chat. After the event, he **applies for the job**, and Elif **reviews his application**, providing positive feedback before scheduling an interview.  
+
 
 ---
 
