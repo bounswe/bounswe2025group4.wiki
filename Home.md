@@ -9,6 +9,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
+-[Scenario ‐ Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
 
 ## 👥 Team Members
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
