@@ -19,6 +19,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
+- [Scenario ‐ Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
 
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
