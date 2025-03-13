@@ -59,5 +59,5 @@
 | #  | Action                                                 | Assigned To                                                  | Issue Links                                         |
 |----|--------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------|
 | 1  | Write scenario and create sub-issues for contributions | *Scenario main issue* to be opened by **İsmail Tarık Erkan** | Scenario Issue (Main) → sub-issues by each member   |
-| 2  | Complete Use Case Diagram by Saturday                  | *Use Case Diagram Team*; main issue by **Battal**           | Use Case Diagram Issue (Main) → sub-issues          |
+| 2  | Complete Use Case Diagram by Saturday                  | *Use Case Diagram Team*; main issue by **Battal**           | [42](https://github.com/bounswe/bounswe2025group4/issues/42)        |
 | 3  | Complete Class Diagram by Saturday                     | *Class Diagram Team*; main issue by **Asaf**                | Class Diagram Issue (Main) → sub-issues            |
