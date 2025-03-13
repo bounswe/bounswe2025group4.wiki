@@ -67,7 +67,7 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.4.1** Employees shall be able to post workplace reviews.
 - **1.1.4.2** Employees shall be able to post anonymous workplace reviews.
 - **1.1.4.3** Workplace reviews shall include written comments and ratings.
-- **1.1.4.4** The average rating calculated from workplace reviews shall be displayed on the company's profile page.
+- **1.1.4.4** Comments and the average rating calculated from workplace reviews shall be displayed on the company's profile page.
 
 #### **1.1.5 Resume Review and Feedback**
 - **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
