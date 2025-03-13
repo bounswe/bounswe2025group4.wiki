@@ -151,6 +151,34 @@ Maria, a 23-year-old recent graduate, wants to find a job at a company that prio
       - ✅ (1.1.6.1) Users shall be able to create discussion threads with predefined or custom tags.  
       - ✅ (1.1.7.1) Employees shall be able to post workplace reviews.
 
+## ✅ [Scenario] Ethical Recruiter Finding Mission-Driven Talent  
+
+### 📌 User Profile  
+- **Name:** Elif (35 years old)  
+- **Background:** Recruitment Manager at GreenFuture Tech, a company committed to sustainability and ethical hiring.  
+- **Goal:** Find candidates aligned with the company's ethical values.  
+
+### 🎯 Narrative  
+Elif is struggling to find software engineers who share **GreenFuture Tech’s** commitment to sustainability. She joins the **Ethical Job Board & Resume Mentorship Platform** and posts a **Full-Stack Developer** job listing, highlighting the company’s ethical policies.  
+
+To refine her search, she filters candidates by:  
+✅ **Tags:** Sustainability, Fair Wages  
+✅ **Experience Level:** Mid-level  
+✅ **Location:** Remote  
+
+She finds **Eren**, a developer with open-source experience in **solar panel analytics**. Noticing he recently received **resume mentorship**, she’s impressed by his commitment to growth.  
+
+Elif sends Eren a **direct message**, inviting him to a virtual career fair for an informal chat. After the event, he **applies for the job**, and Elif **reviews his application**, providing positive feedback before scheduling an interview.  
+
+---
+
+### ✅ Covered Functional Requirements  
+- [x] **Employers can post jobs with ethical values** (1.1.3.1, 1.1.3.2)  
+- [x] **Employers can filter candidates** (1.1.3.5)  
+- [x] **Mentorship impact is visible on user profiles** (1.1.5.4)  
+- [x] **Employers can directly engage candidates** (1.1.6.1)  
+- [x] **Employers can review and approve applications with feedback** (1.1.3.7.1)  
+
 ## Mock-up
 <img src="https://github.com/user-attachments/assets/8dd27907-5c04-43e8-899f-5630e742a219" width="600" height="auto" alt="image">
 
