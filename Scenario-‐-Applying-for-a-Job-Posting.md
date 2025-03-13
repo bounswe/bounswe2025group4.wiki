@@ -28,3 +28,5 @@ Alice wants to successfully apply for a job listing that aligns with ethical wor
 ## **6. Requirements Covered**
 - **1.1.3.5** Employees shall be able to filter job searches based on ethical work policies.
 - **1.1.3.6** Employees shall be able to apply for job postings.
+
+## **7. Mockups**
