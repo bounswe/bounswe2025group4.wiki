@@ -1,5 +1,6 @@
-# 👥 Team Members
+# [Home](https://github.com/bounswe/bounswe2025group4/wiki)
 
+# 👥 Team Members
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-İsmail-Tarık-Erkan)
 - [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
@@ -11,7 +12,6 @@
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak)
 - [Sezer Cot](https://github.com/bounswe/bounswe2025group4/wiki/Sezer-Cot)
 - [Battal Hazar](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR)
-
 
 # 🗂️ Project Documents
 - [Use Case Diagrams Drafts](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
@@ -35,3 +35,6 @@
 3. [Meeting #3](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%233)
 4. [Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Meeting-%231)
 5. [Meeting #4](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%234)
+
+# 📄 Research Documents
+- [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
