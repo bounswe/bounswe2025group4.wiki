@@ -14,6 +14,7 @@
 
 
 # 🗂️ Project Documents
+- [Use Case Diagrams Drafts](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
 - [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
@@ -25,6 +26,7 @@
   1. [Scenario ‐ Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
   2. [Scenario ‐ Posting an Anonymous Workplace Review](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Posting-an-Anonymous-Workplace-Review)
 </details>
+
 
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
