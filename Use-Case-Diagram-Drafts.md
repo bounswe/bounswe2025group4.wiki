@@ -6,3 +6,8 @@
 | Draft by Gökberk Yavuz |
 |:--:| 
 |<img src="https://github.com/user-attachments/assets/19a27573-1b4c-463b-a010-a4c7250d3f31" width="1000" height="auto" alt="image">|
+
+
+| Draft by Burak Tigin|
+|:--:| 
+|<img src="https://github.com/user-attachments/assets/f8dab53a-629e-44af-8adb-acb7bbccb899" width="1000" height="auto" alt="image">|
