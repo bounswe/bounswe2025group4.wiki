@@ -15,10 +15,11 @@ Michael wants to submit an anonymous workplace review for BrightTech that highli
 
 ## **5. Main Flow (Steps of Interaction)**
 1. He navigates to BrightTech’s company profile page.
-2. He selects "Write a Review."
-3. He provides ratings and detailed comments.
-4. He chooses to post anonymously.
-5. He submits the review.
+2. He clicks on the "more options" button on the top-right of the company page.
+3. He selects "Write a Review."
+4. He provides ratings and detailed comments.
+5. He chooses to post anonymously.
+6. He submits the review.
 
 ## **6. Requirements Covered**
 - **1.1.4.1** Workplace review posting
@@ -27,3 +28,4 @@ Michael wants to submit an anonymous workplace review for BrightTech that highli
 - **1.1.4.4** Displaying reviews on company profiles
 
 ## **7. Mockups**
+![anon_review_mockup](https://github.com/user-attachments/assets/e5551d42-1468-4607-b452-1a6525a16a0f)
