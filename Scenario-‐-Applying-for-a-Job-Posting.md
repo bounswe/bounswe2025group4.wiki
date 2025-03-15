@@ -18,12 +18,11 @@ Alice wants to successfully apply for a job listing that aligns with ethical wor
 1. Alice navigates to the **Job Search** page.
 2. She applies **filters** to search for job postings that comply with **ethical work policies**.
 3. The system displays relevant **job listings**.
-4. Alice selects a **job post** to view details.
+4. Alice selects a **job post** to apply.
 5. Alice clicks the **"Apply"** button.
-6. The system prompts her to either **upload a resume**. 
+6. The system prompts her to **upload a resume**. 
 7. Alice submits the application.
 8. The system confirms that the application has been submitted successfully.
-9. The employer receives a **notification** about the new application.
 
 ## **6. Requirements Covered**
 - **1.1.3.5** Employees shall be able to filter job searches based on ethical work policies.
