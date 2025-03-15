@@ -9,7 +9,16 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
-- [Scenario ‐ Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
+
+- <details>
+  <summary>Scenarios</summary>
+
+  1. [Scenario ‐ Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
+  2. [Scenario ‐ Posting an Anonymous Workplace Review](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Posting-an-Anonymous-Workplace-Review)
+  3. [Scenario - Registration and Profile Creation](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Registration-and-Profile-Creation)
+  4. [Scenario - Finding a Job by Filters and Application Process](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Finding-a-Job-by-Filters-and-Application-Process)
+  5. [Scenario ‐ Requesting a Mentor for Resume Review](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Requesting-a-Mentor-for-Resume-Review)
+</details>
 
 ## 👥 Team Members
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
