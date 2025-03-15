@@ -29,3 +29,7 @@ Alice wants to successfully apply for a job listing that aligns with ethical wor
 - **1.1.3.6** Employees shall be able to apply for job postings.
 
 ## **7. Mockups**
+<img src="https://github.com/user-attachments/assets/25465ab2-df01-4011-b84d-cd7837fc4843" width="600" height="auto" alt="image">
+
+
+
