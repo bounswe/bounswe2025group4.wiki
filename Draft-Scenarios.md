@@ -151,6 +151,9 @@ Maria, a 23-year-old recent graduate, wants to find a job at a company that prio
       - ✅ (1.1.6.1) Users shall be able to create discussion threads with predefined or custom tags.  
       - ✅ (1.1.7.1) Employees shall be able to post workplace reviews.
 
+## Mock-up
+<img src="https://github.com/user-attachments/assets/8dd27907-5c04-43e8-899f-5630e742a219" width="600" height="auto" alt="image">
+
 # **Scenario 7: Ethical Recruiter Finding Mission-Driven Talent**  
 
 #### **User Profile**  
@@ -183,7 +186,4 @@ Impressed by his background, Elif sends Eren a **direct message**, inviting him 
 - [x] **Mentorship impact is visible on user profiles** (1.1.5.4)  
 - [x] **Employers can directly engage candidates** (1.1.6.1)  
 - [x] **Employers can review and approve applications with feedback** (1.1.3.7.1)  
-
-## Mock-up
-<img src="https://github.com/user-attachments/assets/8dd27907-5c04-43e8-899f-5630e742a219" width="600" height="auto" alt="image">
 
