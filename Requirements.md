@@ -13,6 +13,7 @@ By integrating these features, the platform empowers individuals to build their 
 
 ## Glossary
 - **User**: All individuals using the platform.
+- **Guest User**: An individual visiting the platform without any registration.
 - **Job Seeker**: An individual using the platform to search for job opportunities, apply to job postings, and engage in career development resources such as resume reviews and mentorship.
 - **Employer**: A company or individual responsible for posting job listings, reviewing applications, and interacting with job seekers through the platform.
 - **Ethical Work Policies**: A set of predefined principles that companies must comply with to post job listings on the platform. These may include fair wages, diversity and inclusion policies, employee well-being programs, and sustainability commitments.
