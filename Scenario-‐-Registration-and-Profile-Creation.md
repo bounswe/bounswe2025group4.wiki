@@ -26,12 +26,12 @@ Sarah wants to successfully register on the platform, create her profile, and up
 8. She saves the changes, and her profile is successfully updated.
 
 ## 6. Requirements Covered
-1.1.1.1 Users shall be able to register the system by providing username and password.
-1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
-1.1.1.3 Registered users shall be able to log out from the system.
-1.1.2.1 Registered users shall have a profile page.
-1.1.2.2 Registered users should be able to put a profile picture.
-1.1.2.3 Registered users shall be able to list their past work experiences on their profile page.
-1.1.2.4 Registered users shall be able to edit their profile.
+- **1.1.1.1** Users shall be able to register the system by providing username and password.
+- **1.1.1.2** Registered users shall be able to log in to the system by providing username and password.
+- **1.1.1.3** Registered users shall be able to log out from the system.
+- **1.1.2.1** Registered users shall have a profile page.
+- **1.1.2.2** Registered users should be able to put a profile picture.
+- **1.1.2.3** Registered users shall be able to list their past work experiences on their profile page.
+- **1.1.2.4** Registered users shall be able to edit their profile.
 
 ## 7. Mockups
