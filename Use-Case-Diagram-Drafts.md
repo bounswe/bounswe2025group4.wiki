@@ -10,4 +10,5 @@
 
 | Draft by Burak Tigin|
 |:--:| 
-|<img src="https://github.com/user-attachments/assets/f8dab53a-629e-44af-8adb-acb7bbccb899" width="1000" height="auto" alt="image">|
+|<img src="https://github.com/user-attachments/assets/fe755081-4262-44d3-bc97-348e44627676" width="1000" height="auto" alt="image">|
+
