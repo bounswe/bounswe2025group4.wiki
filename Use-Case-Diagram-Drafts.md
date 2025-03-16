@@ -12,3 +12,7 @@
 |:--:| 
 |<img src="https://github.com/user-attachments/assets/fe755081-4262-44d3-bc97-348e44627676" width="1000" height="auto" alt="image">|
 
+| Draft by Yağız Kaan Aydoğdu|
+|:--:|
+|<img src="https://github.com/user-attachments/assets/d10f0e9d-fb1d-402d-a54d-ae5f54eb22ee" width="1000" height="auto" alt="image">|
+
