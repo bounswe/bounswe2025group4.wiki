@@ -35,17 +35,18 @@ A topic created by a user in the networking forum, allowing others to comment an
 ### **1.1 User Requirements**
 
 #### **1.1.1 Registration and Login**
-- **1.1.1.1** Users shall be able to register the system by providing username and password.
-- **1.1.1.2** Registered users shall be able to log in to the system by providing username and password.
-- **1.1.1.3** Registered users shall be able to log out from the system.
-- **1.1.1.4** Registered users should be able to reset their passwords.
-- **1.1.1.5** Registered users shall be able to delete their accounts.
+- **1.1.1.1** Guest users shall be able to register the system by providing username, email address, and password.
+- **1.1.1.2** Guest users shall verify their email address via confirmation email in the last step of the registration process.
+- **1.1.1.3** Registered users shall be able to log in to the system by providing username and password.
+- **1.1.1.4** Registered users shall be able to log out from the system.
+- **1.1.1.5** Registered users should be able to reset their passwords via their verified email address.
+- **1.1.1.6** Registered users shall be able to delete their accounts.
 
 
 #### **1.1.2 User Profiles**
-- **1.1.2.1** Registered users shall have a profile page.
-- **1.1.2.2** Registered users should be able to put a profile picture.
-- **1.1.2.3** Registered users shall be able to list their past work experiences on their profile page.
+- **1.1.2.1** Registered users shall be able to create their user profiles by providing personal details, including a biography, profile picture, education history, professional skills, interests, and past work experiences.
+- **1.1.2.2** Registered users should be able to put/add a profile picture.
+- **1.1.2.3** Registered users shall be able to list/update their past work experiences on their profile page.
 - **1.1.2.4** Registered users shall be able to edit their profile.
 - **1.1.2.5** Registered users’ profiles shall include an indicator showing the number of messages they have posted in the forum.
 - **1.1.2.6** Registered users shall be able to earn badges based on their activity in the application. 
