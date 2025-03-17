@@ -5,19 +5,19 @@ Registration and Profile Creation
 ## 2. Persona/Story
 - Name: Ayliz Karakoç
 - Age: 25
-- Background: Sarah is a recent graduate with a degree in Environmental Engineering. She is passionate about sustainability and ethical employment practices. She is actively looking for job opportunities in companies that prioritize fair labor conditions and corporate social responsibility.
-Story: Sarah discovers the Ethical Job Board platform through a friend and decides to sign up. She wants to create a complete profile showcasing her past experiences and interests in ethical employment opportunities.
+- Background: Ayliz is a recent graduate with a degree in Environmental Engineering. She is passionate about sustainability and ethical employment practices. She is actively looking for job opportunities in companies that prioritize fair labor conditions and corporate social responsibility.
+Story: Ayliz discovers the Ethical Job Board platform through a friend and decides to sign up. She wants to create a complete profile showcasing her past experiences and interests in ethical employment opportunities.
 
 ## 3. Goal
-Sarah wants to successfully register on the platform, create her profile, and upload her past work experiences to attract potential employers.
+Ayliz wants to successfully register on the platform, create her profile, and upload her past work experiences to attract potential employers.
 
 ## 4. Preconditions
 - The platform is accessible and running.
-- Sarah has a valid **email address**.
-- Sarah agrees to the platform’s **terms and conditions**.
+- Ayliz has a valid **email address**.
+- Ayliz agrees to the platform’s **terms and conditions**.
 
 ## 5. Main Flow (Steps of Interaction)
-1. Sarah navigates to the platform’s homepage and clicks on the Sign Up button.
+1. Ayliz navigates to the platform’s homepage and clicks on the Sign Up button.
 2. She fills out the registration form, providing a username, email address, and a secure password.
 3. She receives an email confirmation and clicks on the verification link to activate her account.
 4. After verification, she logs in with her credentials.
