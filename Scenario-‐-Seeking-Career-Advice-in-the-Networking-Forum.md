@@ -29,3 +29,5 @@ Sarah wants career guidance from professionals experienced in ethical industries
 - **1.1.6.2** Users shall be able to comment on discussion threads.
 ## **7. Mockups**
 
+
+<img src="https://github.com/user-attachments/assets/d9379e2e-6964-47a5-9f49-32b48a3aa17a" width="500">
