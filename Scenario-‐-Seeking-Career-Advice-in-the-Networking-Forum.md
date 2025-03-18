@@ -20,7 +20,7 @@ Sarah wants career guidance from professionals experienced in ethical industries
 ## **5. Main Flow (Steps of Interaction)**
 1. Sarah navigates to the Networking Forum and clicks “Create a Discussion”
 2. She selects a tag (e.g., “Career Transition”) and writes her question.
-3. She submits her post, making it visible to the community.
+3. She submits her post.
 4. Other users comment with advice and resources.
 5. Sarah engages in discussion, asking follow-ups and thanking contributors.
 
