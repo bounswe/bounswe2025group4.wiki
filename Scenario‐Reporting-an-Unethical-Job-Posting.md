@@ -34,4 +34,4 @@ Deniz wants to report a job posting that misrepresents its ethical practices so 
 - **2.2.3** The system must maintain logs of all reported job postings for auditing and transparency.
 
 ## 6. Mockups
-![Mockup](https://github.com/user-attachments/assets/8237f8a1-fc99-4e8a-b739-f3e9fbb349f6)
+![Mockup]()
