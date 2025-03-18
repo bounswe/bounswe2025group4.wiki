@@ -28,7 +28,8 @@ Kübra wants to publish a job listing that clearly reflects GreenTech Solutions�
    - **Contact Information:**  She provides the required contact details.  
    - **Salary Range:**  Optionally, she includes a salary range for the position.
 4. **Publish:**  She clicks the “Publish” button. The system processes her job post and stores it in the structured job postings database.
-5. **Confirmation:**  The system confirms the successful creation of the job post and makes it visible to job seekers filtering searches based on ethical work policies.
+5. **Confirmation:**  The system confirms the successful creation of the job post and makes it visible to job seekers filtering searches based 
+on ethical work policies.
 
 ## 6. Requirements Covered
 - **1.1.3.1:** Employers shall be able to create job posts by providing a title and description.
@@ -37,3 +38,7 @@ Kübra wants to publish a job listing that clearly reflects GreenTech Solutions�
 - **1.1.3.4:** Employers shall be able to include a salary range in job posts.
 - **1.1.3.5:** Job seekers shall be able to filter job searches based on ethical work policies.
 - **1.2.2.1:** The system shall provide a structured database for storing job postings.
+
+## 7. Mockup
+![Mockup](https://github.com/user-attachments/assets/61a9c564-040d-47dc-b251-896167981ef3)
+
