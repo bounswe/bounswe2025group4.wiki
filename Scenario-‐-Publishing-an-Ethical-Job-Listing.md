@@ -14,7 +14,7 @@ Publishing an Ethical Job Listing
 Kübra wants to publish a job listing that clearly reflects GreenTech Solutions’ ethical work policies so that the listing attracts candidates who value ethical employment practices.
 
 ## 4. Preconditions
-- Kübra's company account is **registered** and **verified** as an Employer on the platform.
+- Kübra's company account is **registered** as an Employer on the platform.
 - GreenTech Solutions has been approved for posting job listings by complying with the Ethical Work Policies.
 - All job details (title, description, salary range, contact information, and ethical policy compliance information) are prepared.
 - The system is online and accessible via desktop or mobile browser.
