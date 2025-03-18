@@ -22,9 +22,9 @@ By integrating these features, the platform empowers individuals to build their 
 - **Mentor**: A user who volunteers to provide resume feedback and career guidance to job seekers through the platform.
 - **Mentorship Request**: A request sent by a job seeker to a mentor seeking guidance, which can be accepted or declined by the mentor.
 - **Resume Review**: A process where mentors evaluate and provide feedback on job seekers’ resumes to improve their quality and effectiveness.
+- **Mentorship Screen:** A dedicated interface within the platform displaying available mentors and enabling users to request mentorship.
 - **Networking Forum**: A discussion space where users can create and engage in conversations about career-related topics using predefined or custom tags.
-- **Discussion Thread**
-A topic created by a user in the networking forum, allowing others to comment and share insights.
+- **Discussion Thread**: A topic created by a user in the networking forum, allowing others to comment and share insights.
 - **Workplace Review**: A review submitted by an employee about their workplace, including ratings and written comments, which can be posted anonymously.
 - **Company Profile**: A public page for an employer, displaying job postings, ethical compliance details, and aggregated workplace ratings.
 - **User Profile**: A personalized space for users, displaying their activity history, past workplaces, mentorship status, and forum contributions.
@@ -72,16 +72,15 @@ A topic created by a user in the networking forum, allowing others to comment an
 - **1.1.4.4** Comments and the average rating calculated from workplace reviews shall be displayed on the company's profile page.
 
 #### **1.1.5 Resume Review and Feedback**
-- **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
-- **1.1.5.2** Mentor profiles shall display their average rating, comments and the number of reviews they have provided.
-- **1.1.5.3** Mentors shall be able to choose how many people they want to mentor.
-- **1.1.5.4** Mentors shall be notified via in-app notifications when they receive a resume review request.
-- **1.1.5.5** Mentors shall be able to accept or decline resume review requests.
-- **1.1.5.6** Once a Mentor accepts a review request, a direct messaging channel shall be opened between the Mentor and Job Seeker for that specific review.
-- **1.1.5.7** The direct messaging channel shall remain open until the review process is completed or closed by either party.
-- **1.1.5.8** Users shall be able to see how many people a mentor is mentoring and their capacity on the Mentorship screen.
-- **1.1.5.9** Users shall be able to send a mentorship request to an available mentor they select on the Mentorship screen.
-- **1.1.5.10** Users shall be able to rate and comment on the mentor from whom they received mentorship services.
+- **1.1.5.1** Mentor profiles shall display their average rating, comments and the number of reviews they have provided.
+- **1.1.5.2** Mentors shall be able to choose how many people they want to mentor.
+- **1.1.5.3** Mentors shall be notified via in-app notifications when they receive a resume review request.
+- **1.1.5.4** Mentors shall be able to accept or decline resume review requests.
+- **1.1.5.5** Once a Mentor accepts a review request, a direct messaging channel shall be opened between the Mentor and Job Seeker for that specific review.
+- **1.1.5.6** The direct messaging channel shall remain open until the review process is completed or closed by either party.
+- **1.1.5.7** Users shall be able to see how many people a mentor is mentoring and their capacity on the Mentorship screen.
+- **1.1.5.8** Users shall be able to send a mentorship request to an available mentor they select on the Mentorship screen.
+- **1.1.5.9** Users shall be able to rate and comment on the mentor from whom they received mentorship services.
 
 #### **1.1.6 Networking Forum**
 - **1.1.6.1** Users shall be able to create discussion threads with predefined or custom tags.
