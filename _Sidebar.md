@@ -40,6 +40,7 @@
 3. [Meeting #3](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%233)
 4. [Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Meeting-%231)
 5. [Meeting #4](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%234)
+6. [Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%235)
 
 # 📄 Research Documents
 - [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
