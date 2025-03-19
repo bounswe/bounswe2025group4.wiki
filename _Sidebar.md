@@ -15,11 +15,10 @@
 
 # 🗂️ Project Documents
 - [Use Case Diagrams Drafts](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
-- [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
-- [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
-- [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+- [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 - <details>
   <summary>Scenarios</summary>
 
@@ -30,8 +29,13 @@
   5. [Scenario ‐ Requesting a Mentor for Resume Review](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Requesting-a-Mentor-for-Resume-Review)
   6. [Scenario ‐ Publishing an Ethical Job Listing](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Publishing-an-Ethical-Job-Listing)
   7. [Scenario‐Requesting a Mentor for Career Guidance](https://github.com/bounswe/bounswe2025group4/wiki/Scenario%E2%80%90Requesting-a-Mentor-for-Career-Guidance)
-</details>
+  </details>
+- <details>
+  <summary>Old Drafts</summary>
 
+  - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
+  - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
+</details>
 
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
