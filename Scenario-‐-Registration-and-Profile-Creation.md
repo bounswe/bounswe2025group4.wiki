@@ -30,8 +30,8 @@ Ayliz wants to successfully register on the platform, create her profile, and up
 - **1.1.1.1** Users shall be able to register the system by providing username and password.
 - **1.1.1.2** Registered users shall be able to log in to the system by providing username and password.
 - **1.1.1.3** Registered users shall be able to log out from the system.
-- **1.1.2.1** Registered users shall have a profile page.
-- **1.1.2.2** Registered users should be able to put a profile picture.
+- **1.1.2.1** Registered users shall be able to create their user profiles by providing personal details, including a biography, profile picture, education history, professional skills, interests, and past work experiences.
+- **1.1.2.2** Registered users should be able to put/add a profile picture.
 - **1.1.2.3** Registered users shall be able to list their past work experiences on their profile page.
 - **1.1.2.4** Registered users shall be able to edit their profile.
 
