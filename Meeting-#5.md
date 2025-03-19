@@ -52,7 +52,7 @@ Via
 |----|------|------------|------|
 | 1 | Review and validate the class diagram.| Yağız Kaan Aydoğdu, Mehmet Batuhan Çok|[#47](https://github.com/bounswe/bounswe2025group4/issues/47)|
 | 2 | Consolidate and merge all [Use Case Diagram Drafts](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts) into a unified diagram.| Battal Hazar      |             |
-| 3 | Create Sequence Diagrams and associated sub-issues for individual contributions. | Main issue to be opened by Burak Tigin<br>Sub-issues: All team members |                                                              |
+| 3 | Create Sequence Diagrams and associated sub-issues for individual contributions. | Main issue to be opened by Burak Tigin<br>Sub-issues: All team members |    [#61](https://github.com/bounswe/bounswe2025group4/issues/61)                                                          |
 | 4 | Remove "Mentorship page" from requirements and add "Mentorship Screen" to the glossary. | Enver Eren|[#51](https://github.com/bounswe/bounswe2025group4/issues/51)   |
 
 
