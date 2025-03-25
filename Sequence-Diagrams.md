@@ -1,5 +1,5 @@
 ## Sequence Diagram 1: Login
-<img src="https://github.com/user-attachments/assets/a1ce7041-c365-47ef-aac8-7b905a2e4fc5" width="900" height="auto" alt="image">
+<img src="https://github.com/user-attachments/assets/0a4b7158-5d7d-4e12-8b90-5dc9fcfd61cb" width="900" height="auto" alt="image">
 
 
 ## Sequence Diagram 2: Applying to a Job Posting
