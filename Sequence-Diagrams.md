@@ -10,3 +10,7 @@
 
 <img src="https://github.com/user-attachments/assets/c5c6ef56-7cbe-4153-9045-672aa1cd86e2" width="900" height="auto" alt="image">
 
+## Sequence Diagram 4: Submit Workplace Review
+
+![review_seq](https://github.com/user-attachments/assets/5f7ceebc-461c-4eb2-aab1-a9011ef82cc8)
+
