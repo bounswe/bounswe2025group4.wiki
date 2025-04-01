@@ -14,3 +14,8 @@
 
 ![review_seq](https://github.com/user-attachments/assets/5f7ceebc-461c-4eb2-aab1-a9011ef82cc8)
 
+
+## Sequence Diagram 5: Creating a Discussion Thread in the Networking Forum
+<img src="https://github.com/user-attachments/assets/53c5b90a-6bbb-46b6-8768-e99e5bfcff49" alt="sequenceDiagram" width="900">
+
+
