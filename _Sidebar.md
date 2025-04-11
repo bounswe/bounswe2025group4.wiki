@@ -35,7 +35,7 @@
 
   - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
   - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
-  - [Draft Use Case Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
+  - [Draft Use Case Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
 </details>
 
 # 💻 Meeting Notes
