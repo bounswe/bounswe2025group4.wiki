@@ -14,7 +14,7 @@
 - [Battal Hazar](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR)
 
 # 🗂️ Project Documents
-- [Use Case Diagrams Drafts](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
@@ -35,6 +35,7 @@
 
   - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
   - [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
+  - [Draft Use Case Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 </details>
 
 # 💻 Meeting Notes
