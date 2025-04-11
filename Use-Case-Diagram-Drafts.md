@@ -15,7 +15,3 @@
 | Draft by Yağız Kaan Aydoğdu|
 |:--:|
 |<img src="https://github.com/user-attachments/assets/d10f0e9d-fb1d-402d-a54d-ae5f54eb22ee" width="1000" height="auto" alt="image">|
-
-| Draft by Enver Eren (covering only user and guest user) |
-|:--:| 
-|![draft_user_guest](https://github.com/user-attachments/assets/49332430-13ec-4c1f-8996-7ca66a6d9936)| 
