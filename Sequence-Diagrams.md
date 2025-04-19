@@ -18,4 +18,12 @@
 ## Sequence Diagram 5: Creating a Discussion Thread in the Networking Forum
 <img src="https://github.com/user-attachments/assets/53c5b90a-6bbb-46b6-8768-e99e5bfcff49" alt="sequenceDiagram" width="900">
 
+## Sequence Diagram 6: Publishing an Ethical Job Listing
+![image](https://github.com/user-attachments/assets/797c5dfe-6181-4e2c-acef-19576522b14e)
+
+## Sequence Diagram 7: Reset Password
+![image](https://github.com/user-attachments/assets/97784a9e-d934-49a2-b27a-0a78c336e913)
+
+
+
 
