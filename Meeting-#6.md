@@ -53,7 +53,7 @@ C-) Tech stack
 # Actions
 | # | Action | Assigned To | Issue Links |
 |----|------|------------|------|
-| 1 | Finalizing Sequence Diagrams | Everyone | `[Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/issues/61)` |
+| 1 | Finalizing Sequence Diagrams | Everyone | [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/issues/61) |
 | 2 | Finalizing Class Diagram | Everyone | [Class Diagram](https://github.com/bounswe/bounswe2025group4/issues/47) |
 | 3 | Getting the TA feedback for diagrams| Everyone | None |
 
