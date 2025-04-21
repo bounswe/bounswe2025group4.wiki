@@ -29,6 +29,7 @@
   5. [Scenario ‐ Requesting a Mentor for Resume Review](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Requesting-a-Mentor-for-Resume-Review)
   6. [Scenario ‐ Publishing an Ethical Job Listing](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Publishing-an-Ethical-Job-Listing)
   7. [Scenario‐Requesting a Mentor for Career Guidance](https://github.com/bounswe/bounswe2025group4/wiki/Scenario%E2%80%90Requesting-a-Mentor-for-Career-Guidance)
+  8. [Scenario‐Accepting or Declining a Mentorship Request as a Mentor](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor)
   </details>
 - <details>
   <summary>Old Drafts</summary>
