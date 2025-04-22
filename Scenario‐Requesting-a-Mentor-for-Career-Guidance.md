@@ -1,21 +1,21 @@
-## ** Scenario Title**
+## 1. Scenario Title
  Requesting a Mentor for Career Guidance
 
-## 1. Persona/Story
+## 2. Persona/Story
 - **Name:** Elif Demir  
 - **Role:** Job Seeker  
 - **Background:**  
   Elif is a recent graduate with a degree in Business Administration. She is actively looking for her first full-time role in a company that values professional development. However, she feels uncertain about her resume quality and interview skills. She wants to connect with a mentor through the platform to improve her job applications and career prospects.
 
-## 2. Goal
+## 3. Goal
 Elif wants to request a mentor who can provide feedback on her resume and give career guidance to help her secure a full-time position.
 
-## 3. Preconditions
+## 4. Preconditions
 - Elif has a registered account and is logged into the platform.
 - At least one mentor is available on the platform.
 - Elif has a resume uploaded to her profile.
 
-## 4. Main Flow (Steps of Interaction)
+## 5. Main Flow (Steps of Interaction)
 1. Elif navigates to the **Mentorship Section** on the platform.
 2. She filters available mentors based on industry and experience level.
 3. She selects a mentor with relevant expertise and good ratings.
@@ -26,7 +26,7 @@ Elif wants to request a mentor who can provide feedback on her resume and give c
 8. The mentor provides feedback on Elif’s resume and shares interview preparation tips.
 9. Once the mentorship session is complete, Elif **rates the mentor** and provides optional feedback.
 
-## 5. Requirements Covered
+## 6. Requirements Covered
 - **1.1.5.1** There should be a mentorship page for users to see mentors and connect with them.
 - **1.1.5.4** Mentors shall be notified via in-app notifications when they receive a mentorship request.
 - **1.1.5.5** Mentors shall be able to accept or decline mentorship requests.
@@ -35,5 +35,5 @@ Elif wants to request a mentor who can provide feedback on her resume and give c
 - **1.1.5.9** Users shall be able to send a mentorship request to an available mentor they select on the Mentorship screen.
 - **1.1.5.10** Users shall be able to rate and comment on the mentor from whom they received mentorship services.
 
-## 6. Mockups
+## 7. Mockups
 ![Mockup](https://github.com/user-attachments/assets/3d4957c7-5365-44b1-aa1e-7fe212a1f3b4)
