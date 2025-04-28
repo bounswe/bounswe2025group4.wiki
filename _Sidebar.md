@@ -14,10 +14,11 @@
 - [Battal Hazar](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR)
 
 # 🗂️ Project Documents
-- [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
+- [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
 - [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 - <details>
   <summary>Scenarios</summary>
