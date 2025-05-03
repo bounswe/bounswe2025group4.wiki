@@ -50,6 +50,7 @@
 5. [Meeting #4](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%234)
 6. [Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%235)
 7. [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
+8. [Frontend Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Meeting-%231)
 
 # 📄 Research Documents
 - [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
