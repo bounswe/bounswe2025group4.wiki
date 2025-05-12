@@ -41,6 +41,8 @@
   - [Draft Use Case Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
 </details>
 
+- [Milestone Report Template](https://github.com/bounswe/bounswe2025group4/wiki/Milestone-Report-Template)
+
 # 💻 Meeting Notes
 0. [Meeting Notes Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)
 1. [Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)
