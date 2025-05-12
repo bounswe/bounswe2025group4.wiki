@@ -6,7 +6,7 @@ Time
 * 22.00
 
 Via  
-* Discord
+* Google Meet
 
 # Participants
 
