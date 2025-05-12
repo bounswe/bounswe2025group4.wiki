@@ -51,11 +51,8 @@ _Provide a concise summary of your project, its purpose, and current development
 
 ### 1.4 Group Challenges and Resolutions
 
-| Challenge | Resolution |
-|----------|------------|
-| ... | ... |
-| ... | ... |
-
+- **Problem**: Explain the problem.  
+  **Resolution**: Explain the resolution.
 
 ---
 
@@ -92,15 +89,88 @@ Backend development (auth, API structure), database schema, and wiki documentati
 
 ## 4. Evaluation of Tools and Processes
 
-| Category | Tools Used | Reflection / Lessons Learned |
-|----------|------------|------------------------------|
-| **Project Management** |  |  |
-| **Communication** |  |  |
-| **Documentation** | |  |
-| **Backend** |  |  |
-| **Frontend** |  |  |
-| **Mobile** |  |  |
-| **Deployment** |  |  |
+### 4.1 Project Management
+
+**Tools Used**  
+- ...
+- ...
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.2 Communication
+
+**Tools Used**  
+- ... 
+- ...  
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.3 Documentation
+
+**Tools Used**  
+- ...  
+- ... 
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.4 Backend Development
+
+**Tools Used**  
+- ...
+- ...
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.5 Frontend Development
+
+**Tools Used**  
+- ...
+- ...
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.6 Mobile Development
+
+**Tools Used**  
+- ...  
+- ...  
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+---
+
+### 4.7 Deployment
+
+**Tools Used**  
+- ...
+- ...
+
+
+**Reflection / Lessons Learned**  
+Explain.
+
+
 
 ---
 
