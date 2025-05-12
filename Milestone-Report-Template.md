@@ -37,7 +37,7 @@ _Provide a concise summary of your project, its purpose, and current development
 | Sequence Diagrams | ✅ Completed | [Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams) |
 | Project Plan (Roadmap / Libre) | ✅ Completed | [Roadmap](...) |
 | Backend| ✅ Completed | [Backend](...) |
-| Frontend | 🛠 In Progress | [Frontend](...) |
+| Frontend | ✅ Completed  | [Frontend](...) |
 | Mobile | ✅ Completed | [APK](...) |
 | Deployment (Docker + Cloud) | ✅ Completed | [Deployment](...) |
 
