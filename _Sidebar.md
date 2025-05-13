@@ -14,6 +14,7 @@
 - [Battal Hazar](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR)
 
 # 🗂️ Project Documents
+- [Project Plan](https://github.com/bounswe/bounswe2025group4/wiki/Project-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 - [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
