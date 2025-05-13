@@ -4,6 +4,7 @@
 - [Git Usage and Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Git-Essentials:-What-You-Need-to-Know)
 
 ## 🗂️ Project Documents
+- [Project Plan](https://github.com/bounswe/bounswe2025group4/wiki/Project-Plan)
 - [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 - [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
