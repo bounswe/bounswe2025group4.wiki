@@ -9,6 +9,16 @@ Feel free to explore and follow along with our journey!
 # Ethica Jobs: Ethical Job Board and Resume Mentorship
 <img src=https://github.com/user-attachments/assets/665ae18d-b9f9-45c7-aea0-3f8a006707ab width=750>
 
+**Ethica Jobs** is a community-driven job board platform that focuses on fair employment and career growth.  
+The platform empowers users with:
+
+- ✅ A **resume review and feedback system** for improving job readiness  
+- 🔍 **Job search filters** based on ethical work policies and values  
+- 💬 A **networking forum** where users can share experiences and seek career advice
+
+Our mission is to support transparent hiring practices and help users build meaningful, ethical careers.
+
+
 ---
 
 ## 📌 Table of Contents
