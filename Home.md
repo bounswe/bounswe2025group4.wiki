@@ -6,6 +6,11 @@ Feel free to explore and follow along with our journey!
 
 ---
 
+# Ethica Jobs: Ethical Job Board and Resume Mentorship
+<img src=https://github.com/user-attachments/assets/665ae18d-b9f9-45c7-aea0-3f8a006707ab width=750>
+
+---
+
 ## 📌 Table of Contents
 
 - [🔧 Git Usage and Documentation](#-git-usage-and-documentation)
