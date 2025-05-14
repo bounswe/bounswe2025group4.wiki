@@ -60,7 +60,7 @@ Feel free to explore and follow along with our journey!
 
 1. [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
 2. [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
-3. [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+3. [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 </details>
 
