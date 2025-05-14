@@ -5,7 +5,7 @@ To develop a full-stack platform that promotes fair employment and career growth
 
 - A job listing board where only ethical companies can post jobs  
 - A mentorship feature to help users improve resumes and interview skills  
-- A community area where employees can share workplace experiences  
+- A forum area where all users can discuss about ethical jobs
 
 ## 🚀 Key Features
 
@@ -15,13 +15,13 @@ To develop a full-stack platform that promotes fair employment and career growth
 
 ## 🧱 Tech Stack
 
-| Layer         | Technology               |
+| Layer         | Technology                |
 |---------------|---------------------------|
 | **Backend**   | Spring Boot (Java)        |
 | **Frontend**  | React (JavaScript)        |
 | **Mobile**    | Flutter (Dart)            |
 | **Database**  | PostgreSQL                |
-| **Infra**     | Docker, GCP.    |
+| **Infra**     | Docker, GCP.              |
 
 ## 👥 Team Roles
 
@@ -31,23 +31,19 @@ To develop a full-stack platform that promotes fair employment and career growth
 | Frontend (React) | Web UI development, job board filters, forum system   |
 | Backend (Spring) | RESTful APIs, authentication, resume feedback logic   |
 
-## 🗓️ Timeline (Feb 10 – May 15)
+## Project Plan
 
-| Date Range     | Task                                                                                      
-|----------------|--------------------------------------------------------------------------------------------|
-| Feb 10–Apr 15  | Requirement gathering, screen flow sketches, UML diagrams, documentation, project planning                          
-| Apr 15–Apr 20  | Forum system implementation (web), feedback UI polishing                                   
-| Apr 15–Apr 22  | Resume feedback backend endpoints + final DB updates                                       
-| Apr 15–Apr 22  | Mentorship UI polishing, resume module refinements                                         
-| Apr 23–Apr 27  | Frontend <-> Backend integration, resume review/test                                       
-| Apr 23–Apr 27  | Filtering logic and mobile/backend coordination                                            
-| Apr 28–May 2   | System-wide testing: UI, API, unit, integration                                            
-| May 3–May 6    | Bug fixing, APK generation, deployment (if needed)                                         
-| May 7–May 10   | Final UI refinements, presentation view, loading/error handling                            
-| May 11–May 14  | Final documentation (README, Wiki, UML diagrams, user guide)                               
-| **May 15**     | Milestone                                                  
-                         
+Although we didn’t initially use GitHub Projects, we have retroactively structured our implementation into a Project board for grading purposes:  
+🔗 [GitHub Project Board Link](https://github.com/orgs/bounswe/projects/111)
 
+We divided our implementation into 5 milestones:
+
+| Milestone | Description |
+|----------|-------------|
+| M1 | Milestone 1 |
+
+Each task was mapped to relevant PRs/issues and assigned to contributors. Task status reflects retrospective progress tracking.
+                                                                   
 ## ✅ Deliverables
 
 - [ ] Functional web frontend (React)  
@@ -63,9 +59,7 @@ To develop a full-stack platform that promotes fair employment and career growth
 
 Proposed root-level folder structure for our full-stack project:
 
-- `/frontend` → React web application  
-- `/mobile` → Flutter mobile app  
-- `/backend` → Spring Boot backend services  
-- `/docs` → Diagrams, user stories, API specs  
-- `/infrastructure` → Deployment configs (Docker, scripts)  
+- `apps/frontend` → React web application  
+- `apps/mobile` → Flutter mobile app  
+- `apps/backend` → Spring Boot backend services  
 
