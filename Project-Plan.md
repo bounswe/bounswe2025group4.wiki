@@ -21,7 +21,7 @@ To develop a full-stack platform that promotes fair employment and career growth
 | **Frontend**  | React (JavaScript)        |
 | **Mobile**    | Flutter (Dart)            |
 | **Database**  | PostgreSQL                |
-| **Infra**     | Docker, Digital Ocean.    |
+| **Infra**     | Docker, GCP.    |
 
 ## 👥 Team Roles
 
