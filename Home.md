@@ -73,6 +73,9 @@ Feel free to explore and follow along with our journey!
 - [Meeting #4](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%234)
 - [Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%235)
 - [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
+- [Frontend Project Kickoff Meeting](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Meeting-%231)
+- [Meeting #7](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%237)
+- [Meeting #8](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%238)
 
 ---
 
