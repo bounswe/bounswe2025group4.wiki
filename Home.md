@@ -53,8 +53,18 @@ Feel free to explore and follow along with our journey!
 </details>
 
 
+### 🧩 UML Diagrams
+
+<details>
+  <summary>Click to expand</summary>
+
+1. [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
+2. [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
+3. [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 </details>
+
+
 
 ### 📝 Drafts
 
@@ -63,18 +73,7 @@ Feel free to explore and follow along with our journey!
 
   1. [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
   2. [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
-  3. [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
-
-</details>
-
-### 🧩 Diagrams
-
-<details>
-  <summary>Click to expand</summary>
-
-1. [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
-2. [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
-3. [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+  3. [Draft Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)
 
 </details>
 
