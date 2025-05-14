@@ -107,6 +107,11 @@ Feel free to explore and follow along with our journey!
 
 ---
 
+## 🔬 Research Docs
+- [Research Report About Ethical Jobs](https://github.com/bounswe/bounswe2025group4/wiki/Research-Report-About-Ethical-Jobs)
+
+---
+
 ## 🎉 Thank You!
 
 We appreciate your interest and support in our project.  
