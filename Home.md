@@ -61,9 +61,9 @@ Feel free to explore and follow along with our journey!
 <details>
   <summary>Click to expand</summary>
 
-- [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
-- [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
-- [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
+  1. [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
+  2. [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
+  3. [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
 
 </details>
 
@@ -71,9 +71,10 @@ Feel free to explore and follow along with our journey!
 
 <details>
   <summary>Click to expand</summary>
-- [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
-- [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
-- [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+
+1. [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
+2. [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
+3. [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 </details>
 
