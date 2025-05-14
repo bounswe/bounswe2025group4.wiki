@@ -11,6 +11,7 @@ Feel free to explore and follow along with our journey!
 - [🔧 Git Usage and Documentation](#-git-usage-and-documentation)
 - [📁 Project Documents](#-project-documents)
   - [📘 User Scenarios](#-user-scenarios)
+  - [📊 UML Diagrams](#-uml-diagrams)
 - [👤 Team Members](#-team-members)
 - [📝 Meeting Notes](#-meeting-notes)
 
@@ -45,6 +46,13 @@ Feel free to explore and follow along with our journey!
   9. [Accepting or Declining a Mentorship Request as a Mentor](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor)
 
 </details>
+
+---
+
+### 📊 UML Diagrams
+- [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
+- [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
+- [Sequence Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 ---
 
