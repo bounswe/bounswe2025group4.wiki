@@ -1,10 +1,5 @@
 # 👋 Welcome to Our Wiki Page!
 
-<!-- HEADER BANNER -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/12be4edf-a61b-4ab3-b63b-2f0b82d78acd" width="1200" height="450" alt="BOUNSWE 2025 - Group 4 Banner"/>
-</p>
-
 Welcome to the official wiki of **CMPE352 - Group 4** for the Spring 2025 semester!
 This page contains all essential information about our software engineering project — including planning, requirements, design, and progress updates. Our goal is to develop a well-documented, functional, and impactful system using modern development practices.
 Feel free to explore and follow along with our journey!
@@ -29,12 +24,10 @@ Feel free to explore and follow along with our journey!
 
 ## 📁 Project Documents
 
-- [Project Plan](https://github.com/bounswe/bounswe2025group4/wiki/Project-Plan)
-- [Scenario Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)
-- [Draft Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Requirements)
-- [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
-- [Draft Scenarios](https://github.com/bounswe/bounswe2025group4/wiki/Draft-Scenarios)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
+- [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
+- [Project Plan](https://github.com/bounswe/bounswe2025group4/wiki/Project-Plan)
+
 
 ### 📘 User Scenarios
 
