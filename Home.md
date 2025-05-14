@@ -17,6 +17,7 @@ Feel free to explore and follow along with our journey!
 - [📁 Project Documents](#-project-documents)
   - [📘 User Scenarios](#-user-scenarios)
   - [📊 UML Diagrams](#-uml-diagrams)
+  - [📝 Drafts](#-drafts)
 - [👤 Team Members](#-team-members)
 - [📝 Meeting Notes](#-meeting-notes)
 
