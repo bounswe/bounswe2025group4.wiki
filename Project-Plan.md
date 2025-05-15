@@ -33,8 +33,9 @@ To develop a full-stack platform that promotes fair employment and career growth
 
 ## Project Plan
 
-Although we didn’t initially use GitHub Projects, we have retroactively structured our implementation into a Project board for grading purposes:  
+Although we didn’t initially use GitHub Projects, we have retroactively structured our implementation into a Project board:  
 🔗 [GitHub Project Board Link](https://github.com/orgs/bounswe/projects/111)
+We have decided on milestones and deadlines for the tasks through meetings and frequently updated them through our communication channel. This work represents a reported version of our planning.
 
 We divided our implementation into 3 milestones:
 
