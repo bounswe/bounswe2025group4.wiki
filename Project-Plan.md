@@ -36,11 +36,13 @@ To develop a full-stack platform that promotes fair employment and career growth
 Although we didn’t initially use GitHub Projects, we have retroactively structured our implementation into a Project board for grading purposes:  
 🔗 [GitHub Project Board Link](https://github.com/orgs/bounswe/projects/111)
 
-We divided our implementation into 5 milestones:
+We divided our implementation into 3 milestones:
 
 | Milestone | Description |
 |----------|-------------|
-| M1 | Milestone 1 |
+| M1 | Repo Initialization: Initialization of the file structure, allowing us to work on independent parts in the same repo. |
+| M1 | Implementation of Core Features: Main implementation. Implementation of API, functionalities, bug fixing. |
+| M1 | Deployment and Test: Writing unit tests, validating them and deploying all our work in Google Cloud. |
 
 Each task was mapped to relevant PRs/issues and assigned to contributors. Task status reflects retrospective progress tracking.
                                                                    
