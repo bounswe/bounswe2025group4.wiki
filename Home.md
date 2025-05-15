@@ -18,6 +18,8 @@ The platform empowers users with:
 
 Our mission is to support transparent hiring practices and help users build meaningful, ethical careers.
 
+[Demo Videos](https://drive.google.com/drive/folders/1qfRecLNMqmM69j8AmhjgdfQQz-ODeDXT?usp=sharing)
+
 [Communication Plan](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan)
 
 ---
