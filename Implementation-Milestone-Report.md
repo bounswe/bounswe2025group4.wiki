@@ -108,7 +108,9 @@ Backend development (auth, API structure), database schema, and wiki documentati
 | GitHub Issues & PRs | Task management, code review | ⭐⭐⭐⭐☆ (Improved over time with better tagging and linking) |
 | Wiki | Documentation hub | ⭐⭐⭐⭐⭐ (Actively maintained and organized) |
 | Vite + React | Frontend | ⭐⭐⭐⭐☆ (Fast dev cycle, minor issues with router setup) |
-| Spring Boot | Backend API | ⭐⭐⭐⭐☆ (Stable choice with wide library support) |
+| Spring Boot | Backend | ⭐⭐⭐⭐☆ (Stable choice with wide library support) |
+| JUnit & Mockito     | Backend unit testing                | ⭐⭐⭐⭐☆ (Effective for verifying service and controller logic) |
+| Swagger | API documentation     | ⭐⭐⭐⭐⭐ (Crucial for frontend-backend contract and testing)  |
 | Docker | Deployment | ⭐⭐⭐⭐☆ (Enabled environment parity early on) |
 | GitHub Actions | CI/CD | ⭐⭐⭐☆☆ (Requires better test coverage integration) |
 
