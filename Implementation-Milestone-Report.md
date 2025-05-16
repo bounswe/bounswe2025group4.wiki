@@ -110,6 +110,7 @@ Backend development (auth, API structure), database schema, and wiki documentati
 | Vite + React | Frontend | ⭐⭐⭐⭐☆ (Fast dev cycle, minor issues with router setup) |
 | Spring Boot | Backend | ⭐⭐⭐⭐☆ (Stable choice with wide library support) |
 | JUnit & Mockito     | Backend unit testing                | ⭐⭐⭐⭐☆ (Effective for verifying service and controller logic) |
+| Postman          | Backend API testing                | ⭐⭐⭐⭐☆ (Useful for manual verification of endpoints)          |
 | Swagger | API documentation     | ⭐⭐⭐⭐⭐ (Crucial for frontend-backend contract and testing)  |
 | Docker | Deployment | ⭐⭐⭐⭐☆ (Enabled environment parity early on) |
 | GitHub Actions | CI/CD | ⭐⭐⭐☆☆ (Requires better test coverage integration) |
