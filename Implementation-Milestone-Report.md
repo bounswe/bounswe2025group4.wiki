@@ -24,6 +24,37 @@ As of now, we have completed the core infrastructure for backend and frontend de
 
 ### c. Key Decisions and Conventions
 
+
+### 1.3 Key Decisions and Practices
+
+#### **Technology Stack**
+- **Frontend**: React 19 with Vite, Material UI v7, Zustand for state management, and TanStack Query for data fetching.
+- **Backend**: Spring Boot with PostgreSQL for relational data management.
+- **Mobile**: TODO
+- **Tooling**: ESLint, Prettier, Husky (pre-commit hooks), and Vitest are used to maintain consistent code quality and enforce standards.
+
+#### **Issue Management**
+We actively used **GitHub Issues** to manage tasks, bugs, feature requests, and documentation efforts. Each issue was labeled appropriately. Team members were assigned to each issue to maintain clear ownership and accountability.
+
+#### **Meeting Routine**
+We conducted **weekly meetings** to align on progress and plan upcoming tasks.  
+Before each meeting, we opened a dedicated **GitHub Issue** to:
+- Set the agenda
+- Propose suitable meeting times    
+
+After the meeting, detailed **meeting notes were added to the Wiki** for documentation and transparency. This approach helped us stay organized and ensured continuity for all team members.
+
+#### **Wiki Usage**
+The **GitHub Wiki** serves as a central knowledge base. It includes:
+- Requirements and elicitation questions  
+- Use-case, class, and sequence diagrams  
+- User scenarios and mockups
+- Weekly meeting notes and key design decisions  
+- **All teams** (frontend, backend, design) document progress and decisions
+
+
+
+### ilk versiyon
 - **Frontend** uses React 19 with Vite and MUI v7, employing TanStack Query and Zustand.
 - **Backend** uses Spring Boot with PostgreSQL.
 - **Mobile** TODO
