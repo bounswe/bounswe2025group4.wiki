@@ -120,6 +120,8 @@ Backend development (auth, API structure), database schema, and wiki documentati
 - Earlier adoption of GitHub Projects or Boards might’ve improved transparency of progress.
 - Lint/test formatting was enforced too late; we added husky midway through the sprint.
 - Wiki documentation and structured issue templates improved onboarding and coordination.
+- Implementing backend unit tests earlier would have improved confidence during early development and prevented potential issues during refactoring.
+
 
 ---
 
