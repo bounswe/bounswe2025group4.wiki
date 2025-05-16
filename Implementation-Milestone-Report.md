@@ -61,11 +61,11 @@ Backend development (auth, API structure), database schema, and wiki documentati
 
 #### Contributions
 
-| Task | Description | Link |
-|------|-------------|------|
-| Setup REST API | Implemented base Spring Boot REST architecture | [PR #12](...) |
-| Auth endpoints | Signup/Login with JWT | [PR #15](...) |
-| Class Diagrams | Modeled key backend entities | [Wiki](...) |
+| Task | Link |
+|-----|------|
+| Setup REST API | [PR #12](...) |
+| Auth endpoints | [PR #15](...) |
+| Class Diagrams | [Wiki](...) |
 ---
 
 ## 4. 🛠 Evaluation of Tools & Processes
