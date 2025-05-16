@@ -50,10 +50,22 @@ We use issues and PRs with checklists to indicate completion and include relevan
 
 ## 3. 👤 Individual Contributions
 
-| Name | Contributions |
-|------|---------------|
-| [others] | *Please fill in each member’s contribution here with PR links and issue numbers* |
 
+
+### 👤 **[Full Name]**
+
+- **GitHub Profile**: [@username](https://github.com/username)
+
+#### Responsibilities
+Backend development (auth, API structure), database schema, and wiki documentation.
+
+#### Contributions
+
+| Task | Description | Link |
+|------|-------------|------|
+| Setup REST API | Implemented base Spring Boot REST architecture | [PR #12](...) |
+| Auth endpoints | Signup/Login with JWT | [PR #15](...) |
+| Class Diagrams | Modeled key backend entities | [Wiki](...) |
 ---
 
 ## 4. 🛠 Evaluation of Tools & Processes
