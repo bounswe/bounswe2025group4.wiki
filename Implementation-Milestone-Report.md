@@ -338,7 +338,7 @@ Mobile development and enhancing documentation/wiki.
 <details>
     <summary>Battal Hazar</summary>
 
-## 👤 [Battal hazar]
+## 👤 Battal Hazar
 
 - **GitHub**: [@battal255](https://github.com/battal255)
 
