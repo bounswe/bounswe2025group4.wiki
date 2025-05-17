@@ -165,7 +165,7 @@ Here are the individual contributions of each team member.
 <details>
     <summary>Sezer Çot</summary>
 
-## 👤 [Sezer Çot]
+## 👤 Sezer Çot
 
 - **GitHub**: [@cotsezer](https://github.com/cotsezer)
 
