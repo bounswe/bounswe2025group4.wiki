@@ -3,7 +3,7 @@
 - **GitHub Profile**: [@buraktigin](https://github.com/buraktigin)
 
 #### Responsibilities
-Backend development (Profile and Forum features), documentation of requirements and scenarios, UML modeling, and PR reviews.
+Backend development (Profile and Forum features), unit testing, documentation of requirements and scenarios, UML modeling, and PR reviews.
 
 #### Contributions
 
