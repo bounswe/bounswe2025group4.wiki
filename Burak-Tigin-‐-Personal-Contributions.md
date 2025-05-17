@@ -9,6 +9,7 @@ Backend development (Profile and Forum features), documentation of requirements 
 
 | Task | Link |
 |------|------|
+|Create a Personal Wiki Page| [#3](https://github.com/bounswe/bounswe2025group4/issues/3),[Personal Wiki Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)|
 | Wrote user requirements | [#21](https://github.com/bounswe/bounswe2025group4/wiki/Requirements), [#35](https://github.com/bounswe/bounswe2025group4/issues/35) |
 | Created a user scenario and corresponding mockup | [#44](https://github.com/bounswe/bounswe2025group4/issues/44), [Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting) |
 | Created a sequence diagram | [#65](https://github.com/bounswe/bounswe2025group4/issues/65), [Sequence Diagram 1](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams) |
