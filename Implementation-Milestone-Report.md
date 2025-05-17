@@ -182,7 +182,7 @@ Here are the individual contributions of each team member.
 | Attended 8 out of 9 meetings.    | [Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki#-meeting-notes) |
 | Prepare Scenarios    | [Issue #25](https://github.com/bounswe/bounswe2025group4/issues/25) |
 | Introduce yourself    | [Issue #27](https://github.com/bounswe/bounswe2025group4/issues/27) |
-| Pre-Meeting Issue Template    | [Issue #32](https://github.com/bounswe/bounswe2025group4/issues/32) |
+| Pre-Meeting Issue Template    | [Issue #32](https://github.com/bounswe/bounswe2025group4/issues/32), [Temp](https://github.com/bounswe/bounswe2025group4/blob/main/.github/ISSUE_TEMPLATE/pre-meeting-template.md) |
 | Create Class Diagram - Review    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
 | Backend API Gateway   | [Issue #78](https://github.com/bounswe/bounswe2025group4/issues/78) |
 | Backend Config Server    | [Issue #79](https://github.com/bounswe/bounswe2025group4/issues/79), [Commit #f0dc59f](https://github.com/bounswe/bounswe2025group4/commit/f0dc59fe9ae9ab9fd249411a160d1a6ca74fee4e) |
