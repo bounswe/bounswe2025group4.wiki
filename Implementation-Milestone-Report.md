@@ -119,7 +119,6 @@ We have created 3 milestones for the implementation phase.
 
 ## 3. 👤 Individual Contributions
 
----
 ## 👥 Team Members – Contributions Overview
 
 Here are the individual contributions of each team member.
