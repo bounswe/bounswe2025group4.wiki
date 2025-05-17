@@ -16,7 +16,7 @@
 | Created Meeting 2 Page    | [Issue #18](https://github.com/bounswe/bounswe2025group4/issues/18), [Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%232)
 | Create a user scenario    | [Issue #46](https://github.com/bounswe/bounswe2025group4/issues/46), [Wiki Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor) |
 | Create the initial  class diagram    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
-| Class Diagrams    | [Wiki](...) |
+| Created Meeting 6 Page    | [Issue #70](https://github.com/bounswe/bounswe2025group4/issues/70), [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
