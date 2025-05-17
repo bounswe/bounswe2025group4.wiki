@@ -69,8 +69,17 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 - API design involved intensive discussion due to the number of different user roles. We adopted a role-based access approach.
 - Coordinating design changes across frontend and backend teams required more frequent integration tests and sync calls.
 
+#### Frontend
+Due to our team being smaller than the other teams, and different schedules of our teammates, we have struggled to finalize the features. This was mainly because our poor planning of the communication between backend and frontend team. Endpoints were not ready or not in the format we would like to, leading us to become confused about the UI and UX elements of the feature we are implementing.
+
+Also, while writing unit tests, we have seen that writing tests for a visual element in the frontend is hard. Mocking all the functions while trying to preserve the structure and file conventions we have introduced cost us lots of time.
+
+#### CORS Errors and Deployment
+We have learned that it is cumbersome to connect our apps together. At the beginning, while we are trying to run the apps locally and connect the frontend to the backend, we have encountered several issues, mostly about the CORS. Then, while we are deploying our apps, we saw that our local solutions do not work there and we had to reinvent everything. We were still developing things while deployment, and protracted deployment process hindered our timetable.
+ 
 #### External Factors
 Due to extraordinary events in Türkiye, our progress was halted, resulting in a huge time loss. After we have settled down, we have conducted a meeting to immediately form development groups and begin implementation as soon as possible. However, nearly a month was lost in the process, and we have tried to do our best in the remaining time frame.
+
 ---
 
 ## 2. 📅 Project Plan
