@@ -52,19 +52,7 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 - Requirements and elicitation questions  
 - Use-case, class, and sequence diagrams  
 - User scenarios and mockups
-- Weekly meeting notes and key design decisions  
-- **All teams** (frontend, backend, design) document progress and decisions
-
-
-
-### First Version
-- **Frontend** uses React 19 with Vite and MUI v7, employing TanStack Query and Zustand.
-- **Backend** uses Spring Boot with PostgreSQL.
-- **Mobile** Flutter, Provider for state management.
-- **Issue tracking** follows GitHub Issues with labels, milestones, and assignments.
-- **CI/CD** via GitHub Actions with lint, test, and deploy workflows.
-- **All teams** (frontend, backend, design) document progress and decisions in the [Wiki](https://github.com/<repo>/wiki).
-- **Code quality** is enforced using ESLint, Prettier, Husky pre-commit hooks, and Vitest.
+- Meeting notes and key design decisions  
 
 ### d. Group Challenges
 
