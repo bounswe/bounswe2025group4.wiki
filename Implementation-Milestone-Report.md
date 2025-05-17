@@ -445,6 +445,7 @@ Mobile development and enhancing documentation/wiki.
 | Wiki | Documentation hub | ⭐⭐⭐⭐⭐ (Actively maintained and organized) |
 | Vite + React | Frontend | ⭐⭐⭐⭐☆ (Fast dev cycle, minor issues with router setup) |
 | Spring Boot | Backend | ⭐⭐⭐⭐☆ (Stable choice with wide library support) |
+| Flutter | Mobile  | ⭐⭐⭐⭐☆  (Hot reload & lightweight state)|
 | JUnit & Mockito     | Backend unit testing                | ⭐⭐⭐⭐☆ (Effective for verifying service and controller logic) |
 | Postman          | Backend API testing                | ⭐⭐⭐⭐☆ (Useful for manual verification of endpoints)          |
 | Swagger | API documentation     | ⭐⭐⭐⭐⭐ (Crucial for frontend-backend contract and testing)  |
