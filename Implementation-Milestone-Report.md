@@ -184,9 +184,9 @@ Here are the individual contributions of each team member.
 | Introduce yourself    | [Issue #27](https://github.com/bounswe/bounswe2025group4/issues/27) |
 | Pre-Meeting Issue Template    | [Issue #32](https://github.com/bounswe/bounswe2025group4/issues/32) |
 | Create Class Diagram - Review    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
-| Backend API Gateway   | [Issue #78](https://github.com/bounswe/bounswe2025group4/issues/78), [Commit #8e984f8](https://github.com/bounswe/bounswe2025group4/commit/8e984f8625af29046efac6b5e76a388d8cbc8c65) |
+| Backend API Gateway   | [Issue #78](https://github.com/bounswe/bounswe2025group4/issues/78) |
 | Backend Config Server    | [Issue #79](https://github.com/bounswe/bounswe2025group4/issues/79), [Commit #f0dc59f](https://github.com/bounswe/bounswe2025group4/commit/f0dc59fe9ae9ab9fd249411a160d1a6ca74fee4e) |
-| Backend Database Connection    | [Issue #80](https://github.com/bounswe/bounswe2025group4/issues/80) |
+| Backend Database Connection    | [Issue #80](https://github.com/bounswe/bounswe2025group4/issues/80), [Commit #88ac26f](https://github.com/bounswe/bounswe2025group4/commit/88ac26f5cb122b33176e8e8fee40c29dc359f266) |
 | User CRUD endpoints    | [Issue #92](https://github.com/bounswe/bounswe2025group4/issues/92), [Commit #98f466f](https://github.com/bounswe/bounswe2025group4/commit/98f466fd01ebbf0984cd8ec71312b5a7258ca09e) |
 | Job Post endpoints    | [Issue #93](https://github.com/bounswe/bounswe2025group4/issues/93), [Commit #04a0a8c](https://github.com/bounswe/bounswe2025group4/commit/04a0a8c5fdda94908985693f439d916955b254c4) |
 | Login and Register Endpoints   | [Issue #95](https://github.com/bounswe/bounswe2025group4/issues/95), [PR #141](https://github.com/bounswe/bounswe2025group4/pull/141) |
