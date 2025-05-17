@@ -119,9 +119,6 @@ We have created 3 milestones for the implementation phase.
 
 ## 3. 👤 Individual Contributions
 
-📄 **[Contribution Template](https://github.com/bounswe/bounswe2025group4/wiki/Contribution-Template)**  
-Use this page to structure and document your personal contributions.
-
 ---
 ## 👥 Team Members – Contributions Overview
 
