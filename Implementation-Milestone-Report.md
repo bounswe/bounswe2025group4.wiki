@@ -30,9 +30,6 @@ As of now, we have completed the core infrastructure for backend and frontend de
 
 ### c. Key Decisions and Conventions
 
-
-### 1.3 Key Decisions and Practices
-
 #### **Technology Stack**
 - **Frontend**: React 19 with Vite, Material UI v7, Zustand for state management, and TanStack Query for data fetching.
 - **Backend**: Spring Boot with PostgreSQL for relational data management.
@@ -40,7 +37,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 - **Tooling**: ESLint, Prettier, Husky (pre-commit hooks), and Vitest are used to maintain consistent code quality and enforce standards.
 
 #### **Issue Management**
-We actively used **GitHub Issues** to manage tasks, bugs, feature requests, and documentation efforts. Each issue was labeled appropriately. Team members were assigned to each issue to maintain clear ownership and accountability.
+We actively used **GitHub Issues** to manage tasks, bugs, feature requests, and documentation efforts. Each issue was labeled appropriately. Team members were assigned to each issue to maintain clear ownership and accountability. We have also assigned reviewers to each issue by tagging to assess the quality of work done. At the beginning, we have created [templates](https://github.com/bounswe/bounswe2025group4/tree/main/.github/ISSUE_TEMPLATE) the ensure we used a shared format to create issues, which enhanced readability.
 
 #### **Meeting Routine**
 We conducted **weekly meetings** to align on progress and plan upcoming tasks.  
