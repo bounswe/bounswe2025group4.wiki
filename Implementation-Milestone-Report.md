@@ -26,7 +26,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 | Wiki Documentation | ✅ Available and maintained |
 | Dockerization | ✅ Complete |
 | Test Infrastructure | ✅ Complete |
-| Demo Video | ✅ [Complete](https://drive.google.com/drive/folders/1qfRecLNMqmM69j8AmhjgdfQQz-ODeDXT?usp=sharing) |
+| Demo Video | ✅ [Completed](https://drive.google.com/drive/folders/1qfRecLNMqmM69j8AmhjgdfQQz-ODeDXT?usp=sharing) |
 
 ### c. Key Decisions and Conventions
 
