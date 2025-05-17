@@ -192,12 +192,11 @@ Here are the individual contributions of each team member.
 | Login and Register Endpoints   | [Issue #95](https://github.com/bounswe/bounswe2025group4/issues/95), [PR #141](https://github.com/bounswe/bounswe2025group4/pull/141) |
 | Dockerfile   | [Issue #99](https://github.com/bounswe/bounswe2025group4/issues/99), [Commit #8e984f8](https://github.com/bounswe/bounswe2025group4/commit/8e984f8625af29046efac6b5e76a388d8cbc8c65) |
 | Job Page Endpoints - Review   | [Issue #103](https://github.com/bounswe/bounswe2025group4/issues/103), [PR #104](https://github.com/bounswe/bounswe2025group4/pull/104) |
-| Reset Password Flow Implementation    | [Issue #118](https://github.com/bounswe/bounswe2025group4/issues/118 , [PR #151]
-(https://github.com/bounswe/bounswe2025group4/pull/151)|
+| Reset Password Flow Implementation    | [Issue #118](https://github.com/bounswe/bounswe2025group4/issues/118), [PR #151](https://github.com/bounswe/bounswe2025group4/pull/151)|
 | Application Endpoints Require Unnecessary Fields   | [Issue #132](https://github.com/bounswe/bounswe2025group4/pull/132), [PR #177](https://github.com/bounswe/bounswe2025group4/pull/177) |
 | Uninformative API Error Responses    | [Issue #134](https://github.com/bounswe/bounswe2025group4/issues/134), [PR #135](https://github.com/bounswe/bounswe2025group4/pull/135) |
 | Missing Endpoints for Mentorship - Review  | [Issue #160](https://github.com/bounswe/bounswe2025group4/issues/160) |
-| Update Registration Flow with Profile Fields    | [Issue #168](https://github.com/bounswe/bounswe2025group4/issues/168), [PR #175](https://github.com/bounswe/bounswe2025group4/pull/175 |
+| Update Registration Flow with Profile Fields    | [Issue #168](https://github.com/bounswe/bounswe2025group4/issues/168), [PR #175](https://github.com/bounswe/bounswe2025group4/pull/175) |
 | Unnecessary Fields in Job Post Endpoints & Missing Posted Date    | [Issue #174](https://github.com/bounswe/bounswe2025group4/issues/174), [PR #177](https://github.com/bounswe/bounswe2025group4/pull/177) |
 | Implement Unit Tests for UserService and UserController    | [Issue #174](https://github.com/bounswe/bounswe2025group4/issues/191), [PR #193](https://github.com/bounswe/bounswe2025group4/pull/193) |
 | Testing for scrum (empty issue)    | [Issue #197](https://github.com/bounswe/bounswe2025group4/issues/197) |
