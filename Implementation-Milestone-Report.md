@@ -40,7 +40,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 We actively used **GitHub Issues** to manage tasks, bugs, feature requests, and documentation efforts. Each issue was labeled appropriately. Team members were assigned to each issue to maintain clear ownership and accountability. We have also assigned reviewers to each issue by tagging to assess the quality of work done. At the beginning, we have created [templates](https://github.com/bounswe/bounswe2025group4/tree/main/.github/ISSUE_TEMPLATE) the ensure we used a shared format to create issues, which enhanced readability.
 
 #### **Meeting Routine**
-We conducted **weekly meetings** to align on progress and plan upcoming tasks.  
+We conducted **meetings** to align on progress and plan upcoming tasks.  
 Before each meeting, we opened a dedicated **GitHub Issue** to:
 - Set the agenda
 - Propose suitable meeting times    
