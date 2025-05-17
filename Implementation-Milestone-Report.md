@@ -97,7 +97,7 @@ Use this page to structure and document your personal contributions.
 |------------------------|----------|-------------------------------------------|
 | Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-%E2%80%90-Individual-Contributions) |
 | İsmail Tarık Erkan     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-%C4%B0smail-Tar%C4%B1k-Erkan) | [Efforts and Contributions](#) |
-| Burak Tigin            | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) | [Efforts and Contributions](#) |
+| Burak Tigin            | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Burak-Tigin-%E2%80%90-Personal-Contributions) |
 | Enver Eren             | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren) | [Efforts and Contributions](#) |
 | Gökberk Yavuz          | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz-%E2%80%90-Individual-Contributions) |
 | Yağız Kaan Aydoğdu     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu) | [Efforts and Contributions](#) |
