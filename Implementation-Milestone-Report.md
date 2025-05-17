@@ -81,6 +81,7 @@ We followed a layered architecture to improve modularity and maintainability. Th
 #### Backend
 - API design involved intensive discussion due to the number of different user roles. We adopted a role-based access approach.
 - Coordinating design changes across frontend and backend teams required more frequent integration tests and sync calls.
+- Due to the fact that we were not going to implement all the requirements for the first milestone, we had a hard time deciding on which endpoints to prioritize, and how much should they be covering the related requirements. We prioritized the specific endpoints requested by frontend team.
 
 #### Frontend
 Due to our team being smaller than the other teams, and different schedules of our teammates, we have struggled to finalize the features. This was mainly because our poor planning of the communication between backend and frontend team. Endpoints were not ready or not in the format we would like to, leading us to become confused about the UI and UX elements of the feature we are implementing.
