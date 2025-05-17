@@ -54,6 +54,10 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 - User scenarios and mockups
 - Meeting notes and key design decisions  
 
+#### Frontend Development
+- We have tried to use latest tools like vite and avoided to use depreciated tools.
+- Also, we have designed a file structure system which allowed us to work more efficiently. We have categorized source code files into folders and introduced conventions for API calls and such. This enabled us being able to work independently on different features while following the same framework sufficed to get everything inplace.
+
 ### d. Group Challenges
 
 - We initially struggled with GitHub Projects and roadmap usage. We resolved this by planning ahead in the meetings and subplanning of the activities of teams. For example, in the frontend part, we tracked our process by creating a structured `ROADMAP.md` file in the repo.
