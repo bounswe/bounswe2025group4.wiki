@@ -26,6 +26,6 @@
 | Deploy backend    | [Issue #189](https://github.com/bounswe/bounswe2025group4/issues/189) |
 | Deploy frontend   | [Issue #190](https://github.com/bounswe/bounswe2025group4/issues/190), [Commit](https://github.com/bounswe/bounswe2025group4/commit/fd8f9d93ed29690ede7dc63e4410a5ba7b144750) |
 | Implement unit tests for job    | [Issue #192](https://github.com/bounswe/bounswe2025group4/issues/192), [PR #196](https://github.com/bounswe/bounswe2025group4/pull/196) |
-| Class Diagrams    | [Wiki](...) |
+| Generate Mock Data    | [Issue #198](https://github.com/bounswe/bounswe2025group4/issues/198) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
