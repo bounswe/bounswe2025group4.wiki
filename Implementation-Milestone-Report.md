@@ -64,7 +64,7 @@ We followed a layered architecture to improve modularity and maintainability. Th
 - **REST Principles**: We designed the API endpoints to comply with REST standards, including proper usage of HTTP verbs and status codes.
 - **Exception Handling**: We implemented centralized and descriptive exception handling. Custom exceptions are thrown for cases like unauthorized access or entity not found, ensuring client-side clarity.
 - **API Documentation**: Swagger is integrated for live, interactive API documentation. This helped both backend and frontend teams to align on the contract and test endpoints efficiently.
-- **Testing**: We used JUnit and Mockito for writing unit tests. Key services and controllers (such as profile and forum features) were tested to ensure correctness and to prevent regressions.
+- **Testing**: We used JUnit and Mockito for writing unit tests. Key services and controllers were tested to ensure correctness.
 
 
 #### Frontend Development
