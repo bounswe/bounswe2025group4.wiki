@@ -30,7 +30,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 #### **Technology Stack**
 - **Frontend**: React 19 with Vite, Material UI v7, Zustand for state management, and TanStack Query for data fetching.
 - **Backend**: Spring Boot with PostgreSQL for relational data management.
-- **Mobile**: TODO
+- **Mobile**: Flutter, Provider for state management.
 - **Tooling**: ESLint, Prettier, Husky (pre-commit hooks), and Vitest are used to maintain consistent code quality and enforce standards.
 
 #### **Issue Management**
@@ -54,10 +54,10 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 
 
 
-### ilk versiyon
+### First Version
 - **Frontend** uses React 19 with Vite and MUI v7, employing TanStack Query and Zustand.
 - **Backend** uses Spring Boot with PostgreSQL.
-- **Mobile** TODO
+- **Mobile** Flutter, Provider for state management.
 - **Issue tracking** follows GitHub Issues with labels, milestones, and assignments.
 - **CI/CD** via GitHub Actions with lint, test, and deploy workflows.
 - **All teams** (frontend, backend, design) document progress and decisions in the [Wiki](https://github.com/<repo>/wiki).
