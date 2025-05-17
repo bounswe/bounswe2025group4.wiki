@@ -54,6 +54,19 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 - User scenarios and mockups
 - Meeting notes and key design decisions  
 
+#### Backend Development
+
+We followed a layered architecture to improve modularity and maintainability. The backend was structured into distinct layers including `Entity`, `DTO`, `Repository`, `Service`, and `Controller`.
+
+- **Persistence and ORM**: Instead of writing raw SQL queries, we utilized Hibernate and JPA for object-relational mapping, which streamlined database interactions and ensured compatibility with PostgreSQL.
+- **DTO Separation**: For clean API contracts, we created separate DTOs for sending and receiving data. This allowed us to expose only necessary fields and format responses clearly.
+- **Security**: The application uses JWT-based authentication to secure endpoints. Only authenticated users can access protected routes, and roles are validated accordingly.
+- **REST Principles**: We designed the API endpoints to comply with REST standards, including proper usage of HTTP verbs and status codes.
+- **Exception Handling**: We implemented centralized and descriptive exception handling. Custom exceptions are thrown for cases like unauthorized access or entity not found, ensuring client-side clarity.
+- **API Documentation**: Swagger is integrated for live, interactive API documentation. This helped both backend and frontend teams to align on the contract and test endpoints efficiently.
+- **Testing**: We used JUnit and Mockito for writing unit tests. Key services and controllers (such as profile and forum features) were tested to ensure correctness and to prevent regressions.
+
+
 #### Frontend Development
 - We have tried to use latest tools like vite and avoided to use depreciated tools.
 - Also, we have designed a file structure system which allowed us to work more efficiently. We have categorized source code files into folders and introduced conventions for API calls and such. This enabled us being able to work independently on different features while following the same framework sufficed to get everything inplace.
