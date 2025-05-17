@@ -93,18 +93,18 @@ Use this page to structure and document your personal contributions.
 ---
 ## 👥 Team Members – Contributions Overview
 
-| Name                   | Bio Link | Efforts and Contributions Link |
+| Name                   | Bio Link | Efforts and Individual Contributions Link |
 |------------------------|----------|-------------------------------------------|
-| Asaf Kanlıpıçak        | [Bio](#) | [Efforts and Contributions](#)            |
-| İsmail Tarık Erkan     | [Bio](#) | [Efforts and Contributions](#)            |
-| Burak Tigin            | [Bio](#) | [Efforts and Contributions](#)            |
-| Enver Eren             | [Bio](#) | [Efforts and Contributions](#)            |
+| Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](#) |
+| İsmail Tarık Erkan     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-%C4%B0smail-Tar%C4%B1k-Erkan) | [Efforts and Contributions](#) |
+| Burak Tigin            | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) | [Efforts and Contributions](#) |
+| Enver Eren             | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren) | [Efforts and Contributions](#) |
 | Gökberk Yavuz          | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz-%E2%80%90-Individual-Contributions) |
-| Yağız Kaan Aydoğdu     | [Bio](#) | [Efforts and Contributions](#)            |
-| Mehmet Batuhan Çok     | [Bio](#) | [Efforts and Contributions](#)            |
-| Ömer Faruk Koramaz     | [Bio](#) | [Efforts and Contributions](#)            |
-| Ufuk Altunbulak        | [Bio](#) | [Efforts and Contributions](#)            |
-| Battal Hazar           | [Bio](#) | [Efforts and Contributions](#)            |
+| Yağız Kaan Aydoğdu     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu) | [Efforts and Contributions](#) |
+| Mehmet Batuhan Çok     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok) | [Efforts and Contributions](#) |
+| Ömer Faruk Koramaz     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz) | [Efforts and Contributions](#) |
+| Ufuk Altunbulak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak) | [Efforts and Contributions](#) |
+| Battal Hazar           | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR) | [Efforts and Contributions](#) |
 
 ---
 
