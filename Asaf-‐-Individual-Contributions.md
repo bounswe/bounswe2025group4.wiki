@@ -16,8 +16,14 @@
 | Created Meeting 2 Page    | [Issue #18](https://github.com/bounswe/bounswe2025group4/issues/18), [Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%232)
 | Create a user scenario    | [Issue #46](https://github.com/bounswe/bounswe2025group4/issues/46), [Wiki Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor) |
 | Create the initial  class diagram    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
-| Created Meeting 6 Page    | [Issue #70](https://github.com/bounswe/bounswe2025group4/issues/70), [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
-| Initialize Monorepo Structure    | [Issue # 72](https://github.com/bounswe/bounswe2025group4/issues/72), [PR #73](https://github.com/bounswe/bounswe2025group4/pull/73) |
+| Created Meeting 6 page    | [Issue #70](https://github.com/bounswe/bounswe2025group4/issues/70), [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
+| Initialize monorepo structure    | [Issue # 72](https://github.com/bounswe/bounswe2025group4/issues/72), [PR #73](https://github.com/bounswe/bounswe2025group4/pull/73) |
+| Implement job page endpoints    | [Issue # 103](https://github.com/bounswe/bounswe2025group4/issues/103), [PR #104](https://github.com/bounswe/bounswe2025group4/pull/104) |
+| Fix application endpoints    | [Issue # 132](https://github.com/bounswe/bounswe2025group4/issues/132), [PR #155](https://github.com/bounswe/bounswe2025group4/pull/155) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
