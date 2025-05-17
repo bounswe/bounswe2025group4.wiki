@@ -32,7 +32,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 
 #### **Technology Stack**
 - **Frontend**: React 19 with Vite, Material UI v7, Zustand for state management, and TanStack Query for data fetching.
-- **Backend**: Spring Boot with PostgreSQL for relational data management.
+- **Backend**: Spring Boot 3.4.5 with Java 17 as a core, Spring MVC for RESTful API development, OpenAPI/Swagger for API documentation, Spring Data JPA/Hibernate as an ORM, PostgreSQL as main database, JWT and Spring Security for authentication/authorization, JUnit 5 and Mockito for unit tests, Maven as dependency manager, Lombok, Caffeine, Spring Mail for the utilities.
 - **Mobile**: Flutter, Provider for state management.
 - **Tooling**: ESLint, Prettier, Husky (pre-commit hooks), and Vitest are used to maintain consistent code quality and enforce standards.
 
