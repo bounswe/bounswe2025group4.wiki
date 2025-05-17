@@ -15,7 +15,7 @@ Backend development (Profile and Forum features), unit testing, documentation of
 | Wrote user requirements | [#21](https://github.com/bounswe/bounswe2025group4/issues/21), [#35](https://github.com/bounswe/bounswe2025group4/issues/35) |
 | Created a user scenario and corresponding mockup | [#44](https://github.com/bounswe/bounswe2025group4/issues/44), [Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting) |
 | Created a sequence diagram | [#65](https://github.com/bounswe/bounswe2025group4/issues/65), [Sequence Diagram 1](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams) |
-| Create a draft use case diagram | [#55](https://github.com/bounswe/bounswe2025group4/issues/55), [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts) |
+| Created a draft use case diagram | [#55](https://github.com/bounswe/bounswe2025group4/issues/55), [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts) |
 | Reviewed, updated, and finalized the class diagram | [#77](https://github.com/bounswe/bounswe2025group4/issues/77), [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram) |
 | Implemented backend for profile page (entity, DTOs, service, controller, repository, api endpoints) | [#126](https://github.com/bounswe/bounswe2025group4/issues/126), [#128](https://github.com/bounswe/bounswe2025group4/pull/128) |
 | Implemented backend for forum page (entity, DTOs, service, controller, repository, api endpoints) | [#102](https://github.com/bounswe/bounswe2025group4/issues/102), [#109](https://github.com/bounswe/bounswe2025group4/pull/109) |
