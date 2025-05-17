@@ -246,8 +246,35 @@ Backend development (Profile and Forum features), unit testing, documentation of
 <details>
     <summary>Enver Eren</summary>
 
-[Bio](#)
-    
+## 👤 Enver Eren
+- **Bio**: [My Bio Page](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
+- **GitHub**: [@enverern](https://github.com/enverern)
+
+### 🧩 Responsibilities
+
+* Flutter mobile development for Forum and Profile modules.
+* Integrate external API (datamuse) to enhance in-app features.
+* Collaborate on Spring Boot backend enhancements to support functionality.
+* Configure the CI/CD pipeline for automated mobile testing via GitHub Actions.
+
+### ✅ Summary of Contributions
+
+| Task                                                                                   | Link                                                                                                                                                                  |
+|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Created personal wiki page “Enver Eren”                                                | [Issue #4](https://github.com/bounswe/bounswe2025group4/issues/4), [Wiki](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)                                 |
+| Standardized GitHub issue templates                                                    | [PR #30](https://github.com/bounswe/bounswe2025group4/pull/30)                                                                                                         |
+| Logged Meeting 5 agenda & notes                                                        | [Issue #57](https://github.com/bounswe/bounswe2025group4/issues/57)                                                                                                   |
+| **Software Requirements Specification** – contributed to defining and refining both user-oriented (functional) and system-level (non-functional) requirements in the project wiki | [Issue #21](https://github.com/bounswe/bounswe2025group4/issues/21), [Issue #35](https://github.com/bounswe/bounswe2025group4/issues/35), [Issue #51](https://github.com/bounswe/bounswe2025group4/issues/51), [Wiki](https://github.com/bounswe/bounswe2025group4/wiki/Requirements) |
+| Wrote user scenario for workplace review                                               | [Issue #45](https://github.com/bounswe/bounswe2025group4/issues/45), [Wiki](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Posting-an-Anonymous-Workplace-Review) |
+| Drafted Use-Case diagram                                                                | [Issue #52](https://github.com/bounswe/bounswe2025group4/issues/52), [Wiki](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Drafts)                  |
+| Created UML Sequence diagrams                                                           | [Issue #66](https://github.com/bounswe/bounswe2025group4/issues/66), [Wiki](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams#sequence-diagram-4-submit-workplace-review) |
+| **Forum Page Implementation (Mobile)** – screens for thread list, detail view, comment posting | [Issue #84](https://github.com/bounswe/bounswe2025group4/issues/84), [PR #159](https://github.com/bounswe/bounswe2025group4/pull/159), [Commit](https://github.com/bounswe/bounswe2025group4/pull/159/commits/7f37ef3ae6c7cf33e8a9dc14852d81f9cc752f3a#diff-9d1ca548ed3ab4733fc506fe532e8af96f167f7a64b3eb076f64affbfd961976) |
+| **Forum Page Improvements (Mobile)**  – bug fixes (new-thread button), utility enhancements (fetchUser, creatorId type safety), improved error messaging | [Issue #84](https://github.com/bounswe/bounswe2025group4/issues/84), [PR #159](https://github.com/bounswe/bounswe2025group4/pull/159), [Commits](https://github.com/bounswe/bounswe2025group4/compare/7f37ef3...e496b80) |
+| **Forum Backend Enhancements** – added timestamps, commentCount. GET `/api/threads/{id}` and POST `/api/threads/tags` added | [Issue #131](https://github.com/bounswe/bounswe2025group4/issues/131), [PR #162](https://github.com/bounswe/bounswe2025group4/pull/162) |
+| **Tag Recommendation & Filtering** – integrated external (Datamuse) API for tag suggestions in thread creation and mobile filter UI | [Issue #164](https://github.com/bounswe/bounswe2025group4/issues/164), [PR #167](https://github.com/bounswe/bounswe2025group4/pull/167) |
+| **Improved TagRecommendationService & Mockito Unit Tests** – refactored service and added tests | [Issue #164](https://github.com/bounswe/bounswe2025group4/issues/164), [PR #181](https://github.com/bounswe/bounswe2025group4/pull/181) |
+| **Mobile Profile Feature** – models, provider state management, UI components, photo upload, and forum-to-profile navigation | [PR #182](https://github.com/bounswe/bounswe2025group4/pull/182) |
+| **CI/CD Pipeline Setup (Mobile)** – configured GitHub Actions for automated test of the mobile app | [PR #199](https://github.com/bounswe/bounswe2025group4/pull/199) |
 </details>
 <details>
     <summary>Gökberk Yavuz</summary>
