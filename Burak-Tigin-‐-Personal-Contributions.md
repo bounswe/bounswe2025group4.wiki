@@ -11,7 +11,7 @@ Backend development (Profile and Forum features), unit testing, documentation of
 |------|------|
 |Created a Personal Wiki Page| [#3](https://github.com/bounswe/bounswe2025group4/issues/3),[Personal Wiki Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)|
 |Created a Template for Meeting Notes|[#15](https://github.com/bounswe/bounswe2025group4/issues/15), [Template](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes-Template)|
-|Documentes Meeting Notes 1|[#7](https://github.com/bounswe/bounswe2025group4/issues/7), [Meeting Note](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)|
+|Documented Meeting Notes 1|[#7](https://github.com/bounswe/bounswe2025group4/issues/7), [Meeting Note](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%231)|
 |Created a Template for Scenarios|[#39](https://github.com/bounswe/bounswe2025group4/issues/39), [Template](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-Template)|
 | Wrote user requirements | [#21](https://github.com/bounswe/bounswe2025group4/issues/21), [#35](https://github.com/bounswe/bounswe2025group4/issues/35) |
 | Created a user scenario and corresponding mockup | [#44](https://github.com/bounswe/bounswe2025group4/issues/44), [Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting) |
