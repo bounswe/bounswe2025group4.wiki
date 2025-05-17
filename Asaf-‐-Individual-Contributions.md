@@ -21,7 +21,7 @@
 | Implement job page endpoints    | [Issue # 103](https://github.com/bounswe/bounswe2025group4/issues/103), [PR #104](https://github.com/bounswe/bounswe2025group4/pull/104) |
 | Fix application endpoints    | [Issue # 132](https://github.com/bounswe/bounswe2025group4/issues/132), [PR #155](https://github.com/bounswe/bounswe2025group4/pull/155) |
 | Implement mentorship endpoints    | [Issue # 140](https://github.com/bounswe/bounswe2025group4/issues/140), [PR #141](https://github.com/bounswe/bounswe2025group4/pull/141) |
-| Class Diagrams    | [Wiki](...) |
+| Fix mentorship endpoint parameters   | [Issue # 152](https://github.com/bounswe/bounswe2025group4/issues/152), [PR #153](https://github.com/bounswe/bounswe2025group4/pull/153) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
