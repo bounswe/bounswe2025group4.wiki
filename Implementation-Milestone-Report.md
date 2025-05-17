@@ -63,7 +63,7 @@ We followed a layered architecture to improve modularity and maintainability. Th
 - **Security**: The application uses JWT-based authentication to secure endpoints. Only authenticated users can access protected routes, and roles are validated accordingly.
 - **REST Principles**: We designed the API endpoints to comply with REST standards, including proper usage of HTTP verbs and status codes.
 - **Exception Handling**: We implemented centralized and descriptive exception handling. Custom exceptions are thrown for cases like unauthorized access or entity not found, ensuring client-side clarity.
-- **API Documentation**: Swagger is integrated for live, interactive API documentation. This helped both backend and frontend teams to align on the contract and test endpoints efficiently.
+- **API Documentation**: [Swagger](https://bounswe2025group4-327739565032.europe-west1.run.app/swagger-ui/index.html#) is integrated for live, interactive API documentation. This helped both backend and frontend teams to align on the contract and test endpoints efficiently.
 - **Testing**: We used JUnit and Mockito for writing unit tests. Key services and controllers were tested to ensure correctness.
 
 
