@@ -280,6 +280,29 @@ Mobile team lead and wiki documentation.
 <details>
     <summary>Mehmet Batuhan Çok</summary>
 
+### 👤 **Mehmet Batuhan ÇOK**
+
+- **GitHub Profile**: [@mbatuhancok](https://github.com/mbatuhancok)
+
+#### Responsibilities  
+Mobile development and enhancing documentation/wiki.
+
+#### Contributions
+
+| Contribution Description | Link to Artifact |
+|--------------------------|------------------|
+| Attended all team meetings except two | [Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki#-meeting-notes) |
+| Created elicitation questions to clarify project scope and requirements | [Issue #20](https://github.com/bounswe/bounswe2025group4/issues/20) |
+| Created a sequence diagram for a core system interaction | [Issue #67](https://github.com/bounswe/bounswe2025group4/issues/67) |
+| Designed initial UI/UX mockups for mobile screens | [Issue #88](https://github.com/bounswe/bounswe2025group4/issues/88) |
+| Implemented onboarding, sign-in, and registration flow | [Issue #89](https://github.com/bounswe/bounswe2025group4/issues/89), [PR #91](https://github.com/bounswe/bounswe2025group4/pull/91) |
+| Improved the layout and visuals of the main wiki landing page | [Issue #100](https://github.com/bounswe/bounswe2025group4/issues/100) |
+| Implemented mentorship status field and created API for updating it | [Issue #120](https://github.com/bounswe/bounswe2025group4/issues/120), [PR #123](https://github.com/bounswe/bounswe2025group4/pull/123) |
+| Updated mentorship role logic and default values in user model | [Issue #139](https://github.com/bounswe/bounswe2025group4/issues/139) |
+| Developed workplace screen using mock data (dropped from milestone) | [Issue #142](https://github.com/bounswe/bounswe2025group4/issues/142) |
+| Integrated external motivational quote API into onboarding screen | [Issue #145](https://github.com/bounswe/bounswe2025group4/issues/145), [PR #146](https://github.com/bounswe/bounswe2025group4/pull/146) |
+
+
 [Bio](#)
     
 </details>
