@@ -25,7 +25,7 @@
 | Deploy cloud database   | [Issue #185](https://github.com/bounswe/bounswe2025group4/issues/185), [Commit](https://github.com/bounswe/bounswe2025group4/commit/d7b07b1f34bf8c4dee322f85d261e8c1ec69a521) |
 | Deploy backend    | [Issue #189](https://github.com/bounswe/bounswe2025group4/issues/189) |
 | Deploy frontend   | [Issue #190](https://github.com/bounswe/bounswe2025group4/issues/190), [Commit](https://github.com/bounswe/bounswe2025group4/commit/fd8f9d93ed29690ede7dc63e4410a5ba7b144750) |
-| Class Diagrams    | [Wiki](...) |
+| Implement unit tests for job    | [Issue #192](https://github.com/bounswe/bounswe2025group4/issues/192), [PR #196](https://github.com/bounswe/bounswe2025group4/pull/196) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
