@@ -3,12 +3,22 @@
 - **GitHub**: [@Asaf31214](https://github.com/Asaf31214)
 
 ### 🧩 Responsibilities
-Backend development (auth, API structure), database schema, and wiki documentation.
+* Repository: Initializing and preparing the repository for people to work on.
+* Backend development: Implementing, testing and fixing the feature endpoints. 
+* Devops: Integrating a continuous deployment for backend and frontend apps.
 
 ### ✅ Summary of Contributions
 
 | Task              | Link       |
 |-------------------|------------|
-| Setup REST API    | [PR #12](...) |
-| Auth Endpoints    | [PR #15](...) |
+| Attended all meetings    | [Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki#-meeting-notes) |
+| Created personal wiki page    | [Issue #5](https://github.com/bounswe/bounswe2025group4/issues/5) |
+| Created Meeting 2 Page    | [Issue #18](https://github.com/bounswe/bounswe2025group4/issues/18), [Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%232)
+| Create a user scenario    | [Issue #46](https://github.com/bounswe/bounswe2025group4/issues/46), [Wiki Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor) |
+| Create the initial  class diagram    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
+| Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
