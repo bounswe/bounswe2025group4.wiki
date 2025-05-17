@@ -11,6 +11,7 @@ As of now, we have completed the core infrastructure for backend and frontend de
 
 | Deliverable | Status |
 |------------|--------|
+|Elicitation Questions|✅ [Completed](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)|
 | Requirements Documentation | ✅ [Completed](https://github.com/bounswe/bounswe2025group4/wiki/Requirements) |
 | Roadmap & Task Breakdown | ✅ Published in [Github Roadmap](https://github.com/orgs/bounswe/projects/111/views/3?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=192515257) |
 | GitHub Issues / PR Templates | ✅ In use |
