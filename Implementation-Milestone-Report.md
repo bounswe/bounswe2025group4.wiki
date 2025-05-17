@@ -361,6 +361,12 @@ Mobile development and enhancing documentation/wiki.
 | Frontend Page İmplementation | [Issue #98](https://github.com/bounswe/bounswe2025group4/issues/98)|
 
 </details>
+<details>
+    <summary>Sezer Çot</summary>
+
+[Bio](#)
+    
+</details>
 
 ---
 
