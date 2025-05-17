@@ -313,12 +313,6 @@ Mobile development and enhancing documentation/wiki.
     
 </details>
 <details>
-    <summary>İsmail Tarık Erkan</summary>
-
-[Bio](#)
-    
-</details>
-<details>
     <summary>Battal Hazar</summary>
 ## 👤 [Battal hazar]
 
@@ -343,20 +337,6 @@ Mobile development and enhancing documentation/wiki.
 | Frontend Page İmplementation | [Issue #98](https://github.com/bounswe/bounswe2025group4/issues/98)|
 
 </details>
-
-.old
-| Name                   | Bio Link | Efforts and Individual Contributions Link |
-|------------------------|----------|-------------------------------------------|
-| Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-%E2%80%90-Individual-Contributions) |
-| İsmail Tarık Erkan     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-%C4%B0smail-Tar%C4%B1k-Erkan) | [Efforts and Contributions](#) |
-| Burak Tigin            | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Burak-Tigin-%E2%80%90-Personal-Contributions) |
-| Enver Eren             | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren) | [Efforts and Contributions](#) |
-| Gökberk Yavuz          | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/G%C3%B6kberk-Yavuz-%E2%80%90-Individual-Contributions) |
-| Yağız Kaan Aydoğdu     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu) | [Efforts and Contributions](#) |
-| Mehmet Batuhan Çok     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok) | [Efforts and Contributions](#) |
-| Ömer Faruk Koramaz     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz) | [Efforts and Contributions](#) |
-| Ufuk Altunbulak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Ufuk-Altunbulak) | [Efforts and Contributions](#) |
-| Battal Hazar           | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Battal-HAZAR) | [Efforts and Contributions](#) |
 
 ---
 
