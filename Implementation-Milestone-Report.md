@@ -88,6 +88,19 @@ Our roadmap is documented at [Github Roadmap](https://github.com/orgs/bounswe/pr
 
 We use issues and PRs with checklists to indicate completion and include relevant context from the roadmap in each PR.
 
+We have created 3 milestones for the implementation phase.
+1. [Repo Initialization](https://github.com/bounswe/bounswe2025group4/milestone/1)
+  - This milestone includes initializing the monorepo structure, initializing all three projects using suitable tools.
+  - Also, we have created the database structure in PostgreSQL using the previous work about the UML diagrams.
+2. [Implementation of Core Features](https://github.com/bounswe/bounswe2025group4/milestone/2)
+  - This was the longest part of our implementation.
+  - This included implementing pages for all features in the frontend and mobile, ensuring a good UI and UX design, and creating endpoints in the backend.
+  - We have also fetched data from external APIs such as ZenQuotes in this stage.
+3. [Deployment and Test](https://github.com/bounswe/bounswe2025group4/milestone/6)
+  - We have written unit tests for frontend and backend, ensuring our apps work as intended.
+  - Finally, we have deployed our app to Google Cloud.
+  - Starting from the deployment, since we were all working on the same instance, for testing and demo purposes, we have generated realistic mock data for our app, and injected it into the app via direct SQL queries. Our restrictive database design allowed us to do that, elliminating any invalid entries.
+
 ---
 
 ## 3. 👤 Individual Contributions
