@@ -24,8 +24,8 @@ As of now, we have completed the core infrastructure for backend and frontend de
 | Web Frontend (React 19 + Vite) | ✅ [Deployed](https://bounswe2025group4front-327739565032.europe-west1.run.app/) |
 | Mobile Frontend | ✅ [Released](https://github.com/bounswe/bounswe2025group4/releases/tag/v1.1.0) |
 | Wiki Documentation | ✅ Available and maintained |
-| Dockerization | ✅ Complete |
-| Test Infrastructure | ✅ Complete |
+| Dockerization | ✅ Completed |
+| Test Infrastructure | ✅ Completed |
 | Demo Video | ✅ [Completed](https://drive.google.com/drive/folders/1qfRecLNMqmM69j8AmhjgdfQQz-ODeDXT?usp=sharing) |
 
 ### c. Key Decisions and Conventions
