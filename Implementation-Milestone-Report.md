@@ -57,13 +57,20 @@ The **GitHub Wiki** serves as a central knowledge base. It includes:
 #### Frontend Development
 - We have tried to use latest tools like vite and avoided to use depreciated tools.
 - Also, we have designed a file structure system which allowed us to work more efficiently. We have categorized source code files into folders and introduced conventions for API calls and such. This enabled us being able to work independently on different features while following the same framework sufficed to get everything inplace.
+- We have used MUI component library to speed up our development process, given the tight schedule. Rather than concerning about the design more, we chose to focus on functionalities using the components from the library.
+- We have written unit tests using vitest, and we have tried to make them as extensive as possible.
 
 ### d. Group Challenges
 
+#### Management Issues
 - We initially struggled with GitHub Projects and roadmap usage. We resolved this by planning ahead in the meetings and subplanning of the activities of teams. For example, in the frontend part, we tracked our process by creating a structured `ROADMAP.md` file in the repo.
+
+#### Backend
 - API design involved intensive discussion due to the number of different user roles. We adopted a role-based access approach.
 - Coordinating design changes across frontend and backend teams required more frequent integration tests and sync calls.
 
+#### External Factors
+Due to extraordinary events in Türkiye, our progress was halted, resulting in a huge time loss. After we have settled down, we have conducted a meeting to immediately form development groups and begin implementation as soon as possible. However, nearly a month was lost in the process, and we have tried to do our best in the remaining time frame.
 ---
 
 ## 2. 📅 Project Plan
