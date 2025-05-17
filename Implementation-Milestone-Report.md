@@ -162,6 +162,48 @@ Here are the individual contributions of each team member.
 
     
 </details>
+
+## 👤 [Sezer Çot]
+
+- **GitHub**: [@Asaf31214](https://github.com/cotsezer)
+
+### 🧩 Responsibilities
+* Wiki: : Reviewing class and sequence diagrams to ensure they are ready for backend implementation.
+* Repository: Re-initializing and preparing the backend repository as a modular monolith using Spring, providing the initial classes as examples.
+* Backend  Implementing, testing, and fixing feature endpoints in the backend.
+* Devops: Dockerizing the backend application both backend application.
+
+### ✅ Summary of Contributions
+
+| Task              | Link       |
+|-------------------|------------|
+| Attended 8 out of 9 meetings.    | [Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki#-meeting-notes) |
+| Prepare Scenarios    | [Issue #25](https://github.com/bounswe/bounswe2025group4/issues/25) |
+| Introduce yourself    | [Issue #27](https://github.com/bounswe/bounswe2025group4/issues/27) |
+| Pre-Meeting Issue Template    | [Issue #32](https://github.com/bounswe/bounswe2025group4/issues/32) |
+| Create Class Diagram - Review    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
+| Backend API Gateway   | [Issue #78](https://github.com/bounswe/bounswe2025group4/issues/78) |
+| Backend Config Server    | [Issue #79](https://github.com/bounswe/bounswe2025group4/issues/79) |
+| Backend Database Connection    | [Issue #80](https://github.com/bounswe/bounswe2025group4/issues/80) |
+| User CRUD endpoints    | [Issue #92](https://github.com/bounswe/bounswe2025group4/issues/92), [Commit #98f466f] (https://github.com/bounswe/bounswe2025group4/commit/98f466fd01ebbf0984cd8ec71312b5a7258ca09e) |
+| Job Post endpoints    | [Issue #93](https://github.com/bounswe/bounswe2025group4/issues/93), [Commit #04a0a8c](https://github.com/bounswe/bounswe2025group4/commit/04a0a8c5fdda94908985693f439d916955b254c4) |
+| Login and Register Endpoints   | [Issue #95](https://github.com/bounswe/bounswe2025group4/issues/95), [PR #141](https://github.com/bounswe/bounswe2025group4/pull/141) |
+| Dockerfile   | [Issue #99](https://github.com/bounswe/bounswe2025group4/issues/99), [Commit #8e984f8](https://github.com/bounswe/bounswe2025group4/commit/8e984f8625af29046efac6b5e76a388d8cbc8c65) |
+| Job Page Endpoints - Review   | [Issue #103](https://github.com/bounswe/bounswe2025group4/issues/103), [PR #104](https://github.com/bounswe/bounswe2025group4/pull/104) |
+| Reset Password Flow Implementation    | [Issue #118](https://github.com/bounswe/bounswe2025group4/issues/118 , [PR #151]
+(https://github.com/bounswe/bounswe2025group4/pull/151)|
+| Application Endpoints Require Unnecessary Fields   | [Issue #132](https://github.com/bounswe/bounswe2025group4/pull/132), [PR #177](https://github.com/bounswe/bounswe2025group4/pull/177) |
+| Uninformative API Error Responses    | [Issue #134](https://github.com/bounswe/bounswe2025group4/issues/134), [PR #135](https://github.com/bounswe/bounswe2025group4/pull/135) |
+| Missing Endpoints for Mentorship - Review  | [Issue #160](https://github.com/bounswe/bounswe2025group4/issues/160) |
+| Update Registration Flow with Profile Fields    | [Issue #168](https://github.com/bounswe/bounswe2025group4/issues/168), [PR #175](https://github.com/bounswe/bounswe2025group4/pull/175 |
+| Unnecessary Fields in Job Post Endpoints & Missing Posted Date    | [Issue #174](https://github.com/bounswe/bounswe2025group4/issues/174), [PR #177](https://github.com/bounswe/bounswe2025group4/pull/177) |
+| Implement Unit Tests for UserService and UserController    | [Issue #174](https://github.com/bounswe/bounswe2025group4/issues/191), [PR #193](https://github.com/bounswe/bounswe2025group4/pull/193) |
+| Testing for scrum (empty issue)    | [Issue #197](https://github.com/bounswe/bounswe2025group4/issues/197) |
+
+</details>
+
+
+
 <details>
     <summary>İsmail Tarık Erkan</summary>
 
@@ -361,12 +403,7 @@ Mobile development and enhancing documentation/wiki.
 | Frontend Page İmplementation | [Issue #98](https://github.com/bounswe/bounswe2025group4/issues/98)|
 
 </details>
-<details>
-    <summary>Sezer Çot</summary>
 
-[Bio](#)
-    
-</details>
 
 ---
 
