@@ -155,6 +155,11 @@ Use this page to structure and document your personal contributions.
 | Docker | Deployment | ⭐⭐⭐⭐☆ (Enabled environment parity early on) |
 | GitHub Actions | CI/CD | ⭐⭐⭐☆☆ (Requires better test coverage integration) |
 
+#### React + MUI
+Using React.js as a framwork enabled us to write more structured code rather than actual HTML+CSS+JS stack. We have felt that in all stages, and we saw that it is just a better way of developing web applications.
+
+Besides, we did not have much time to design our pages, and we have no expertise about aesthetic design. Thus, from the beginning, we have chosen the Material UI library, which enables us to use hundreds of components and icons. This really helped our progress, however, modifying the appearance of the components was harder than we have thought. So, we have basically used the default appearance of the library. Furthermore, due to changes and updates in the library, AI tools struggled to help us developing UI.
+
 ### Lessons Learned
 
 - Our PR process matured significantly. Using a branch naming convention (`feat/<id>-desc`) helped organize work.
