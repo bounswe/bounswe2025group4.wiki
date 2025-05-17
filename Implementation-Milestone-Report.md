@@ -129,7 +129,7 @@ Here are the individual contributions of each team member.
 <details>
     <summary>Asaf Kanlıpıçak</summary>
 
-## 👤 [Asaf Kanlıpıçak]
+## 👤 **Asaf Kanlıpıçak**
 
 - **GitHub**: [@Asaf31214](https://github.com/Asaf31214)
 
@@ -171,7 +171,7 @@ Here are the individual contributions of each team member.
 <details>
     <summary>Burak Tigin</summary>
 
-### 👤 **[Burak Tigin]**
+### 👤 **Burak Tigin**
 
 - **GitHub Profile**: [@buraktigin](https://github.com/buraktigin)
 
@@ -241,7 +241,7 @@ Mobile team lead and wiki documentation.
 <details>
     <summary>Yağız Kaan Aydoğdu</summary>
 
-### 👤 Yağız Kaan Aydoğdu (Frontend Team)
+### 👤 **Yağız Kaan Aydoğdu (Frontend Team)**
 
 - **Bio**: [My Bio Page](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
 - **GitHub**: [@ykaydogdu](https://github.com/ykaydogdu)
