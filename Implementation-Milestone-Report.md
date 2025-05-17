@@ -162,10 +162,12 @@ Here are the individual contributions of each team member.
 
     
 </details>
+<details>
+    <summary>Sezer Çot</summary>
 
 ## 👤 [Sezer Çot]
 
-- **GitHub**: [@Asaf31214](https://github.com/cotsezer)
+- **GitHub**: [@cotsezer](https://github.com/cotsezer)
 
 ### 🧩 Responsibilities
 * Wiki: : Reviewing class and sequence diagrams to ensure they are ready for backend implementation.
