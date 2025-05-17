@@ -95,7 +95,7 @@ Use this page to structure and document your personal contributions.
 
 | Name                   | Bio Link | Efforts and Individual Contributions Link |
 |------------------------|----------|-------------------------------------------|
-| Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](#) |
+| Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-%E2%80%90-Individual-Contributions) |
 | İsmail Tarık Erkan     | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-%C4%B0smail-Tar%C4%B1k-Erkan) | [Efforts and Contributions](#) |
 | Burak Tigin            | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) | [Efforts and Contributions](#) |
 | Enver Eren             | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren) | [Efforts and Contributions](#) |
