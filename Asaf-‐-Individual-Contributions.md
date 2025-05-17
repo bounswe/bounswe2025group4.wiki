@@ -3,6 +3,7 @@
 - **GitHub**: [@Asaf31214](https://github.com/Asaf31214)
 
 ### 🧩 Responsibilities
+* Wiki: Taking parts of diagram tasks
 * Repository: Initializing and preparing the repository for people to work on.
 * Backend development: Implementing, testing and fixing the feature endpoints. 
 * Devops: Integrating a continuous deployment for backend and frontend apps.
@@ -27,5 +28,3 @@
 | Deploy frontend   | [Issue #190](https://github.com/bounswe/bounswe2025group4/issues/190), [Commit](https://github.com/bounswe/bounswe2025group4/commit/fd8f9d93ed29690ede7dc63e4410a5ba7b144750) |
 | Implement unit tests for job    | [Issue #192](https://github.com/bounswe/bounswe2025group4/issues/192), [PR #196](https://github.com/bounswe/bounswe2025group4/pull/196) |
 | Generate Mock Data    | [Issue #198](https://github.com/bounswe/bounswe2025group4/issues/198) |
-| Class Diagrams    | [Wiki](...) |
-| Class Diagrams    | [Wiki](...) |
