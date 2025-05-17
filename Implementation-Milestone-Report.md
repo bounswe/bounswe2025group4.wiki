@@ -124,6 +124,69 @@ Use this page to structure and document your personal contributions.
 ---
 ## 👥 Team Members – Contributions Overview
 
+Here are the individual contributions of each team member.
+<details>
+    <summary>Asaf Kanlıpıçak</summary>
+
+[Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
+    
+</details>
+<details>
+    <summary>İsmail Tarık Erkan</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Burak Tigin</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Enver Eren</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Gökberk Yavuz</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Yağız Kaan Aydoğdu</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Mehmet Batuhan Çok</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Ömer Faruk Koramaz</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>İsmail Tarık Erkan</summary>
+
+[Bio](#)
+    
+</details>
+<details>
+    <summary>Battal Hazar</summary>
+
+[Bio](#)
+    
+</details>
+
+.old
 | Name                   | Bio Link | Efforts and Individual Contributions Link |
 |------------------------|----------|-------------------------------------------|
 | Asaf Kanlıpıçak        | [Bio](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-%E2%80%90-Individual-Contributions) |
