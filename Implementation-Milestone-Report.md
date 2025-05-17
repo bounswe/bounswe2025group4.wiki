@@ -187,7 +187,7 @@ Here are the individual contributions of each team member.
 | Backend API Gateway   | [Issue #78](https://github.com/bounswe/bounswe2025group4/issues/78) |
 | Backend Config Server    | [Issue #79](https://github.com/bounswe/bounswe2025group4/issues/79) |
 | Backend Database Connection    | [Issue #80](https://github.com/bounswe/bounswe2025group4/issues/80) |
-| User CRUD endpoints    | [Issue #92](https://github.com/bounswe/bounswe2025group4/issues/92), [Commit #98f466f] (https://github.com/bounswe/bounswe2025group4/commit/98f466fd01ebbf0984cd8ec71312b5a7258ca09e) |
+| User CRUD endpoints    | [Issue #92](https://github.com/bounswe/bounswe2025group4/issues/92), [Commit #98f466f](https://github.com/bounswe/bounswe2025group4/commit/98f466fd01ebbf0984cd8ec71312b5a7258ca09e) |
 | Job Post endpoints    | [Issue #93](https://github.com/bounswe/bounswe2025group4/issues/93), [Commit #04a0a8c](https://github.com/bounswe/bounswe2025group4/commit/04a0a8c5fdda94908985693f439d916955b254c4) |
 | Login and Register Endpoints   | [Issue #95](https://github.com/bounswe/bounswe2025group4/issues/95), [PR #141](https://github.com/bounswe/bounswe2025group4/pull/141) |
 | Dockerfile   | [Issue #99](https://github.com/bounswe/bounswe2025group4/issues/99), [Commit #8e984f8](https://github.com/bounswe/bounswe2025group4/commit/8e984f8625af29046efac6b5e76a388d8cbc8c65) |
