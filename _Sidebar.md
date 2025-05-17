@@ -7,6 +7,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 - [Project Plan](https://github.com/bounswe/bounswe2025group4/wiki/Project-Plan)
+- [Implementation Milestone Report](https://github.com/bounswe/bounswe2025group4/wiki/Implementation-Milestone-Report)
 
 ## 📘 User Scenarios
 - [Applying for a Job Posting](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Applying-for-a-Job-Posting)
