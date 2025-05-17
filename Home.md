@@ -24,6 +24,8 @@ Our mission is to support transparent hiring practices and help users build mean
 
 [Communication Plan](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan)
 
+[Implementation Milestone Report](https://github.com/bounswe/bounswe2025group4/wiki/Implementation-Milestone-Report)
+
 ---
 
 ## 📌 Table of Contents
