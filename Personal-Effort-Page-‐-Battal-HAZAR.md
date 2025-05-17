@@ -1,6 +1,6 @@
 ## 👤 [Battal hazar]
 
-- **GitHub**: [@Asaf31214](https://github.com/Asaf31214)
+- **GitHub**: [@battal255](https://github.com/battal255)
 
 ### 🧩 Responsibilities
 * Wiki: Taking parts of diagram tasks
