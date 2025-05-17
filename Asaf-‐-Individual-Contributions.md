@@ -17,7 +17,7 @@
 | Create a user scenario    | [Issue #46](https://github.com/bounswe/bounswe2025group4/issues/46), [Wiki Scenario](https://github.com/bounswe/bounswe2025group4/wiki/Scenario-%E2%80%90-Accepting-or-Declining-a-Mentorship-Request-as-a-Mentor) |
 | Create the initial  class diagram    | [Issue #47](https://github.com/bounswe/bounswe2025group4/issues/47) |
 | Created Meeting 6 Page    | [Issue #70](https://github.com/bounswe/bounswe2025group4/issues/70), [Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-%236)
-| Class Diagrams    | [Wiki](...) |
+| Initialize Monorepo Structure    | [Issue # 72](https://github.com/bounswe/bounswe2025group4/issues/72), [PR #73](https://github.com/bounswe/bounswe2025group4/pull/73) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
 | Class Diagrams    | [Wiki](...) |
