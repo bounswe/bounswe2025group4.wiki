@@ -170,7 +170,7 @@ Here are the individual contributions of each team member.
 - **GitHub**: [@cotsezer](https://github.com/cotsezer)
 
 ### 🧩 Responsibilities
-* Wiki: : Reviewing class and sequence diagrams to ensure they are ready for backend implementation.
+* Wiki: Reviewing class and sequence diagrams to ensure they are ready for backend implementation.
 * Repository: Re-initializing and preparing the backend repository as a modular monolith using Spring, providing the initial classes as examples.
 * Backend  Implementing, testing, and fixing feature endpoints in the backend.
 * Devops: Dockerizing the backend application both backend application.
