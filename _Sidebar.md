@@ -35,6 +35,12 @@
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
 - [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
+</details>
+
+<details>
+    <summary>Gökberk Yavuz</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Gökberk-Yavuz)
 
 </details>
 
