@@ -49,7 +49,7 @@
 ## 📝 Lab Reports
 
 ## 💬 Communication
-- [Communication Plan](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies)
+- [Communication Plan and Development Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies)
 
 ## 🗂 Archive
 - [CMPE352 Legacy Content](https://github.com/bounswe/bounswe2025group4/wiki/Archive-Home-(CMPE-352-Legacy-Content))
