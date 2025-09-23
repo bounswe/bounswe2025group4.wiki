@@ -1,0 +1,4 @@
+- Provided ideas for the branching and development conventions
+- Edited wiki home page and sidebar [#208](https://github.com/bounswe/bounswe2025group4/issues/208)
+- Moved the legacy content to archive [Archive](https://github.com/bounswe/bounswe2025group4/wiki/Archive-Home-(CMPE-352-Legacy-Content)
+- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
