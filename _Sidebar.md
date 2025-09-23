@@ -41,6 +41,7 @@
     <summary>Gökberk Yavuz</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Gökberk-Yavuz)
+- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-G%C3%B6kberk-Yavuz)
 
 </details>
 
