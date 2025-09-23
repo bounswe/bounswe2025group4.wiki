@@ -45,6 +45,13 @@
 
 </details>
 
+<details>
+    <summary>Burcu Kılıç</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Burcu-K%C4%B1l%C4%B1%C3%A7)
+
+</details>
+
 ## 📅 Meeting Notes
 
 ## 📝 Lab Reports
