@@ -1,4 +1,4 @@
-## Communication Plan and Policies
+## Communication Plan
 
 ### 1. Weekly In-Person Meetings
 
