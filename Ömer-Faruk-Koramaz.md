@@ -17,4 +17,5 @@ Passionate about developing AI models, training deep learning architectures, and
 
 ## **Contact**  
 📧 Email: koramazomerfaruk@gmail.com  
-🔗 GitHub: [koramazzz](https://github.com/koramazzz)
+🔗 LinkedIn: [koramazzz](https://www.linkedin.com/in/omerfarukkoramaz)
+
