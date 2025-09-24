@@ -94,7 +94,7 @@ Our mission is to support transparent hiring practices and help users build mean
 ## 📝 Lab Reports
 
 ---
-
+1. [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab1)
 ---
 
 ## 🗂 Archive (CMPE352 Legacy Content)
