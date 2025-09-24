@@ -1,5 +1,5 @@
 # Intro
-Hello! I am a third grade Computer Engineering student at Boğaziçi University. I have experience in working with teams, which makes me a good team member.
+Hello! I am a fourth grade Computer Engineering student at Boğaziçi University. I have experience in working with teams, which makes me a good team member.
 
 # Skills
 - Python
