@@ -89,6 +89,12 @@
 - [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1--%E2%80%90-%C3%96mer-Faruk-Koramaz)
 </details>
 
+<details>
+    <summary>Asaf Kanlıpıçak</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-Kanlipicak)
+</details>
+
 ## 📅 Meeting Notes
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
 
