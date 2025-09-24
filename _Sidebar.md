@@ -67,7 +67,12 @@
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
 - [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Enver-Eren)
 </details>
+<details>
+    <summary>Hande Karabul</summary>
 
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Hande-Karabul)
+- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Hande-Karabul)
+</details>
 
 
 ## 📅 Meeting Notes
