@@ -1,0 +1,3 @@
+- Provided ideas for the branching and development conventions
+- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
+- Created rough [plan](https://github.com/bounswe/bounswe2025group4/milestones) for the project
