@@ -81,7 +81,7 @@ Our mission is to support transparent hiring practices and help users build mean
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)  
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)  
 - [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/Burcu-K%C4%B1l%C4%B1%C3%A7)
--
+- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/Hande-Karabul)  
 
 ---
 
