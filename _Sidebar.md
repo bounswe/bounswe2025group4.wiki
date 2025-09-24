@@ -82,6 +82,12 @@
 - [Lab 1]()
 </details>
 
+<details>
+    <summary>Ömer Faruk Koramaz</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
+- [Lab 1]()
+</details>
 
 ## 📅 Meeting Notes
 
