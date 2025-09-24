@@ -1,5 +1,5 @@
-- Provided ideas for the branching and development conventions -> [Development Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies#development-policies)
-- Edited wiki home page and sidebar [#208](https://github.com/bounswe/bounswe2025group4/issues/208)
-- Moved the legacy content to [Archive](https://github.com/bounswe/bounswe2025group4/wiki/Archive-Home-(CMPE-352-Legacy-Content))
-- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
-- Added action issue links to the [meeting notes](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
+- Participated in discussions about domain teams and development conventions
+- Edited wiki home page and sidebar and archived the legacy content [#208](https://github.com/bounswe/bounswe2025group4/issues/208)
+- Created the personal folder creation convention and parent issue [#209](https://github.com/bounswe/bounswe2025group4/issues/209)
+- Created my personal folder in the sidebar [#210](https://github.com/bounswe/bounswe2025group4/issues/210)
+- Added action issue links to the meeting notes [#204](https://github.com/bounswe/bounswe2025group4/issues/204)
