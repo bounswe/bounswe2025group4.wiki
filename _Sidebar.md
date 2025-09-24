@@ -74,6 +74,13 @@
 - [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Hande-Karabul)
 </details>
 
+<details>
+    <summary>İsmail Tarık Erkan</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-İsmail-Tarık-Erkan)
+- [Lab 1]()
+</details>
+
 
 ## 📅 Meeting Notes
 
