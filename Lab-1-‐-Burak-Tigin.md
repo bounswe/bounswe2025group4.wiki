@@ -1,4 +1,4 @@
-- Participated in the Tuesday lab meeting discussions on the Lab 1 Guidelines.
+- Participated in the lab meeting discussions on the Lab 1 Guidelines.
 - Created my own personal folder on the sidebar. [#214](https://github.com/bounswe/bounswe2025group4/issues/214)
 - Created my personal introduction page. [#214](https://github.com/bounswe/bounswe2025group4/issues/214)
 - Identified and removed old branches in the repository that are no longer in use. [#218](https://github.com/bounswe/bounswe2025group4/issues/218)
