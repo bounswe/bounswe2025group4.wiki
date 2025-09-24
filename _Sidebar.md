@@ -59,6 +59,7 @@
     <summary>Burak Tigin</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
+- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Burak-Tigin)
 
 </details>
 <details>
