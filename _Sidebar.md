@@ -92,7 +92,7 @@
 <details>
     <summary>Asaf Kanlıpıçak</summary>
 
-- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Asaf-Kanlipicak)
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
 </details>
 
 ## 📅 Meeting Notes
