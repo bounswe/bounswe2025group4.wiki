@@ -53,6 +53,17 @@
 
 </details>
 
+</details>
+
+<details>
+    <summary>Burak Tigin</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
+
+</details>
+
+
+
 ## 📅 Meeting Notes
 
 ## 📝 Lab Reports
