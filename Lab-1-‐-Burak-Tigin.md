@@ -1,0 +1,3 @@
+- Participate in the Tuesday lab meeting discussions on the Lab 1 Guidelines.
+- Created my personal info page. [#214](https://github.com/bounswe/bounswe2025group4/issues/214)
+- Identify and remove old branches in the repository that are no longer in use. [#218](https://github.com/bounswe/bounswe2025group4/issues/218)
