@@ -1,0 +1,3 @@
+- Moved the last semester's code to /archive folder [#203](https://github.com/bounswe/bounswe2025group4/issues/203)
+- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
+- Added my Lab 1 contributions and Personal Information page within the folder. [#217](https://github.com/bounswe/bounswe2025group4/issues/217)
