@@ -61,6 +61,12 @@
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin)
 
 </details>
+<details>
+    <summary>Enver Eren</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
+- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Enver-Eren)
+</details>
 
 
 
