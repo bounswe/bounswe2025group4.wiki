@@ -57,3 +57,9 @@
 - Created my Lab 1 contribution page and Personal Information page in the wiki. And added it to the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit). [#212](https://github.com/bounswe/bounswe2025group4/issues/212)
 - Created an agenda and a poll to decide the time for the next meeting. [#207](https://github.com/bounswe/bounswe2025group4/issues/207)
 - Added myself to the Team Members in [Wiki Home Page](https://github.com/bounswe/bounswe2025group4/wiki).
+
+## Ömer Faruk Koramaz
+
+- Provided ideas for the branching and development conventions
+- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
+- Created rough [plan](https://github.com/bounswe/bounswe2025group4/milestones) for the project.
