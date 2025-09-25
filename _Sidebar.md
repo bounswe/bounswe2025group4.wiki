@@ -96,6 +96,13 @@
 - [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Asaf-Kanlipicak)
 </details>
 
+<details>
+    <summary>Mehmet Batuhan Çok</summary>
+
+- [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
+
+</details>
+
 ## 📅 Meeting Notes
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
 
