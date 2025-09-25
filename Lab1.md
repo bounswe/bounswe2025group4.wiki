@@ -29,3 +29,10 @@
 - Contributed to outlining the overall scope of milestones.
 - Created a clear and complete ordered list of all team members.[#223](https://github.com/bounswe/bounswe2025group4/issues/223)
 - Completed my Lab 1 contributions and set up my Personal Information page.[#215](https://github.com/bounswe/bounswe2025group4/issues/215)
+
+## Gökberk Yavuz
+
+- Actively participated in discussions regarding the Lab 1 Guidelines.
+- Created my dedicated folder in the project repository. [#211](https://github.com/bounswe/bounswe2025group4/issues/211)
+- Added my Lab 1 contributions and Personal Information page within the folder. [#211](https://github.com/bounswe/bounswe2025group4/issues/211)
+- Created [Communication Plan and Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies) page, updated Wiki Home Page and Sidebar. [#213](https://github.com/bounswe/bounswe2025group4/issues/213)
