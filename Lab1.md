@@ -36,3 +36,11 @@
 - Created my dedicated folder in the project repository. [#211](https://github.com/bounswe/bounswe2025group4/issues/211)
 - Added my Lab 1 contributions and Personal Information page within the folder. [#211](https://github.com/bounswe/bounswe2025group4/issues/211)
 - Created [Communication Plan and Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies) page, updated Wiki Home Page and Sidebar. [#213](https://github.com/bounswe/bounswe2025group4/issues/213)
+
+## İsmail Tarık Erkan
+
+- Actively participated in discussions regarding the Lab 1 Guidelines.
+- Moved last semester's code to /archive folder [#203](https://github.com/bounswe/bounswe2025group4/issues/203)
+- Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
+- Added my Lab 1 contributions and Personal Information page within the folder. [#217](https://github.com/bounswe/bounswe2025group4/issues/217)
+
