@@ -44,3 +44,11 @@
 - Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
 - Added my Lab 1 contributions and Personal Information page within the folder. [#217](https://github.com/bounswe/bounswe2025group4/issues/217)
 
+## Hande Karabul
+
+- Actively participated in Lab 1 discussions, contributing to the guidelines and our team’s initial planning.  
+- Created my personal folder and added it to the sidebar. [#216](https://github.com/bounswe/bounswe2025group4/issues/216)  
+- Added my Personal Information page and Lab 1 contribution inside my folder. [#216](https://github.com/bounswe/bounswe2025group4/issues/216)  
+- Added myself to the team members section and updated the [Wiki Home Page](https://github.com/bounswe/bounswe2025group4/wiki).
+
+
