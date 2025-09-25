@@ -8,7 +8,7 @@
 
 ### 2. Weekly Virtual Meetings
 
-- Schedule: Every Thursday from 8:00 PM to 10:00 PM via Google Meet.
+- Schedule: Every Thursday from a time between 8:00 PM and 11:00 PM, to be determined by a poll, via Google Meet.
 - Purpose: To align on project milestones, share updates, and address any urgent matters.
 - Expectations: Team members must join on time, and actively participate in discussions.
 
