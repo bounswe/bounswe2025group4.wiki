@@ -34,7 +34,7 @@
     <summary>Yağız Kaan Aydoğdu</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
+- [09-22-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 </details>
 
 <details>
