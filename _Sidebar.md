@@ -66,7 +66,7 @@
     <summary>Enver Eren</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Enver-Eren)
+- [09-22-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90EnverEren)
 </details>
 <details>
     <summary>Hande Karabul</summary>
