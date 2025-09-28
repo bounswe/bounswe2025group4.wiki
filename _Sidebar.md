@@ -72,7 +72,7 @@
     <summary>Hande Karabul</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Hande-Karabul)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Hande-Karabul)
+- [09-22-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90HandeKarabul)
 </details>
 
 <details>
