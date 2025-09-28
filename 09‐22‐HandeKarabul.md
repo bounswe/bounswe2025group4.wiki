@@ -1,5 +1,6 @@
-## Lab 1 Contribution
-
-- I am a new member, so I was introduced to the team and they explained the project they carried out in CMPE352.  
-- Created my Lab 1 contribution page and my Personal Information page in the wiki, and added it to the  [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit).
-- Participated in the initial discussions and got familiar with the project structure.  
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Actively participated in Lab 1 discussions, contributing to the guidelines and our team’s initial planning. 
+| 2   | Created my personal folder and added it to the sidebar. | [#216](https://github.com/bounswe/bounswe2025group4/issues/216)  |
+| 3   | Added my Personal Information page and Lab 1 contribution inside my folder.  | [#216](https://github.com/bounswe/bounswe2025group4/issues/216)  |
+| 4   | Added myself to the team members section and updated the [Wiki Home Page](https://github.com/bounswe/bounswe2025group4/wiki).
