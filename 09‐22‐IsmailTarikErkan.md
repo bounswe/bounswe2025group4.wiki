@@ -1,0 +1,2 @@
+- Created the PR for repository archiving [PR-202](https://github.com/bounswe/bounswe2025group4/pull/202), [PR-205](https://github.com/bounswe/bounswe2025group4/pull/205)
+- Created my personal folder [#217](https://github.com/bounswe/bounswe2025group4/issues/217)
