@@ -101,7 +101,7 @@
     <summary>Mehmet Batuhan Çok</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok)
-
+- [09-22-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90MehmetBatuhanCok)
 </details>
 
 ## 📅 Meeting Notes
