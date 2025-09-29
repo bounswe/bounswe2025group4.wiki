@@ -86,7 +86,8 @@
     <summary>Ömer Faruk Koramaz</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1--%E2%80%90-%C3%96mer-Faruk-Koramaz)
+- [09‐22‐ÖmerFarukKoramaz
+](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1--%E2%80%90-%C3%96mer-Faruk-Koramaz)
 </details>
 
 <details>
