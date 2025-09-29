@@ -1,0 +1,1 @@
+- Missed the lab but later covered the topics through meeting notes and team discussions.
