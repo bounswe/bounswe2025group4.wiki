@@ -63,3 +63,8 @@
 - Provided ideas for the branching and development conventions
 - Created my personal folder in the [sidebar](https://github.com/bounswe/bounswe2025group4/wiki/_Sidebar/_edit)
 - Created rough [plan](https://github.com/bounswe/bounswe2025group4/milestones) for the project.
+
+## Sezer Cot
+
+- Missed the lab but later covered the topics through meeting notes and team discussions.
+- Created my own personal folder on the sidebar. [#226](https://github.com/bounswe/bounswe2025group4/issues/226)
