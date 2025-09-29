@@ -1,0 +1,2 @@
+- Created my own personal folder on the sidebar. [#224](https://github.com/bounswe/bounswe2025group4/issues/224)
+- Created my personal introduction page. [#224](https://github.com/bounswe/bounswe2025group4/issues/224)
