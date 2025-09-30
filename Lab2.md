@@ -7,4 +7,9 @@
 
 - Actively participated in discussions regarding the Web Enhancement.
 - Discussed the roadmap of the application with the Mobile team.
-- Three requirements were added to the Moderation category.
+- Last three requirements were added to the Moderation category.
+
+## Ömer Faruk Koramaz
+- Participated and contributed in discussions regarding the Web Enhancement.
+- Discussed the roadmap of the application with the Mobile team.
+- First three requirements were added to the Moderation category.
