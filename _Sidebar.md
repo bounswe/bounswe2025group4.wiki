@@ -79,7 +79,7 @@
     <summary>İsmail Tarık Erkan</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-İsmail-Tarık-Erkan)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-İsmail-Tarık-Erkan)
+- [09-22-IsmailTarikErkan](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90IsmailTarikErkan)
 </details>
 
 <details>
