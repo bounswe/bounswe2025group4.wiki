@@ -1,7 +1,7 @@
 ## Asaf Kanlıpıçak
 
 - Contributed to discussions for enhancements to the projects based on W3C standards.
-- Added new requirements for project based on the enhancement discussions under the Security and Privacy (2.2)
+- Added new requirements for project based on the enhancement discussions under the Security and Privacy: 2.24, 2.2.5 and Forum Management: 1.2.5.3, 1.2.5.4
 
 ## Gökberk Yavuz
 
@@ -24,9 +24,3 @@
 ## Burak Tigin
 - Participated in the lab meeting discussions on the Lab 2 Guidelines.
 - Added new requirements (1.1.6.6, 1.1.6.7 and 1.2.5.4) about Forum for project based on the given standards.
-
-
-## Hande Karabul
-
-- Actively participated in Lab 2 discussions regarding the Requirements Specification and the Enhancements to projects page.
-- Reviewed W3C-aligned items (WCAG 2.1 AA, Activity Streams 2.0, WoT, i18n) and their applicability.
