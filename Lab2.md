@@ -13,3 +13,10 @@
 - Participated and contributed in discussions regarding the Web Enhancement.
 - Discussed the roadmap of the application with the Mobile team.
 - First three requirements were added to the Moderation category.
+
+## Yağız Kaan Aydoğdu
+
+- Participated in discussions about the possible modifications to the project for it to comply with the W3C Standards.
+- Added new accessibility requirements for the navigation in the frontend. (2.5.7, 2.5.8, 2.5.9)
+- Added community dashboard requirements. (1.2.7)
+- Added functional requirements about Activity Stream. (1.2.6)
