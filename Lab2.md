@@ -1,7 +1,7 @@
 ## Asaf Kanlıpıçak
 
 - Contributed to discussions for enhancements to the projects based on W3C standards.
-- Added new requirements for project based on the enhancement discussions under the Security and Privacy: 2.24, 2.2.5 and Forum Management: 1.2.5.3, 1.2.5.4
+- Added new requirements for project based on the enhancement discussions under the Security and Privacy (2.2)
 
 ## Gökberk Yavuz
 
@@ -24,3 +24,9 @@
 ## Burak Tigin
 - Participated in the lab meeting discussions on the Lab 2 Guidelines.
 - Added new requirements (1.1.6.6, 1.1.6.7 and 1.2.5.4) about Forum for project based on the given standards.
+
+## Burcu Kılıç
+
+- Participated in the discussions for enhancements.
+- Provided new requirements on the two-factor authentication under Authentication & Security, and new registration information under User Profile under the requirements.
+- Created the issue for the lab 2 report [#229](https://github.com/bounswe/bounswe2025group4/issues/229) .
