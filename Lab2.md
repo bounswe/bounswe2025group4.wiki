@@ -30,3 +30,9 @@
 - Participated in the discussions for enhancements.
 - Provided new requirements on the two-factor authentication under Authentication & Security, and new registration information under User Profile under the requirements.
 - Created the issue for the lab 2 report [#229](https://github.com/bounswe/bounswe2025group4/issues/229) .
+
+## İsmail Tarık Erkan
+
+- Actively participated in discussions regarding the Lab 2 about the possible modifications to the project for it to comply with the W3C Standards.
+- Took meeting notes [#228](https://github.com/bounswe/bounswe2025group4/issues/228)
+- Provided new requirements on the text alternatives for non-text formats (2.5.1)
