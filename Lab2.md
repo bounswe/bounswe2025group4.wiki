@@ -42,6 +42,14 @@
 - Actively participated in Lab 2 discussions regarding the Requirements Specification and the Enhancements to projects page.
 - Reviewed W3C-aligned items (WCAG 2.1 AA, Activity Streams 2.0, WoT, i18n) and their applicability.
 
+## Sezer Cot
+
+- Participated in discussions regarding potential modifications to the project to ensure compliance with W3C standards.
+- Added new requirements to the project based on the enhancement discussions, including:
+- 1.1.3.6.1: Job Postings and Applications
+- 1.1.7.3 – 1.1.7.6: Moderation
+- 1.2.5.3: Forum Management
+
 ## Mehmet Batuhan Çok
 - Engaged actively in discussions
 - Contributed requirements for the Community Dashboard.
