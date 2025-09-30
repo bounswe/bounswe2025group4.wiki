@@ -36,3 +36,9 @@
 - Actively participated in discussions regarding the Lab 2 about the possible modifications to the project for it to comply with the W3C Standards.
 - Took meeting notes [#228](https://github.com/bounswe/bounswe2025group4/issues/228)
 - Provided new requirements on the text alternatives for non-text formats (2.5.1)
+
+## Hande Karabul
+
+- Actively participated in Lab 2 discussions regarding the Requirements Specification and the Enhancements to projects page.
+- Reviewed W3C-aligned items (WCAG 2.1 AA, Activity Streams 2.0, WoT, i18n) and their applicability.
+
