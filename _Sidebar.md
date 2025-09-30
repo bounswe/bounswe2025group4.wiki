@@ -112,7 +112,6 @@
 - [09-22-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90SezerCot)
 </details>
 
-<details>
 
 ## 📅 Meeting Notes
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
