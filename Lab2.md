@@ -54,3 +54,9 @@
 - Engaged actively in discussions
 - Contributed requirements for the Community Dashboard.
 - Collaborated with the Mobile team on the application roadmap
+
+## Enver Eren
+
+- Participated in brainstorming sessions to interpret the Enhancements document and identify priority focus areas
+- Contributed to the revision of requirements related to Community Dashboard (1.2.7)
+- Contributed to the revision of requirements related to Accessibility(2.5.7, 2.5.8, 2.5.9)      
