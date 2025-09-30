@@ -20,3 +20,7 @@
 - Added new accessibility requirements for the navigation in the frontend. (2.5.7, 2.5.8, 2.5.9)
 - Added community dashboard requirements. (1.2.7)
 - Added functional requirements about Activity Stream. (1.2.6)
+
+## Burak Tigin
+- Participated in the lab meeting discussions on the Lab 2 Guidelines.
+- Added new requirements (1.1.6.6, 1.1.6.7 and 1.2.5.4) about Forum for project based on the given standards.
