@@ -1,0 +1,3 @@
+- Contributed the discussions for enhancements to the project based on the W3C standards.
+- Created requirements 2.2.4 and 2.2.5 under Security and Privacy based on the discussions.
+- Created the deployment pipelines and the infrastructure: [#231](https://github.com/bounswe/bounswe2025group4/issues/231), [#232](https://github.com/bounswe/bounswe2025group4/issues/232), [#233](https://github.com/bounswe/bounswe2025group4/issues/233), [#234](https://github.com/bounswe/bounswe2025group4/issues/234), [#235](https://github.com/bounswe/bounswe2025group4/issues/235), [#236](https://github.com/bounswe/bounswe2025group4/issues/236, 
