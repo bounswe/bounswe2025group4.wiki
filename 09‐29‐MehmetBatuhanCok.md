@@ -1,0 +1,3 @@
+- Actively participated in team discussions on improving the project in accordance with W3C standards.
+- Added and reviewed new user requirements.
+- Collaborated with the Mobile team to refine and discuss the overall application roadmap.
