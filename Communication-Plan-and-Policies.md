@@ -35,4 +35,8 @@
 
 - Code Reviews: All changes in feat/ branches must be reviewed by at least one other team member before merging into the main branch.
 - Commit Messages: Use clear and descriptive commit messages to document changes (e.g., "Add user authentication API endpoint").
-- Issue Tracking: Use the project’s issue tracking system to log tasks, bugs, and feature requests.
+- Issue Tracking: Use the project’s issue tracking system to log tasks, bugs, and feature requests. Progress is managed through GitHub Projects.
+  - Todo: Tasks that are created and must be done.
+  - In Progress: Tasks that are being actively worked on.
+  - Waiting For Review: Tasks that are waiting to be reviewed by the assigned reviewer.
+  - Done: Closed issues
