@@ -110,7 +110,7 @@ By integrating these features, the platform empowers individuals to build their 
 - **1.2.1.1** The system shall encrypt all user credentials using a secure hashing.  
 - **1.2.1.2** The system shall implement role-based access control for different user types.  
 - **1.2.1.3** The system shall provide an account deletion process that removes user data in compliance with GDPR/KVKK.  
-- **1.2.1.4** The system shall implement two-factor authentication (2FA) for user accounts. (burcu)  
+- **1.2.1.4** The system shall implement two-factor authentication (2FA) for user accounts.  
 
 #### 1.2.2 Job Posting & Application
 - **1.2.2.1** The system shall provide a structured database for storing job postings.  
@@ -197,7 +197,7 @@ By integrating these features, the platform empowers individuals to build their 
 - **2.4.5.1** The system shall handle unexpected errors gracefully, ensuring that failures do not cause data loss or system crashes. Logging and exception handling mechanisms shall be implemented.  
 
 ### 2.5 Accessibility
-- **2.5.1** The system shall provide text alternatives for all non-text content. (ismail)  
+- **2.5.1** The system shall provide text alternatives for all non-text content. 
 - **2.5.2** The system shall support at least Turkish and English languages, allowing users to switch between them.  
 - **2.5.3** The system shall support additional languages including right-to-left (RTL) scripts such as Arabic.  
 - **2.5.4** The system shall display dates, numbers, and currencies in a locale-appropriate format.  
