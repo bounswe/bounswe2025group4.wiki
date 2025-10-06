@@ -39,7 +39,7 @@ By integrating these features, the platform empowers individuals to build their 
 
 #### 1.1.1 Registration and Login
 - **1.1.1.1** Guest users shall be able to register the system by providing username, email address, and password.  
-- **1.1.1.2** Guest users should be able to provide optional gender/pronoun information. (burcu)  
+- **1.1.1.2** Guest users should be able to provide optional gender/pronoun information.  
 - **1.1.1.3** Guest users shall verify their email address via confirmation email in the last step of the registration process.  
 - **1.1.1.4** Registered users shall be able to log in to the system by providing username and password.  
 - **1.1.1.5** Registered users shall be able to log out from the system.  
