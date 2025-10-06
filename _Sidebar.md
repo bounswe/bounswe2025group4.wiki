@@ -52,7 +52,7 @@
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Burcu-K%C4%B1l%C4%B1%C3%A7)
 - [09‐22‐BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-
+- [09‐29‐BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
 </details>
 
 </details>
