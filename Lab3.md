@@ -24,3 +24,17 @@
 
 - Contributed to the discussions for project plan in the Mobile team.
 - Created the [#254](https://github.com/bounswe/bounswe2025group4/issues/254) for this week's task for adding a dark theme to the mobile.
+
+## Yağız Kaan Aydoğdu
+
+- Communicated with Frontend team and roughly planned the development activites.
+- Created a number of issues with start and end dates for frontend development to manage the process. [#280](https://github.com/bounswe/bounswe2025group4/issues/280)
+[#278](https://github.com/bounswe/bounswe2025group4/issues/278)
+[#275](https://github.com/bounswe/bounswe2025group4/issues/275)
+[#272](https://github.com/bounswe/bounswe2025group4/issues/272)
+[#265](https://github.com/bounswe/bounswe2025group4/issues/265)
+[#262](https://github.com/bounswe/bounswe2025group4/issues/262)
+[#257](https://github.com/bounswe/bounswe2025group4/issues/257)
+[#245](https://github.com/bounswe/bounswe2025group4/issues/245)
+[#242](https://github.com/bounswe/bounswe2025group4/issues/242)
+- Created the issue of modifying the use case diagrams. [#283](https://github.com/bounswe/bounswe2025group4/issues/283)
