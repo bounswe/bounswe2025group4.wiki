@@ -9,6 +9,7 @@
 
 - Communicated with Mobile team and planned the activites for all Milestones.
 - Created the [issue](https://github.com/bounswe/bounswe2025group4/issues/266) for this week's task for mobile.
+- Created my personal tasks' issues for Milestone 2 and 3. [#282](https://github.com/bounswe/bounswe2025group4/issues/282) [#288](https://github.com/bounswe/bounswe2025group4/issues/288)
 
 ## Sezer Çot
 
