@@ -1,5 +1,14 @@
 # Lab 3 report
 
+## Burak Tigin
+- Contributed on discussions for project plan.
+- Created and documented backend-related GitHub issues, including:
+
+  - [#247](https://github.com/bounswe/bounswe2025group4/issues/247)
+  - [#253](https://github.com/bounswe/bounswe2025group4/issues/253)
+  - [#261](https://github.com/bounswe/bounswe2025group4/issues/261)
+  - [#271](https://github.com/bounswe/bounswe2025group4/issues/271)
+
 ## Asaf Kanlıpıçak
 
 - Contributed on discussions for project plan.
