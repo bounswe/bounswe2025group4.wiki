@@ -55,6 +55,6 @@
 - Discussed the mobile application roadmap and development plan with team members to coordinate tasks and timelines.  
 - Created and documented GitHub issues related to mobile application development, including:
 
-  - [#279](https://github.com/bounswe/bounswe2025group4/issues/279) – Planned and tracked feature implementation for the mobile app.  
-  - [#286](https://github.com/bounswe/bounswe2025group4/issues/286) – Documented tasks for improving app UI/UX and integrating components.  
-  - [#252](https://github.com/bounswe/bounswe2025group4/issues/252) – Set up development workflow and task assignments for the mobile team.  
+  - [#279](https://github.com/bounswe/bounswe2025group4/issues/279)
+  - [#286](https://github.com/bounswe/bounswe2025group4/issues/286) 
+  - [#252](https://github.com/bounswe/bounswe2025group4/issues/252)  
