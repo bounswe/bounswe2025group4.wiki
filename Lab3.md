@@ -64,3 +64,9 @@
 - Discussed the mobile application roadmap and development plan with team members to coordinate tasks and timelines.  
 - Created and documented GitHub issues related to mobile application development, including:
  [#279](https://github.com/bounswe/bounswe2025group4/issues/279), [#286](https://github.com/bounswe/bounswe2025group4/issues/286),[#252](https://github.com/bounswe/bounswe2025group4/issues/252)  
+
+## Enver Eren
+
+- Planned the **Workplace Review Functionality** issue [#255](https://github.com/bounswe/bounswe2025group4/issues/255) for Milestone 2 for backend implementation of user workplace feedback features.  
+- Planned the **Admin and Moderation System** issue [#260](https://github.com/bounswe/bounswe2025group4/issues/260) for Milestone 3 for the backend implementation of admin control and content moderation features.  
+- Planned the **Class Diagram Update** issue [#285](https://github.com/bounswe/bounswe2025group4/issues/285) to align the backend UML structure with newly added requirements. 
