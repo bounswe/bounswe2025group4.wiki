@@ -25,9 +25,10 @@
 ### 1. Branching Strategy
 
 - Main Branch: The main branch is reserved for production-ready code.
-- Feature Branches: All development work will be conducted in branches prefixed with feat/.
-    - Example: feat/mobile-user-authentication, feat/backend-payment-integration.
-
+- Dev Branch: The main development branch. All PRs must be merged to this branch.
+- Feature Branches: All development work will be conducted in branches prefixed with feat/#issuenumber.
+    - Example: feat/138-mobile-user-authentication, feat/240-backend-payment-integration.
+    - Branch from the dev branch, and after development is finished, open a PR with proper description to the dev branch.
 
 - Policy: Separate branches for mobile, backend, and frontend (as used in the previous term) will not be created. All features will be developed in unified feat/ branches to streamline collaboration.
 
