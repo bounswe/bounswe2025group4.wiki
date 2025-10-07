@@ -205,5 +205,6 @@ By integrating these features, the platform empowers individuals to build their 
 - **2.5.7** The system shall ensure sufficient color contrast and scalable text.  
 - **2.5.8** The system shall support full keyboard navigation.  
 - **2.5.9** The system shall follow consistent and predictable navigation patterns.  
+- **2.5.10** The system shall provide dark/light theme options for the UI.
 
 ---
