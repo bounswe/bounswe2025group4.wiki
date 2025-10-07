@@ -1,4 +1,4 @@
-# Lab 2 report
+# Lab 3 report
 
 ## Asaf Kanlıpıçak
 
