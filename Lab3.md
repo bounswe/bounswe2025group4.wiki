@@ -49,3 +49,12 @@
   - **[Task] Implement User Profiles** [#263](https://github.com/bounswe/bounswe2025group4/issues/263)
   - **[Task] Implement Networking Forum** [#267](https://github.com/bounswe/bounswe2025group4/issues/267)
   - **[Task] Tests: User Profiles (Unit & Integration)** [#279](https://github.com/bounswe/bounswe2025group4/issues/279)
+
+## Mehmet Batuhan Cok
+
+- Discussed the mobile application roadmap and development plan with team members to coordinate tasks and timelines.  
+- Created and documented GitHub issues related to mobile application development, including:
+
+  - [#279](https://github.com/bounswe/bounswe2025group4/issues/279) – Planned and tracked feature implementation for the mobile app.  
+  - [#286](https://github.com/bounswe/bounswe2025group4/issues/286) – Documented tasks for improving app UI/UX and integrating components.  
+  - [#252](https://github.com/bounswe/bounswe2025group4/issues/252) – Set up development workflow and task assignments for the mobile team.  
