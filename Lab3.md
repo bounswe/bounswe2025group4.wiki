@@ -70,3 +70,18 @@
 - Planned the **Workplace Review Functionality** issue [#255](https://github.com/bounswe/bounswe2025group4/issues/255) for Milestone 2 for backend implementation of user workplace feedback features.  
 - Planned the **Admin and Moderation System** issue [#260](https://github.com/bounswe/bounswe2025group4/issues/260) for Milestone 3 for the backend implementation of admin control and content moderation features.  
 - Planned the **Class Diagram Update** issue [#285](https://github.com/bounswe/bounswe2025group4/issues/285) to align the backend UML structure with newly added requirements. 
+
+## Hande Karabul
+
+- We had a planning session with the frontend team to outline the next steps for the project.  
+- Created a number of issues with start and end dates for frontend development to manage the process. 
+  [#244](https://github.com/bounswe/bounswe2025group4/issues/244)
+[#258](https://github.com/bounswe/bounswe2025group4/issues/258)
+[#264](https://github.com/bounswe/bounswe2025group4/issues/264)
+[#269](https://github.com/bounswe/bounswe2025group4/issues/269)
+[#270](https://github.com/bounswe/bounswe2025group4/issues/270)
+[#273](https://github.com/bounswe/bounswe2025group4/issues/273)
+[#274](https://github.com/bounswe/bounswe2025group4/issues/244)
+[#276](https://github.com/bounswe/bounswe2025group4/issues/276)
+[#277](https://github.com/bounswe/bounswe2025group4/issues/277)
+
