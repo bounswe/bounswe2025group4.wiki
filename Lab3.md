@@ -38,3 +38,13 @@
 [#245](https://github.com/bounswe/bounswe2025group4/issues/245)
 [#242](https://github.com/bounswe/bounswe2025group4/issues/242)
 - Created the issue of modifying the use case diagrams. [#283](https://github.com/bounswe/bounswe2025group4/issues/283)
+
+## İsmail Tarık Erkan
+
+- Communicated with Frontend team and roughly planned the development activites.
+- Created a number of issues with start and end dates for frontend development to manage the process. 
+  - **[Task] Setup React Router v7 Data Routes** [#243](https://github.com/bounswe/bounswe2025group4/issues/243)
+  - **[Task] Create Global Theme and Layout** [#246](https://github.com/bounswe/bounswe2025group4/issues/246)
+  - **[Task] Implement User Profiles** [#263](https://github.com/bounswe/bounswe2025group4/issues/263)
+  - **[Task] Implement Networking Forum** [#267](https://github.com/bounswe/bounswe2025group4/issues/267)
+  - **[Task] Tests: User Profiles (Unit & Integration)** [#279](https://github.com/bounswe/bounswe2025group4/issues/279)
