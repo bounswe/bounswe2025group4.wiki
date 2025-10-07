@@ -20,3 +20,7 @@
   - **[Task] Implement `/auth/` Endpoints for User Authentication & Account Management** (#250)
   - **[Task] Implement Folder Structure for Backend Repository** (#241)
 
+## Burcu Kılıç
+
+- Contributed to the discussions for project plan in the Mobile team.
+- Created the [#254](https://github.com/bounswe/bounswe2025group4/issues/254) for this week's task for adding a dark theme to the mobile.
