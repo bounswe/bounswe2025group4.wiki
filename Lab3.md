@@ -1,6 +1,7 @@
 # Lab 3 report
 
 ## Burak Tigin
+- Took the lab meeting notes.
 - Contributed on discussions for project plan.
 - Created and documented backend-related GitHub issues, including:
 
