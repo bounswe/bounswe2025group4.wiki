@@ -7,6 +7,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 - [Project Plan]()
+- [CI/CD & Branching Policies](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies)
 
 ## 📘 User Scenarios
 <details>
