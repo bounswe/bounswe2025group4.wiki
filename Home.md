@@ -39,6 +39,7 @@ Our mission is to support transparent hiring practices and help users build mean
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)  
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)  
 - [Project Plan]()
+- [CI/CD & Branching Policies](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies)
 
 ### 📘 User Scenarios
 
