@@ -37,6 +37,7 @@
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu)
 - [09-22-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [09-29-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [10-06-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90YağızKaanAydoğdu)
 </details>
 
 <details>
@@ -72,6 +73,8 @@
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren)
 - [09-22-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90EnverEren)
 - [09-29-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90EnverEren)
+- [10-06-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90EnverEren)
+
 
 </details>
 <details>
