@@ -1,0 +1,6 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I planned the Workplace Review Functionality issue for Milestone 2 for backend implementation of user workplace feedback features.                 |[#255](https://github.com/bounswe/bounswe2025group4/issues/255)        |
+| 2  | I planned the Admin and Moderation System issue for Milestone 3 for the backend implementation of admin control and content moderation features.| [#260](https://github.com/bounswe/bounswe2025group4/issues/260)      |
+| 3  | I planned the Class Diagram Update issue to align the backend UML structure with newly added requirements.   | [#285](https://github.com/bounswe/bounswe2025group4/issues/285)                  |
+| 4  | I implemented the user profile management endpoints under the /profile/ route except error handling for now.| [#240](https://github.com/bounswe/bounswe2025group4/issues/240)       |
