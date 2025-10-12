@@ -1,0 +1,9 @@
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Participated in the discussions about the project roadmap planning. | [Lab3](https://github.com/bounswe/bounswe2025group4/wiki/Lab3)          |
+| 2   | Discussed and finalized our plan about the tech stack with the frontend team. |
+| 3   | Created a number of issues with start and end dates for frontend development to plan the development. | [#280](https://github.com/bounswe/bounswe2025group4/issues/280), [#278](https://github.com/bounswe/bounswe2025group4/issues/278), [#275](https://github.com/bounswe/bounswe2025group4/issues/275), [#272](https://github.com/bounswe/bounswe2025group4/issues/272), [#265](https://github.com/bounswe/bounswe2025group4/issues/265), [#262](https://github.com/bounswe/bounswe2025group4/issues/262), [#257](https://github.com/bounswe/bounswe2025group4/issues/257), [#245](https://github.com/bounswe/bounswe2025group4/issues/245), [#242](https://github.com/bounswe/bounswe2025group4/issues/242), |
+| 4   | Created the issue of modifying the use case diagrams.  | [#283](https://github.com/bounswe/bounswe2025group4/issues/283)          |
+| 5   | Initialized the frontend project structure and finalized the prettier and eslint configuration. | [#297](https://github.com/bounswe/bounswe2025group4/pull/297), [#300](https://github.com/bounswe/bounswe2025group4/pull/300)  |
+| 6   | Migrated the frontend deployment pipeline to pnpm communicating with the devops team | [#302](https://github.com/bounswe/bounswe2025group4/pull/302)
+| 7   | Reviewed several pull requests from the frontend team | [#304](https://github.com/bounswe/bounswe2025group4/pull/304), [#305](https://github.com/bounswe/bounswe2025group4/pull/305)
