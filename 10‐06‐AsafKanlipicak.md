@@ -1,0 +1,3 @@
+- Contributed for development of auth system at backend: Issue [#250](https://github.com/bounswe/bounswe2025group4/issues/250) PR [299](https://github.com/bounswe/bounswe2025group4/pull/299)
+- Contributed for development of CORS policy at backend: Issue [#248](https://github.com/bounswe/bounswe2025group4/issues/248) PR [301](https://github.com/bounswe/bounswe2025group4/pull/301)
+- Set up Google Cloud Object Storage (Buckets) for storing images on backend: Issue [#251](https://github.com/bounswe/bounswe2025group4/issues/251)
