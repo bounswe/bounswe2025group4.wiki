@@ -110,9 +110,9 @@
     <summary>Asaf Kanlıpıçak</summary>
 
 - [Personal Introduction Page](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak)
-- [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab-1-%E2%80%90-Asaf-Kanlipicak)
 - [09-22-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90AsafKanlipicak)
 - [09-29-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90AsafKanlipicak)
+- [10-06-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90AsafKanlipicak)
 </details>
 
 <details>
