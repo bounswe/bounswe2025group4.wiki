@@ -27,7 +27,7 @@
 
 ## 🧩 UML Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
-- [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Class-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Updated-Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 ## 🧑‍🤝‍🧑 Personal Folders
