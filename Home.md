@@ -92,6 +92,7 @@ Our mission is to support transparent hiring practices and help users build mean
 ---
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
 - [2. Term - Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%232)
+- [2. Term - Meeting #3](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%233)
 ---
 
 ## 📝 Lab Reports
