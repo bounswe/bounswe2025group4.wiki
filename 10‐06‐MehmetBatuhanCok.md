@@ -1,0 +1,5 @@
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1 | Participated in the discussions about the project roadmap planning and milestone planning for mobile development. | [Lab3](https://github.com/bounswe/bounswe2025group4/wiki/Lab3) |
+| 2 | Implemented Internationalization (i18n) and Localization (l10n) Standards for the mobile application. Created and merged [PR #306](https://github.com/bounswe/bounswe2025group4/pull/306) which includes support for multiple languages (English, Turkish, and Arabic), BCP 47 language tags implementation, LTR/RTL script handling for proper text direction, and locale-appropriate formatting for dates, numbers, and currencies. | [#252](https://github.com/bounswe/bounswe2025group4/issues/252), [#306](https://github.com/bounswe/bounswe2025group4/pull/306) |
+| 3 | Created a number of issues with start and end dates for mobile development to plan the development roadmap. | [#252](https://github.com/bounswe/bounswe2025group4/issues/252), [#281](https://github.com/bounswe/bounswe2025group4/issues/281), [#286](https://github.com/bounswe/bounswe2025group4/issues/286) |
