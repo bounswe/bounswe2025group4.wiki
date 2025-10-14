@@ -62,3 +62,9 @@
 ## Hande Karabul
 - Participated in the discussions in the frontend team. 
 - Helped create the web user scenario for the lab demo. 
+
+## Enver Eren
+- Reviewed the [Jobs Endpoint pull request](https://github.com/bounswe/bounswe2025group4/pull/308).  
+- Reviewed the [Swagger Documentation pull request](https://github.com/bounswe/bounswe2025group4/pull/319)  
+- Took **meeting notes** during team meetings.  
+- Contributed to the **Introduction** and **Problem** sections of the demo plan.  
