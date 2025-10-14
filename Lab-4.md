@@ -22,3 +22,8 @@
 
 - Actively collaborated with the mobile team to define and finalize the milestone presentation content and key discussion points.
 - Contributed to the development and documentation of the mobile user scenario.
+
+## İsmail Tarık Erkan
+
+- Discussed the current issues with the frontend team and the plan for the upcoming milestone.
+- Finalized the user scenario and the main topics for discussion.
