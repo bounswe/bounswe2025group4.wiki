@@ -22,6 +22,8 @@
 ## Sequence Diagram 7: Reset Password
 ![image](https://github.com/user-attachments/assets/97784a9e-d934-49a2-b27a-0a78c336e913)
 
+## Sequence Diagram 8: Forum Content Reporting and Moderation Process
+![image](https://github.com/user-attachments/assets/0d517971-f1eb-4a55-9b7a-b20454397c08)
 
 
 
