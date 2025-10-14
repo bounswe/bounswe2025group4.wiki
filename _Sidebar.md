@@ -4,6 +4,7 @@
 - [🏠 Home](https://github.com/bounswe/bounswe2025group4/wiki)
 
 ## 📁 Project Documents
+- [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
 - [Project Plan]()
