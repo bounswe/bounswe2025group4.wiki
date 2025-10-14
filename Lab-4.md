@@ -1,5 +1,12 @@
 # Lab 4 Report
 
+
+## Burak Tigin
+
+- Final tasks before first milestone were planned and assigned with the backend team.
+- Review and close the backend related issues that I was assigned as reviewer.
+- Discussed the bugs related backend code.
+
 ## Gökberk Yavuz
 
 - Final pre-milestone tasks were planned with the mobile team.
