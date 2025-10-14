@@ -148,6 +148,7 @@
 1. [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab1)
 2. [Lab 2](https://github.com/bounswe/bounswe2025group4/wiki/Lab2)
 3. [Lab 3](https://github.com/bounswe/bounswe2025group4/wiki/Lab3)
+4. [Lab 4](https://github.com/bounswe/bounswe2025group4/wiki/Lab-4)
 
 ## 💬 Communication
 - [Communication Plan and Development Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies)
