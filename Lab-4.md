@@ -16,6 +16,10 @@
   - **[Task] Implement Two-Factor Authentication Endpoint** (#316)
   - **[Task] Implement Swagger OpenAPI docs** (#313)
 
+- Implemented assigned backend-related GitHub issues, including:
+
+  - **[Task] Feat/313 implement swagger openapi** (PR: #319)
+
 - I created structured script of talking points for the presentation the EthicaJob concept
 
 ## Gökberk Yavuz
