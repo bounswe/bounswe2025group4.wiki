@@ -2,7 +2,9 @@
 
 ## Gökberk Yavuz
 
-- 
+- Final pre-milestone tasks were planned with the mobile team.
+- Contributed to the "Mobile" section in the Meeting 4 notes.
+- The application was tested together with the mobile team.
 
 ## Burcu Kılıç
 
