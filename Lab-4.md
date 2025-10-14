@@ -39,3 +39,8 @@
 - Fixed CORS policy to allow localhost for the ease of frontend and mobile teams: https://github.com/bounswe/bounswe2025group4/issues/314
 - Contributed to lab document at deployments section.
 - Created issues https://github.com/bounswe/bounswe2025group4/issues/317 and https://github.com/bounswe/bounswe2025group4/issues/318
+
+
+## Hande Karabul
+- Participated in the discussions in the frontend team. 
+- Helped create the web user scenario for the lab demo. 
