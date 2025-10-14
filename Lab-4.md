@@ -33,3 +33,9 @@
 - Participated in discussions about the demo presentation planning.
 - Contributed in the demo planning document. Especially the user persona in the web scenario and the web presentation script.
 - Finalized the development planning and identified missing features that must be developed until the first milestone.
+
+## Asaf Kanlıpıçak
+- Created tasks for backend team according to the Lab4 tasks
+- Fixed CORS policy to allow localhost for the ease of frontend and mobile teams: https://github.com/bounswe/bounswe2025group4/issues/314
+- Contributed to lab document at deployments section.
+- Created issues https://github.com/bounswe/bounswe2025group4/issues/317 and https://github.com/bounswe/bounswe2025group4/issues/318
