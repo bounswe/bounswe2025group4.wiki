@@ -7,6 +7,17 @@
 - Review and close the backend related issues that I was assigned as reviewer.
 - Discussed the bugs related backend code.
 
+## Sezer Çot
+
+- Actively collaborated with the backend and all team to define and finalize the milestone presentation.
+- Created, documented and get assigned backend-related GitHub issues, including:
+
+  - **[Task] Implement Global Error Handling and Custom Exception Responses** (#320)
+  - **[Task] Implement Two-Factor Authentication Endpoint** (#316)
+  - **[Task] Implement Swagger OpenAPI docs** (#313)
+
+- I created structured script of talking points for the presentation the EthicaJob concept
+
 ## Gökberk Yavuz
 
 - Final pre-milestone tasks were planned with the mobile team.
