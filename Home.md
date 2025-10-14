@@ -36,6 +36,7 @@ Our mission is to support transparent hiring practices and help users build mean
 
 ## 📁 Project Documents
 
+- [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)  
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)  
 - [Project Plan]()
