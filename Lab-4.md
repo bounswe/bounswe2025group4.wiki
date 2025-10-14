@@ -27,3 +27,9 @@
 
 - Discussed the current issues with the frontend team and the plan for the upcoming milestone.
 - Finalized the user scenario and the main topics for discussion.
+
+## Yağız Kaan Aydoğdu
+
+- Participated in discussions about the demo presentation planning.
+- Contributed in the demo planning document. Especially the user persona in the web scenario and the web presentation script.
+- Finalized the development planning and identified missing features that must be developed until the first milestone.
