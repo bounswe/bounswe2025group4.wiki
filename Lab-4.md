@@ -17,3 +17,8 @@
 - Discussed the current issues with the mobile team and the plan for the upcoming milestone.
 - Finalized the user scenario and the main topics for discussion.
 - The application was tested and merged to the dev
+
+## Mehmet Batuhan Çok
+
+- Actively collaborated with the mobile team to define and finalize the milestone presentation content and key discussion points.
+- Contributed to the development and documentation of the mobile user scenario.
