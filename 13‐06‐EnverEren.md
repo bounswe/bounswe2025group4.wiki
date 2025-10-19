@@ -1,0 +1,7 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I implemented comprehensive error handling for profile-related endpoints.|[#240](https://github.com/bounswe/bounswe2025group4/issues/240)        |
+| 2  | I contributed to the creation and update of the class diagram to accurately reflect the recent system enhancements.| [#285](https://github.com/bounswe/bounswe2025group4/issues/285)      |
+| 3  | I prepared detailed meeting notes for Lab 4.   | [#321](https://github.com/bounswe/bounswe2025group4/issues/321)                  |
+| 4  | I participated in the customer meeting and contributed to discussions. | [Customer Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)       |
+| 5  | I contributed to the preparation and structuring of the demo plan.| [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)       |
