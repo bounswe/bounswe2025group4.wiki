@@ -78,7 +78,7 @@
 - [09-22-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90EnverEren)
 - [09-29-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90EnverEren)
 - [10-06-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90EnverEren)
-- [10-13-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/13%E2%80%9006%E2%80%90EnverEren)
+- [10-13-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90EnverEren)
 
 
 
