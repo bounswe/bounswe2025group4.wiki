@@ -1,0 +1,7 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I implemented internalization support in frontend.|[#354](https://github.com/bounswe/bounswe2025group4/pull/354)        |
+| 2  | I contributed to the update of the use case diagram to reflect the recent system enhancements and new use cases such as data streams.| [#283](https://github.com/bounswe/bounswe2025group4/issues/283)      |
+| 3  | I have reviewed several PRs from the frontend team.   | [#327](https://github.com/bounswe/bounswe2025group4/pull/327) [#327](https://github.com/bounswe/bounswe2025group4/pull/332) [#333](https://github.com/bounswe/bounswe2025group4/pull/333)                  |
+| 4  | I participated in the customer meeting and contributed to discussions. | [Customer Meeting Notes](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)       |
+| 5  | I contributed to the preparation and structuring of the demo plan and assigned to be the frontend presenter. | [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)       |
