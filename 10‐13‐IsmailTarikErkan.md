@@ -1,6 +1,6 @@
 | No | Contribution                                                                                          | Reference                                                                 |
 |----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | 1  | I implemented profile page for users.|[#263](https://github.com/bounswe/bounswe2025group4/issues/263)        |
-| 2  | I implemented blue color palette.|[#246](https://github.com/bounswe/bounswe2025group4/issues/246)        |
+| 2  | I implemented blue color palette.|[#331](https://github.com/bounswe/bounswe2025group4/issues/331)        |
 | 3  | I have reviewed several PRs from the frontend team.   | [#327](https://github.com/bounswe/bounswe2025group4/pull/327) [#300](https://github.com/bounswe/bounswe2025group4/pull/300)                  |
 | 4  | I contributed to the preparation and structuring of the demo plan and assigned to be the frontend runner. | [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)       |
