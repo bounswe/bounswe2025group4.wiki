@@ -1,0 +1,5 @@
+- Configured the deployed API to allow connections from localhost in CORS policy to ease the work of frontend and mobile team: [#314](https://github.com/bounswe/bounswe2025group4/issues/314)
+- Set up Google Cloud Storage to be used for photograph and CV uploads: [#251](https://github.com/bounswe/bounswe2025group4/issues/251)
+- Contributed on refining the class diagram based on our updated requirements: [#285](https://github.com/bounswe/bounswe2025group4/issues/285)
+- PR Reviews, backend team discussions and calls
+- Assisted the whole team for DevOps related issues and questions.
