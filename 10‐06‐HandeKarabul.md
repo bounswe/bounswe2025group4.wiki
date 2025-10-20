@@ -1,0 +1,4 @@
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Conducted a planning session with the frontend team to define the upcoming steps for the project. |    |
+| 2   | Created a number of issues with start and end dates for frontend development to manage the process.  |  [#244](https://github.com/bounswe/bounswe2025group4/issues/244), [#258](https://github.com/bounswe/bounswe2025group4/issues/258), [#264](https://github.com/bounswe/bounswe2025group4/issues/264),[#269](https://github.com/bounswe/bounswe2025group4/issues/269),[#270](https://github.com/bounswe/bounswe2025group4/issues/270),[#273](https://github.com/bounswe/bounswe2025group4/issues/273),[#274](https://github.com/bounswe/bounswe2025group4/issues/244),[#276](https://github.com/bounswe/bounswe2025group4/issues/276),[#277](https://github.com/bounswe/bounswe2025group4/issues/277) |
