@@ -25,5 +25,7 @@
 ## Sequence Diagram 8: Forum Content Reporting and Moderation Process
 ![image](https://github.com/user-attachments/assets/0d517971-f1eb-4a55-9b7a-b20454397c08)
 
+## Sequence Diagram 9: GDPR Account Deletion Process
+![image](https://github.com/user-attachments/assets/0b6c4b66-c549-492c-babf-7d72a3f5ce61)
 
 
