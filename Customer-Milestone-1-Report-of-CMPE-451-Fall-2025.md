@@ -175,14 +175,36 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ### Enver Eren
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- Responsibilities: Last semester, I was part of the **mobile development team**. This semester, I joined the **backend team**, where my main responsibilities include backend development, communication with frontend and mobile teams to ensure synchronization, and contribution to project planning.
+
+- Main contributions: My main contribution during *Customer Milestone 1* was implementing the **Profile feature** on the backend. I also contributed to the **Software Requirements Specification (SRS)**, specifically in the *Accessibility* and *Community Dashboard* sections. Additionally, I participated in creating the **Revised Class Diagram** with the backend team, and contributed as a reviewer to the **Updated Sequence Diagrams** and **Updated Use Case Diagrams**. I was also involved in testing new backend endpoints during code reviews and ensuring smooth synchronization between backend and frontend/mobile teams.
+
+- Code-related significant issues:  
+  - Assignee: [#240 Implement /profile/ endpoints for user profile management](https://github.com/bounswe/bounswe2025group4/issues/240)  
+  - Reviewer: [#250 Implement /auth/ Endpoints for User Authentication & Account Management](https://github.com/bounswe/bounswe2025group4/issues/250)  
+  - Reviewer: [#247 Implement /jobs/ endpoints for job posts and applications](https://github.com/bounswe/bounswe2025group4/issues/247)  
+  - Reviewer: [#313 Implement Swagger OpenAPI docs](https://github.com/bounswe/bounswe2025group4/issues/313)  
+  - Reviewer: [#251 Set Up GCloud Object Storage](https://github.com/bounswe/bounswe2025group4/issues/251)
+
+- Non-code-related significant issues:  
+  - Assignee: [#285 Update Class Diagram](https://github.com/bounswe/bounswe2025group4/issues/285) - Contributed to revising the class diagram according to new requirements.  
+  - Reviewer: [#291 Update Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/issues/291) - Reviewed sequence diagrams to ensure logical consistency.  
+  - Reviewer: [#283 Update Use Case Diagrams According to Enhancements](https://github.com/bounswe/bounswe2025group4/issues/283) - Verified that use case diagrams accurately represented updated functionalities.  
+  - Reviewer: [#317 Create Mock Data](https://github.com/bounswe/bounswe2025group4/issues/317) - Reviewed mock data creation for alignment with realistic scenarios.
+
+- Pull requests that I have created, merged, and reviewed:  
+  - Created: [#309 Feat/240 Profile Endpoints](https://github.com/bounswe/bounswe2025group4/pull/309)  
+  - Reviewed & Merged: [#319 Feat/313 Implement Swagger OpenAPI](https://github.com/bounswe/bounswe2025group4/pull/319)  
+  - Reviewed & Merged: [#367 Feat/356 357 Mock Mentorship & Forum Pages (Frontend)](https://github.com/bounswe/bounswe2025group4/pull/367)  
+  - Reviewed & Merged: [#365 Feat/262 Jobs Page Frontend](https://github.com/bounswe/bounswe2025group4/pull/365)  
+  - Reviewed & Merged: [#335 Feat/Job Post CV Cover Letter](https://github.com/bounswe/bounswe2025group4/pull/335)  
+  - Reviewed: [#328 Feat/320 Implement Global Exception Handling](https://github.com/bounswe/bounswe2025group4/pull/328)  
+  - Reviewed: [#299 Feat/250 Implement Auth Endpoints](https://github.com/bounswe/bounswe2025group4/pull/299)
+
+  During the implementation of the Profile endpoints, there was an issue with incorrectly named environment variables in the workflow file. I fixed the problem by correcting the variable names.  
+  Additionally, since **2FA** and **CV Upload** branches were not synchronized, the test environment was missing functionalities. To resolve this, I created the [#345 Backend Sync PR](https://github.com/bounswe/bounswe2025group4/pull/345), which enabled both features to function properly in the test environment.
+
+- Additional information: Coordinated cross-team communication to maintain synchronization and quickly resolve deployment and planning issues.
 
 ---
 
