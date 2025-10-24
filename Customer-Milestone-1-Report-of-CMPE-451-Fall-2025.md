@@ -574,14 +574,23 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ### 7.6. Asaf Kanlıpıçak
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+### 7.6. Asaf Kanlıpıçak
+
+- Responsibilities: I have two main responsibilities: DevOps and Backend development. Due to the distribution of roles in the team, DevOps was the primary one.
+I ensured the application's continuous integration and delivery, separation of environments, configurations, and helping the team with these. After my work there
+was done, I moved to the backend tasks to fix bugs, review code, and write features.
+- Main contributions: I started the DevOps work early in the semester so that all teams can develop, test, and review their work easily after the development starts.
+I set up the databases, API container deployments, cloud file storage,  database connections, static CDN for serving the web app, API connections, SSL certificates, domains, branch protection
+rules, deployment workflows. With three separate environments for production, development, and testing set up; iterations were easier and faster.
+Later I moved to my backend tasks and contributed to the development of the auth module, ensuring correct setup with environments and security of the confidential credentials. 
+After that, I contributed to the CORS policy configuration. I ensured frontend and mobile
+teams can access the test and dev deployments of the API from localhost so that they do not have to start the backend on their machine. After these was done, I focused on
+code reviews, tests and resolving infrastructure / devops related issues, because there were not many coding tasks left. Lastly I created the mock data for our app.
+- Code-related significant issues: Issues #221, #231, #232, #233, #234, #235, #236, #251 for devops tasks; #248, #250, #314 for backend tasks.
+- Non-code-related significant issues:  #222 and #285 wiki tasks, #317 milestone presentation task.  
+- PR: #299, #301. #326, #352, #336, #328, #324, #315, #308, #295
+    - I did not experience any merge conflicts. I rebased all my branches properly before opening a PR.
+- Additional information: I directly committed my changes related to CI/CD to the main and dev branches because there was noone to review them.
 
 ---
 
