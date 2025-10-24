@@ -678,8 +678,18 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
   - [#329](https://github.com/bounswe/bounswe2025group4/issues/329): Revised the sequence diagram for the Login Page.
  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
+- Pull requests that you have created, merged, and reviewed :
+  - Created [#363](https://github.com/bounswe/bounswe2025group4/pull/363)
+  - Created [#360](https://github.com/bounswe/bounswe2025group4/pull/360)
+  - Created [#342](https://github.com/bounswe/bounswe2025group4/pull/342)
+  - Created [#310](https://github.com/bounswe/bounswe2025group4/pull/310)
+  - Reviewed and Merged [#362](https://github.com/bounswe/bounswe2025group4/pull/362)
+  - Reviewed and Merged [#336](https://github.com/bounswe/bounswe2025group4/pull/336)
+  - Reviewed and Merged [#353](https://github.com/bounswe/bounswe2025group4/pull/353)
+  - Reviewed and Merged [#306](https://github.com/bounswe/bounswe2025group4/pull/306)
+
+  - No conflicts existed during merges.
+ 
 - Additional information: -  
 
 ---
