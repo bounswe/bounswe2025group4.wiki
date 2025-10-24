@@ -27,7 +27,8 @@ Our mission is to support transparent hiring practices and help users build mean
 - [📁 Project Documents](#-project-documents)  
   - [📘 User Scenarios](#-user-scenarios)  
   - [📊 UML Diagrams](#-uml-diagrams)  
-  - [📝 Drafts](#-drafts)  
+  - [📝 Drafts](#-drafts)
+- [📦 Milestone Reports](#-milestone-reports)  
 - [👤 Team Members](#-team-members)  
 - [📝 Meeting Notes](#-meeting-notes)  
 - [🗂 Archive (CMPE352 Legacy Content)](#-archive-cmpe352-legacy-content)  
@@ -71,7 +72,9 @@ Our mission is to support transparent hiring practices and help users build mean
 </details>
 
 ---
-
+## 📦 Milestone Reports
+- [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+---
 ## 👤 Team Members
 
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/Asaf%E2%80%90Kanlipicak) Lab #1 Meeting Note
