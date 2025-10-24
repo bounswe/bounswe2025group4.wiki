@@ -306,13 +306,28 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ### 7.5. İsmail Tarık Erkan
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
+- Responsibilities: As a frontend developer, I was responsible for establishing the foundational architecture of the frontend application, including the routing system, theming infrastructure, and layout components. I also took ownership of the user profile functionality, encompassing both UI design and backend integration. Additionally, I participated in project planning, requirements analysis, and team coordination activities. 
+- Main contributions: My primary contribution to Customer Milestone 1 was leading the frontend rewrite using shadcn/ui. I established the core infrastructure by implementing React Router for navigation and creating a global theme system with a comprehensive color palette, including the blue color scheme. I developed the complete profile section, handling both the frontend design and backend API integration. Beyond technical implementation, I contributed to project planning by creating frontend development issues with clear timelines, participated in tech stack decisions, and served as the frontend runner for the demo presentation.
+- Code-related significant issues: 
+  - [#243 Setup React Router v7 Data Routes](https://github.com/bounswe/bounswe2025group4/issues/243)  
+  - [#246 Create Global Theme and Layout](https://github.com/bounswe/bounswe2025group4/issues/246)  
+  - [#263 Implement User Profiles](https://github.com/bounswe/bounswe2025group4/issues/263)  
+  - [#331 Implement Blue Color Palette Theme](https://github.com/bounswe/bounswe2025group4/issues/331)  
+  - [#340 Design and Implement Profile Page UI with Edit Modals](https://github.com/bounswe/bounswe2025group4/issues/340)
+
+- Non-code-related significant issues: 
+  - [#203 Organizing repository](https://github.com/bounswe/bounswe2025group4/issues/203): Moved old codes to the archive folder as requested in the lab.
+  - [#217 Personal Folder Creation - İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/issues/217): Created my own folder in the wiki to log my activity.
+  - [#311 Create a Sequence Diagram](https://github.com/bounswe/bounswe2025group4/issues/311): Created a sequence diagram showing how the users create their profile.
+
+
 - Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
+  - Created [PR #304 added router and basic layout](https://github.com/bounswe/bounswe2025group4/pull/304)
+  - Created [PR #305 create global theme and layout](https://github.com/bounswe/bounswe2025group4/pull/305)
+  - Created [PR #332 added blue color palette](https://github.com/bounswe/bounswe2025group4/pull/332)
+  - Created [PR #358 design & implement profile page](https://github.com/bounswe/bounswe2025group4/pull/358)
+
+ 
 - Additional information: Mention any additional task you have performed that is not listed above.  
 
 ---
