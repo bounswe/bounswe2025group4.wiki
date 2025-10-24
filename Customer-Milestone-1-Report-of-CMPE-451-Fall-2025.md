@@ -138,7 +138,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 - [2. Term - Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)
 ---
 
-## 6 Milestone Review
+## 6. Milestone Review
 
 The milestone review summarizes project progress, deliverable completion, and reflections on the process.  
 It includes an evaluation of deliverables’ status, customer feedback, and next steps.
@@ -146,11 +146,11 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ---
 
-## 👩‍💻 Individual Contributions
+## 7. Individual Contributions
 
 ---
 
-### Yağız Kaan Aydoğdu
+### 7.1. Yağız Kaan Aydoğdu
 
 - Responsibilities: My main responsibility is Frontend development. I have actively created, tracked and reviewed frontend development issues indicated with the label domain:frontend. I have communicated with the Backend team about the improvements needed, devops configurations etc. Also, I have contributed to the discussions about the new features and ideas that can make the app better.
 - Main contributions: In this milestone, as we have decided in the project plan, my main focus was about the implementation of the selected functionality, namely auth, profile and jobs. Thus, I have implemented the job application and review flows, job post searching and creating functionalities. I have tried to create a good looking UI with intuitive UX, following responsive design principles as well. I have participated in integrating the new features onto the dev branch, coordinating PR tracking and merging processes, ensuring new features does not break anything. I have also provided reviews to the PRs opened in the frontend domain.
@@ -184,7 +184,7 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ---
 
-### Mehmet Batuhan Çok
+### 7.2. Mehmet Batuhan Çok
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -197,7 +197,7 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ---
 
-### **Sezer Çot**
+### 7.3. Sezer Çot
 
 #### **Responsibilities**
 
@@ -268,7 +268,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 
 
-### Enver Eren
+### 7.4. Enver Eren
 
 - Responsibilities: Last semester, I was part of the **mobile development team**. This semester, I joined the **backend team**, where my main responsibilities include backend development, communication with frontend and mobile teams to ensure synchronization, and contribution to project planning.
 
@@ -304,7 +304,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 ---
 
 
-### İsmail Tarık Erkan
+### 7.5. İsmail Tarık Erkan
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -317,7 +317,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Asaf Kanlıpıçak
+### 7.6. Asaf Kanlıpıçak
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -330,7 +330,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Hande Karabul
+### 7.7. Hande Karabul
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -343,7 +343,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Ömer Faruk Koramaz
+### 7.8. Ömer Faruk Koramaz
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -356,7 +356,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Burcu Kılıç
+### 7.9. Burcu Kılıç
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -369,7 +369,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Burak Tigin
+### 7.10. Burak Tigin
 
 - Responsibilities: A general description of the responsibilities assigned to you  
 - Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
@@ -382,7 +382,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### Gökberk Yavuz
+### 7.11. Gökberk Yavuz
 
 - **Responsibilities:** As a member of the mobile team, actively participating in task distribution within the team. Fixing bugs and completing missing features in the mobile application. Actively participating in all team meetings and customer meetings. Maintaining constant communication with the backend team to accelerate the development process.
 
@@ -444,7 +444,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 ---
 
 
-## 🚀 Pre-release Version of the Software
+## 8. Pre-release Version of the Software
 
 The pre-release version marks the first beta release of the system, containerized and deployed for testing.  
 
