@@ -385,14 +385,49 @@ The focus for the next milestone will include:
 
 ### 7.2. Mehmet Batuhan Çok
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+#### **Responsibilities**
+As part of the **mobile team**, I was responsible for setting up and maintaining the app’s internationalization system and keeping the design consistent across all screens.  
+My main tasks included adding localization support for multiple languages, redesigning and unifying the user interface, and improving the user experience with smooth animations, haptic feedback, and a consistent color palette, layout, and interaction style throughout the app.
+
+#### **Main Contributions**
+In this milestone, my main contributions centered on two critical areas: **implementing internationalization and localization standards**, and **conducting an overall UI/UX enhancement** for the mobile application.
+
+For **internationalization** ([#252](https://github.com/bounswe/bounswe2025group4/issues/252)), I established a robust framework. Following the reusability requirements outlined in our requirements doc, I structured the localization system using **ARB files** with a key-value architecture. This approach allows us to easily add new languages by simply updating the values while keeping the keys consistent, significantly reducing future development effort and maintaining code cleanliness.
+
+The **UI/UX enhancement** ([#312](https://github.com/bounswe/bounswe2025group4/issues/312)) was a little bit complex task. Since our project lacked a dedicated designer, different pages had been developed with inconsistent design patterns.  
+I addressed this by creating a **unified design language** across the entire application, establishing a **consistent color palette**, **standardized modal and button styles**, and **refined typography and layouts**.  
+Beyond visual consistency, I enhanced the user experience by adding **smooth animations** and implementing **haptic feedback** at key interaction points, making the app feel more responsive and professional.
+
+
+#### **Code-Related Significant Issues**
+
+| **Reference** | **Title / Description**                                                                  | **Category**                  |
+| -------------- | --------------------------------------------------------------------------------------- | ----------------------------- |
+| [#252](https://github.com/bounswe/bounswe2025group4/issues/252) | Implement Internationalization (i18n) and Localization (l10n) Standards – Established the complete i18n/l10n infrastructure with ARB file support, BCP 47 compliance, and bidirectional text support. | Localization / Architecture   |
+| [#312](https://github.com/bounswe/bounswe2025group4/issues/312) | Overall UI/UX Enhancement for Mobile Application – Redesigned and unified the visual language across all screens, improved interactive patterns, and added animations and haptic feedback for better user engagement. | UI/UX / Frontend Improvement  |
+
+
+#### **Non-Code-Related Significant Issues**
+
+| **Reference** | **Title / Description**                                        | **Category**      |
+| -------------- | -------------------------------------------------------------- | ----------------- |
+| [#224](https://github.com/bounswe/bounswe2025group4/issues/224) | Personal Folder Creation – Mehmet Batuhan Çok – Set up personal workspace and documentation structure for project organization. | Project Setup     |
+
+
+
+#### **Pull Requests Created, Merged, and Reviewed**
+
+**Created and Merged**
+
+| **Reference** | **Title / Description**                                                     | **Type**           |
+| -------------- | --------------------------------------------------------------------------- | ------------------ |
+| [#306](https://github.com/bounswe/bounswe2025group4/pull/306) | Implement internationalization and localization standards for the mobile application – Integrated the complete i18n/l10n framework with multi-language support. | Created & Merged   |
+| [#343](https://github.com/bounswe/bounswe2025group4/pull/343) | Feat/312 improve overall UI – Implemented comprehensive UI/UX improvements across the mobile application, establishing design consistency and enhanced user interactions. | Created & Merged   |
+
+
+#### **Additional Information**
+I have regularly attended nearly all **lab sessions** and **online meetings**.  
+Additionally, I was responsible for **presenting the mobile application during the demo**.
 
 ---
 
