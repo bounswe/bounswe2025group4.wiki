@@ -645,11 +645,39 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ### 7.9. Burcu Kılıç
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
+- Responsibilities: I am part of the mobile team, so my responsibilities are the development of the mobile application, participation in meetings, contribution to project planning and preparing documentations.
+  
+- Main contributions: For Customer Milestone 1, my primary contributions focused on building and securing the core user authentication system. I implemented the complete user lifecycle workflows, including Login, Registration, and Forgot Password functionalities. To enhance security, I integrated a password strength checker into the registration process and added Two-Factor Authentication (TFA) to the login flow. I also updated the registration form to include a gender information field as required. On the front-end, I developed a dark mode specifically for the mobile user interface. Finally, I documented the new secure login process by creating a sequence diagram that includes the TFA step.
+ 
+- Code-related significant issues: 
+  - [#361](https://github.com/bounswe/bounswe2025group4/issues/361):
+    - Created [PR](https://github.com/bounswe/bounswe2025group4/pull/363)
+
+  - [#346](https://github.com/bounswe/bounswe2025group4/issues/346):
+    - Created [PR](https://github.com/bounswe/bounswe2025group4/pull/360)
+
+  - [#344](https://github.com/bounswe/bounswe2025group4/issues/344):
+    - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/362) 
+
+  - [#316](https://github.com/bounswe/bounswe2025group4/issues/316):
+    - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/336)
+
+  - [#287](https://github.com/bounswe/bounswe2025group4/issues/287):
+    - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/353)
+
+  - [#284](https://github.com/bounswe/bounswe2025group4/issues/284):
+    - Created [PR](https://github.com/bounswe/bounswe2025group4/pull/342)
+
+  - [#254](https://github.com/bounswe/bounswe2025group4/issues/254):
+    - Created [PR](https://github.com/bounswe/bounswe2025group4/pull/310)
+
+  - [#252](https://github.com/bounswe/bounswe2025group4/issues/252):
+    - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/306)
+ 
+- Non-code-related significant issues: 
+
+  - [#329](https://github.com/bounswe/bounswe2025group4/issues/329): Revised the sequence diagram for the Login Page.
+ 
 - Pull requests that you have created, merged, and reviewed  
     - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
 - Additional information: Mention any additional task you have performed that is not listed above.  
