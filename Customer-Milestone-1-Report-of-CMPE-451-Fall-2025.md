@@ -1,6 +1,6 @@
 # Customer Milestone 1 Report of CMPE 451 Fall 2025
 
-This milestone report has been prepared for bounswe2025group4, a team of dedicated students developing Ethica Jobs, which is a comprehensive ethical job listing and career development platform that connects job seekers with ethical employers. The platform promotes fair employment by featuring verified job postings from organizations committed to ethical labor practices and diversity. In addition to ethical job discovery, it offers a resume mentorship system for personalized feedback and a networking forum that fosters professional discussion and peer support. This report primarily focuses on the current project status, addressing the deliverables, implementation progress, and reflections on our development process to date.
+This milestone report has been prepared by bounswe2025group4, a team of dedicated students developing Ethica Jobs, which is a comprehensive ethical job listing and career development platform that connects job seekers with ethical employers. The platform promotes fair employment by featuring verified job postings from organizations committed to ethical labor practices and diversity. In addition to ethical job discovery, it offers a resume mentorship system for personalized feedback and a networking forum that fosters professional discussion and peer support. This report primarily focuses on the current project status, addressing the deliverables, implementation progress, and reflections on our development process to date.
 
 ## Table of Contents
 
