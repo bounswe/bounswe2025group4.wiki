@@ -118,7 +118,7 @@
 - [09‐22‐ÖmerFarukKoramaz](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90%C3%96merFarukKoramaz)
 - [09‐29‐ÖmerFarukKoramaz](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90%C3%96merFarukKoramaz)
 - [10-06‐ÖmerFarukKoramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90%C3%96merFarukKoramaz)
-
+- [13-10-ÖmerFarukKoramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%25E2%2580%259013%25E2%2580%2590%C3%96merFarukKoramaz)
 
 </details>
 
