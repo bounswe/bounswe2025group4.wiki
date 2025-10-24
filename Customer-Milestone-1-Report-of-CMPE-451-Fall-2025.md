@@ -403,8 +403,8 @@ Beyond visual consistency, I enhanced the user experience by adding **smooth ani
 
 | **Reference** | **Title / Description**                                                                  | **Category**                  |
 | -------------- | --------------------------------------------------------------------------------------- | ----------------------------- |
-| [#252](https://github.com/bounswe/bounswe2025group4/issues/252) | Implement Internationalization (i18n) and Localization (l10n) Standards – Established the complete i18n/l10n infrastructure with ARB file support, BCP 47 compliance, and bidirectional text support. | Localization / Architecture   |
-| [#312](https://github.com/bounswe/bounswe2025group4/issues/312) | Overall UI/UX Enhancement for Mobile Application – Redesigned and unified the visual language across all screens, improved interactive patterns, and added animations and haptic feedback for better user engagement. | UI/UX / Frontend Improvement  |
+| [#252](https://github.com/bounswe/bounswe2025group4/issues/252) | Implement Internationalization (i18n) and Localization (l10n) Standards. | Localization / Architecture   |
+| [#312](https://github.com/bounswe/bounswe2025group4/issues/312) | Overall UI/UX Enhancement for Mobile Application – Redesigned and unified the visual language across all screens. | UI/UX   |
 
 
 #### **Non-Code-Related Significant Issues**
@@ -421,8 +421,8 @@ Beyond visual consistency, I enhanced the user experience by adding **smooth ani
 
 | **Reference** | **Title / Description**                                                     | **Type**           |
 | -------------- | --------------------------------------------------------------------------- | ------------------ |
-| [#306](https://github.com/bounswe/bounswe2025group4/pull/306) | Implement internationalization and localization standards for the mobile application – Integrated the complete i18n/l10n framework with multi-language support. | Created & Merged   |
-| [#343](https://github.com/bounswe/bounswe2025group4/pull/343) | Feat/312 improve overall UI – Implemented comprehensive UI/UX improvements across the mobile application, establishing design consistency and enhanced user interactions. | Created & Merged   |
+| [#306](https://github.com/bounswe/bounswe2025group4/pull/306) | Implement internationalization and localization | Created & Merged   |
+| [#343](https://github.com/bounswe/bounswe2025group4/pull/343) | Feat/312 improve overall UI – Implemented comprehensive UI/UX improvements across the mobile application. | Created & Merged   |
 
 
 #### **Additional Information**
