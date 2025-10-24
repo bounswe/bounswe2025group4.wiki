@@ -248,7 +248,7 @@ All core deliverables planned for this milestone have been achieved, providing a
 #### 6.4.2 Reflections on Team Process
 
 * Early challenges in CORS configuration and 2FA problems initially slowed development because frontend and mobile teams could not test the functionalities due to the lack of the ability to register and login. However, when problems are solved, the project became secure and reliable.
-* API versioning and contract consistency became a key lesson. The team introduced endpoint documentation (Swagger) to prevent mismatches across services.
+* API versioning and contract consistency became a key lesson. The team introduced endpoint documentation ([Swagger](https://jobboard-backend-728855696411.europe-west1.run.app/swagger-ui/index.html)) to prevent mismatches across services.
 * Working with multiple deploy targets (Cloudflare, Cloud Run, Android) improved team exposure to real-world multi-platform release pipelines.
 
 ---
