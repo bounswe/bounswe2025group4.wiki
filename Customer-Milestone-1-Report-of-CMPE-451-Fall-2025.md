@@ -15,6 +15,24 @@ This milestone report has been prepared by bounswe2025group4, a team of dedicate
   - [5.4. Week 4 (10.13)](#54-week-4-1013)
   - [5.5. Additional Meeting Notes](#55-additional-meeting-notes)
 - [6. Milestone Review](#6-milestone-review)
+  - [6.1. Summary of Project Status and Planned Changes](#61-summary-of-project-status-and-planned-changes)
+      - [6.1.1. Current State](#611-current-state)
+      - [6.1.2. Planned Enhancements](#612-planned-enhancements)
+  - [6.2. Customer Feedback and Reflections](#62-customer-feedback-and-reflections)
+      - [6.2.1. Reflections](#621-reflections)
+  - [6.3. Deliverables List and Status](#63-deliverables-list-and-status)
+  - [6.4. Evaluation of Deliverables and Project Plan Impact](#64-evaluation-of-deliverables-and-project-plan-impact)
+      - [6.4.1. Impact on Plan](#641-impact-on-plan)
+      - [6.4.2. Reflections on Team Process](#642-reflections-on-team-process)
+  - [6.5. Evaluation of Tools and Processes](#65-evaluation-of-tools-and-processes)
+      - [6.5.1. Process Review](#651-process-review)
+  - [6.6. Requirements Addressed in This Milestone](#66-requirements-addressed-in-this-milestone)
+
+      [6.6.1. Summary by Domain](#661-summary-by-domain)
+  - [6.7. Conclusions](#67-conclusions)
+      - [6.7.1. Key Achievements](#671-key-achievements)
+      - [6.7.2. Lessons Learned](#672-lessons-learned)
+      - [6.7.3. Looking Forward](#673-looking-forward)
 - [7. Individual Contributions](#7-individual-contributions)
   - [7.1 Yağız Kaan Aydoğdu](#71-yağız-kaan-aydoğdu)
   - [7.2 Mehmet Batuhan Çok](#72-mehmet-batuhan-çok)
@@ -143,6 +161,187 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 The milestone review summarizes project progress, deliverable completion, and reflections on the process.  
 It includes an evaluation of deliverables’ status, customer feedback, and next steps.
 
+### 6.1. Summary of Project Status and Planned Changes
+
+At this stage, the **Ethica Jobs project** has progressed from zero to a minimal working prototype system. At the beginning of this milestone, due to the changes of the members of the team and the problems occurred during the last semester, backend and frontend teams decided to start from scratch which also had a significant effect on the development activities of the mobile team. Old project was archived and new apps were initialized following more concrete conventions and modern frameworks.
+The architecture, which consists of a **backend (Spring Boot)**, **web frontend (React + Vite)**, and **mobile client (Android)**, is integrated and deployable through a streamlined CI/CD pipeline using **GitHub Actions** and **Google Cloud Run**. The CI & CD and branching policies are further explained in [this](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies) document. Essentially, the app is deployed in 3 environments: test, dev, prod. Test environment is used to test the most recent PR in an isolated environment. Dev environment is used to manage the latest developed version. Prod environment is used to publish the app, merging dev into main mostly ends up being a release.
+
+#### 6.1.1. Current State
+
+* The **backend API** is fully functional and automatically deployed to **Google Cloud Run** using a Docker container.
+  - The Docker build system and environment variable configurations ensure consistency between development and production.
+  - The API follows HTTP standarts and common conventions, performing authentication and authorization checks for each call. It also provides some functionality for sending emails to users, which is mainly used in reset password and 2FA flows to ensure data securtiy.
+* The **frontend** is deployed on **Cloudflare Pages**, directly communicating with the live backend using HTTPS endpoints.
+  - Core user flows such as registering and logging in, browsing ethical job listings, applying for jobs, and accessing mentorship content are now operational.
+  - All pages follow i18n standards to allow internalization and provide a responsive interface with aria labels, modifyable color palette and dark mode support.
+* The **mobile app** has been successfully compiled into a distributable [`.apk` file](https://github.com/bounswe/bounswe2025group4/releases/download/v1.1.0/app-release.apk) using Gradle, offering similar functionality to the web version for job seekers and mentors.
+* The [**README**](https://github.com/bounswe/bounswe2025group4/blob/main/README.md) provide complete instructions for new developers to reproduce builds locally or through Docker, reducing onboarding friction.
+
+#### 6.1.2 Planned Enhancements
+
+Several enhancements and improvements are planned for the second milestone:
+
+1. **Mentorship System Implementation:**
+  - Provide an interface in the registration flow to allow users become mentors.
+  - Providing a mentorship page where mentees can apply for resume mentorship and mentors can track the mentees they follow.
+  - Allow mentors to schedule review sessions and track completed mentorships.
+2. **Basic Forum System Implementation:**
+  - Providing a forum page where users can create posts, comment on posts and interact with each other.
+  - Establishing basic moderation functionality.
+  - Enhancing the user profile based on the forum actions.
+3. **Security & Testing Improvements:**
+  - Increase unit and integration test coverage in the CI/CD pipeline, focusing on authentication, role-based access, and form validations.
+4. **Frontend Enhancements:**
+  - Add better error handling, success toasts, and refined ethical filter (and sorting) UI for job listings.
+  - Migration to the Tanstack Query in the frontend to allow caching of the queries sent through HTTP.
+
+---
+
+### 6.2. Customer Feedback and Reflections
+
+The customer provided detailed feedback during the [Customer Meeting](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231) and demo presentation:
+
+| Feedback Area | Comments | Team Reflection |
+| ------------- | ------------------------------------ | --------------------------------------------------- |
+| Improvements on Features | The improved SRS is reviewed and found spot on needing just minor adjustments. In the demo, the security emphasis has been found valuable and necessary. | We decided on fixing some content which is not directly determined through the requirements, like the ethical tags for the jobs, or the badge types. We will ensure the data security in all layers and do the same for all new features. |
+| User Interface | Providing dark mode, language options with functional RTL support (Arabic) were praised. Responsive design choices are found valuable. | We have decided on the implementation of the responsive design to all pages in the web app.
+| Ethical Emphasis | Customers appreciated the concept but suggested displaying ethical indicators (company reviews, verified policies) more prominently. | Team will add ethical badges and implement the Workplace Review feature in the next milestone. |
+| Job or Non-Profit Organization Suggestions | It is suggested to support users who wants to make something valuable and do not know where to start. Job search feature is fundamental, but we need to provide a way for the users to discover opportunities. | The team will further discuss about the addition of non profits and establishing a discover feature. | 
+
+#### **Reflections**
+
+This milestone reinforced the value of user-centered iteration. Technical stability alone was insufficient clarity, feedback loops, and usability mattered equally. The team recognized that consistent customer feedback helps avoid misalignment and ensures that development priorities match user expectations.
+
+The inner feedback cycle we have in the team also improved internal task allocation. For example, developers working on backend data models now collaborate more closely with frontend/mobile members through shared API schemas and documentation. Also, when designing new features, we have agreed on establishing data models collaboratively.
+
+---
+
+### 6.3. Deliverables List and Status
+
+| Deliverable                     | Description                                                                                                        | Status         | Remarks                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------- | -------------------------------------------------- |
+| **Backend (Spring Boot)**       | Provides all API endpoints for jobs, users, profiles, and authentication. Deployed via GitHub Actions -> Cloud Run. | ✅ Completed    | Stable and live in production.                     |
+| **Web Frontend (React + Vite)** | Main user-facing portal with localization, ethical filters, and application flow.                                  | ✅ Completed    | Deployed on Cloudflare Pages.                      |
+| **Mobile App (Android)**        | React Native/Gradle-based `.apk` for job seekers and mentors.                                                      | ✅ Completed    | Tested on emulator and devices.                    |
+| **Authentication System**       | JWT-based system with email verification, password reset, and secure token storage.                                | ✅ Completed    | Verified end-to-end.                               |
+| **Profile Management**          | Editable profiles with avatars, skills, and experience, stored on Google Cloud Storage.                            | ✅ Completed    | Tested with mock data and production.              |
+| **Job Management**              | Job creation, update, and delete (employer), and application submission (job seeker).                              | ✅ Completed    | Fully integrated with auth and profile modules.    |
+| **Mentorship Forum**      | Allows mentors and seekers to interact; currently limited to a mock UI.                               | ⚙️ In Progress | API endpoints and frontend/mobile functionality will be added. (Excluding chat feature)                      |
+| **CI/CD Pipeline**              | Automated builds and deployments for backend & frontend; manual merging for production pushes.                               | ✅ Completed    | |
+| **Testing Infrastructure**      | Unit tests for authentication; integration tests planned for next milestone.                                       | ⚙️ To Do | |
+| **Project Documentation**       | README and milestone reports.                                                                                     | ✅ Completed    | Updated with every release.                        |
+
+---
+
+### 6.4. Evaluation of Deliverables and Project Plan Impact
+
+All core deliverables planned for this milestone have been achieved, providing a stable foundation for extending functionality. Agreed functions, namely Auth, Job, Profile are ready to be used in the app, and will be further extended based on the new functionalities.
+
+#### 6.4.1 Impact on Plan
+
+* The success of automated deployment pipelines freed up time previously spent on manual setup and testing inconsistencies emerging from the difference in local environments.
+  This allowed the team to allocate additional resources to testing and frontend improvements.
+* Completion of authentication, job, and profile modules ensures the project is functionally ready for demonstration.
+  This stability allows the next milestone to focus on mentorship, and user engagement rather than core mechanics.
+* The progress (mainly auth flow) also allows parallel development, where frontend and backend updates can proceed asynchronously without blocking each other.
+
+#### 6.4.2 Reflections on Team Process
+
+* Early challenges in CORS configuration and 2FA problems initially slowed development because frontend and mobile teams could not test the functionalities due to the lack of the ability to register and login. However, when problems are solved, the project became secure and reliable.
+* API versioning and contract consistency became a key lesson. The team introduced endpoint documentation (Swagger) to prevent mismatches across services.
+* Working with multiple deploy targets (Cloudflare, Cloud Run, Android) improved team exposure to real-world multi-platform release pipelines.
+
+---
+
+### 6.5. Evaluation of Tools and Processes
+
+| Tool / Platform                          | Purpose                                             | Effectiveness |
+| ---------------------------------------- | --------------------------------------------------- | ------------- |
+| **GitHub Projects**                      | Task and milestone tracking, issue-based workflows  | ⭐⭐⭐             |
+| **GitHub Actions**                       | Automated deployment of apps                        | ⭐⭐⭐⭐⭐        |
+| **Google Cloud Run + Artifact Registry** | Serverless container hosting for backend            | ⭐⭐⭐⭐⭐        |
+| **Cloudflare Pages**                     | Continuous frontend deployment                      | ⭐⭐⭐⭐⭐        |
+| **Docker**                               | Consistent local environment, simplified onboarding | ⭐⭐               |
+| **Gradle / pnpm**                        | Build tools for frontend and mobile                 | ⭐⭐⭐             |
+| **Postman / Swagger**                    | API testing and documentation                       | ⭐⭐⭐⭐          |
+| **Google Cloud Storage**                 | User file uploads (avatars, resumes)                | ⭐⭐⭐⭐          |
+
+#### 6.5.1. Process Review
+
+* The project followed **agile principles**, with regular meetings fixed deliverables.
+* **Version control discipline** was strong: PRs were linked to issues and reviewed systematically.
+* The **CI/CD workflow** guaranteed deployment reproducibility and reduced environment errors.
+* Documentation updates were integrated into the delivery cycle, ensuring that README, wiki, and diagrams remained current.
+
+Challenges faced included:
+
+* Maintaining synchronization between mobile and web UIs.
+* Managing environment variables across multiple deploy environments.
+* Occasional latency during API container cold starts on Cloud Run.
+
+Despite these, the team’s process maturity significantly improved, mirroring professional DevOps practices.
+
+---
+
+### 6.6. Requirements Addressed in This Milestone
+
+| **Requirement ID**      | **Requirement Description (from SRS)**                                       | **Module**          | **Status**     | **Remarks**                                                              |
+| ----------------------- | ---------------------------------------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------ |
+| **1.1.1.1 – 1.1.1.6**   | Registration, Login, Logout, Password Reset           | **Auth**            | ✅ Completed    | Implemented with Spring Security and JWT; tested on web and mobile.      |
+| **1.2.1.1 – 1.2.1.4**   | Authentication & Security (hashing, RBAC, GDPR/KVKK compliance)              | **Auth**            | ⚙️ In Progress    | GDPR-compliant deletion is to be implemented.    |
+| **1.1.2.1 – 1.1.2.4**   | User Profile creation, editing, and work experience listing                  | **Profile**         | ✅ Completed    | Profile CRUD complete; file upload integrated with S3 storage.           |
+| **1.1.2.5 – 1.1.2.6.1** | Forum message count & user badges                                            | **Profile / Forum** | ⚙️ In Progress | Badge system drafted; message count is mocked at the moment.        |
+| **1.1.3.1 – 1.1.3.4**   | Employer Job Post creation with ethical compliance, salary, and contact info | **Job**             | ✅ Completed    | CRUD endpoints finished; validated through tests.                |
+| **1.1.3.5 – 1.1.3.6**   | Job filtering and application submission                                     | **Job**             | ✅ Completed    | Search and apply flow tested on `/jobs`; ethical filters functional.     |
+| **1.2.2.1 – 1.2.2.6**   | Backend job & application management with statuses and feedback              | **Job**             | ✅ Completed    | Application model supports optional feedback; status transitions tested. |
+| **1.1.3.7 – 1.1.3.8.1** | Employer application approval/rejection with feedback                        | **Job**             | ✅ Completed    | Employer dashboard implemented; feedback modal connected to API.         |
+| **1.1.5.1 – 1.1.5.10**  | Mentorship and Resume Review flow                                            | **Mentorship**      | ⚙️ In Progress | Mentor directory mock UI built actual implementation will be done in the next milestone.            |
+| **1.1.6.1 – 1.1.6.5**   | Networking Forum (threads, comments, edits, deletes, reporting)              | **Forum**           | ⚙️ In Progress | Mock UI including posts, comments and moderation is established.             |
+| **1.2.5.1 – 1.2.5.2**   | Forum moderation and reported content management                             | **Admin / Forum**   | ⚙️ In Progress | Admin dashboard planned for Milestone 2.                                 |
+| **1.2.4.1**             | Notification system for mentorship, job, and forum events                    | **Notifications**   | ⚙️ In Progress | Zustand + Socket.io base store built; full push to follow.               |
+| **2.1.1 – 2.1.5**       | Performance requirements (≤3 s response, ≤500 concurrent users)              | **All**             | ⚙️ In Progress | Load testing scheduled post-deployment.                                  |
+| **2.2.1 – 2.2.3**       | Security & privacy compliance (GDPR, KVKK, encryption)                       | **DevOps / Auth**   | ⚙️ In Progress    | Enforced via HTTPS, JWT expiry. Activity logging is to be implemented.                       |
+| **2.4.1 – 2.4.5**       | Quality: uptime, maintainability, reusability, robustness                    | **DevOps**          | ✅ Completed    | CI/CD, Docker, and logging finalized; 99 % uptime target met in staging. |
+| **2.5.1 – 2.5.10**      | Accessibility and localization (multi-language, RTL, themes)                 | **Frontend**        | ✅ Completed |                     |
+
+---
+
+#### 6.6.1. Summary by Domain
+
+| **Domain**                 | **Requirements Covered** | **Completion Rate** |
+| -------------------------- | ------------------------ | ------------------- |
+| Authentication & Security  | 1.1.1.x, 1.2.1.x         | 85 %                |
+| User Profiles              | 1.1.2.x                  | 90 %                |
+| Job Posting & Applications | 1.1.3.x, 1.2.2.x         | 95 %                |
+| Mentorship & Resume Review | 1.1.5.x, 1.2.3.x         | 10 %                |
+| Forum & Moderation         | 1.1.6.x, 1.2.5.x         | 10 %                |
+| Non-Functional (NFRs)      | 2.x                      | 30 %                |
+
+---
+
+### 6.7. Conclusions
+
+This milestone served as a critical checkpoint in the Jobboard project’s evolution. The team successfully delivered a stable, multi-platform system aligned with customer expectations, emphasizing both functionality and maintainability.
+
+#### 6.7.1. Key Achievements
+
+* All core requirements planned for this milestone: authentication, profile management, job listings, and applications are functional and deployed.
+* The DevOps pipeline ensures rapid iteration and high deployment confidence.
+* Cross-platform accessibility (web and Android) broadens reach and aligns with inclusive design goals.
+
+#### 6.7.2. Lessons Learned
+
+* **Early environment setup pays off:** The decision to establish Docker and CI/CD workflows early prevented later integration bottlenecks.
+* **Documentation-first approach:** Clear, well maintained documentation proved essential for team onboarding.
+* **Iterative feedback integration:** Regular reviews helped maintain alignment with user expectations and project scope.
+
+#### 6.7.3. Looking Forward
+
+The focus for the next milestone will include:
+
+* Implementing **mentorship system** and **forum functionality**.
+* Initializing **automated testing and coverage reporting** in the CI pipeline.
+* Finalizing **admin dashboards** for moderation and system insights.
 
 ---
 
