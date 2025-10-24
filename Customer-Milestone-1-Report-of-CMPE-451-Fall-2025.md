@@ -371,14 +371,43 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ### 7.10. Burak Tigin
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- Responsibilities: As a member of the backend development team, my primary responsibilities include implementing and maintaining the backend system, conducting backend testing, and reviewing backend-related pull requests and issues.
+
+- Main contributions: During Customer Milestone 1, my main contribution was implementing the Job Post and Job Application features on the backend. This included developing the corresponding entities, DTOs, repositories, services, and controllers, as well as thoroughly testing these endpoints using Postman. In addition, I contributed to updating the Forum section of the Software Requirements Specification (SRS), ensuring that the requirements align with the given standards. I also participated in reviewing backend-related issues.
+
+- Code-related significant issues:
+  - Implement endpoints for job posts and job applications.
+    - Issue:  [#247](https://github.com/bounswe/bounswe2025group4/issues/247)
+    - PR: [#308](https://github.com/bounswe/bounswe2025group4/pull/308)
+ 
+  - Fix user role system on authentication.
+    - Issue:  [#318](https://github.com/bounswe/bounswe2025group4/issues/318)
+    - PR: [#324](https://github.com/bounswe/bounswe2025group4/pull/324)
+  
+  - Add cv upload and cover letter features into job applications as requested from mobile and frontend teams.
+    - PR: [#335](https://github.com/bounswe/bounswe2025group4/pull/335)  
+  
+  - Review the issue for profile endpoints implementation.
+    - Issue: [#240](https://github.com/bounswe/bounswe2025group4/issues/240)
+
+- Non-code-related significant issues: 
+  - Contributed project planning by created personal issues for Milestone 1, 2 and 3.
+    - Issues: [#247](https://github.com/bounswe/bounswe2025group4/issues/247), [#253](https://github.com/bounswe/bounswe2025group4/issues/253), [#261](https://github.com/bounswe/bounswe2025group4/issues/261), [#271](https://github.com/bounswe/bounswe2025group4/issues/271)
+
+  - Added new requirements (1.1.6.6, 1.1.6.7 and 1.2.5.4) based on given standards.
+    - Reference: [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
+ 
+  - Took and documented Lab 3 notes. 
+    - Issue: [#307](https://github.com/bounswe/bounswe2025group4/issues/307)
+ 
+  - Created personal folder and information page.
+    - Issue: [#214](https://github.com/bounswe/bounswe2025group4/issues/214)
+
+
+- Pull requests that you have created, merged, and reviewed
+  - Created: [#308 Feat/247 job related endpoints](https://github.com/bounswe/bounswe2025group4/pull/308)
+  - Created: [#335 Feat/Job Post CV Cover Letter](https://github.com/bounswe/bounswe2025group4/pull/335)  
+  - Created: [#324 Fix/318 Fix role management on auth](https://github.com/bounswe/bounswe2025group4/pull/324) 
 
 ---
 
