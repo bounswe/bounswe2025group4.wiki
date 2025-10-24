@@ -28,4 +28,7 @@
 ## Sequence Diagram 9: GDPR Account Deletion Process
 ![image](https://github.com/user-attachments/assets/0b6c4b66-c549-492c-babf-7d72a3f5ce61)
 
+## Sequence Diagram 10: Profile Creation and Editing
+![image](https://github.com/user-attachments/assets/c2eba572-ddda-4f78-8d38-15651623d592)
+
 
