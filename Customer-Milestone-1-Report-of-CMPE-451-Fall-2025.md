@@ -136,14 +136,62 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ### Gökberk Yavuz
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- **Responsibilities:** As a member of the mobile team, actively participating in task distribution within the team. Fixing bugs and completing missing features in the mobile application. Actively participating in all team meetings and customer meetings. Maintaining constant communication with the backend team to accelerate the development process.
+
+- **Main contributions:** For Customer Milestone 1, completed the implementation of the "Font Size Selection" feature [#266](https://github.com/bounswe/bounswe2025group4/issues/266) and the "Job Page" interface [#366](https://github.com/bounswe/bounswe2025group4/pull/366) for the mobile application. Made significant contributions to the project documentation (Wiki), including the "Communication Plan" [#213](https://github.com/bounswe/bounswe2025group4/issues/213), new user requirements ([Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)), and an update to the "Use Case Diagram" [#283](https://github.com/bounswe/bounswe2025group4/issues/283). Additionally, attended Customer Meeting 1 [#337](https://github.com/bounswe/bounswe2025group4/issues/337) and contributed to the preparation of the mobile demo plan ([Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)).
+
+- **Code-related significant issues:**
+
+    - **Added Font Size Selection part to the mobile app:** Implemented the font size selection as an accessibility feature for the mobile app.
+        - Issue: [#266](https://github.com/bounswe/bounswe2025group4/issues/266)
+        - Pull Request: [#303](https://github.com/bounswe/bounswe2025group4/pull/303)
+    
+    - **Implemented the Job Page for mobile:** Developed the user interface for the job page in the mobile application.
+        - Pull Request: [#366](https://github.com/bounswe/bounswe2025group4/pull/366)
+    
+    - **Created mock data for the Forum Page for mobile.**
+        - Pull Request: [#362](https://github.com/bounswe/bounswe2025group4/pull/362)
+    
+    - **Reviewed and Tested Mobile PRs:** Reviewed and tested other code developments from the mobile team to ensure quality and functionality.
+        - Reviewed PRs: [#306](https://github.com/bounswe/bounswe2025group4/pull/306), [#342](https://github.com/bounswe/bounswe2025group4/pull/342), [#343](https://github.com/bounswe/bounswe2025group4/pull/343), [#353](https://github.com/bounswe/bounswe2025group4/pull/353), [#363](https://github.com/bounswe/bounswe2025group4/pull/363)
+
+- **Non-code-related significant issues:**
+
+    - **Attended Customer Meeting 1 and created the wiki page:** Attended the customer meeting and documented the minutes on the project wiki.
+        - Issue: [#337](https://github.com/bounswe/bounswe2025group4/issues/337)
+        - Meeting Notes: [Customer Meeting #1 Wiki](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)
+    
+    - **Contributed to the preparation of the Mobile demo plan:** Contributed to outlining and preparing the mobile team's demo plan for Milestone 1.
+        - Reference: [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)
+    
+    - **Updated the Use Case Diagram:** Updated the project's Use Case Diagram to reflect new requirements and functionalities.
+        - Issue: [#283](https://github.com/bounswe/bounswe2025group4/issues/283)
+    
+    - **Created personal tasks' issues for Milestone 2 and 3:** Defined and planned personal tasks as GitHub issues for the upcoming milestones.
+        - Issues: [#282](https://github.com/bounswe/bounswe2025group4/issues/282), [#288](https://github.com/bounswe/bounswe2025group4/issues/288)
+    
+    - **Added new user requirements:** Added new user requirements (1.1.7.4, 1.1.7.5, 1.1.7.6) to the wiki based on the given standards.
+        - Reference: [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
+    
+    - **Created Communication Plan and Policies page, updated Wiki:** Added the "Communication Plan" page to the project wiki and updated the Wiki Home Page and Sidebar.
+        - Issue: [#213](https://github.com/bounswe/bounswe2025group4/issues/213)
+    
+    - **Created personal folder and information page:** Created a dedicated personal folder and information page within the project repository.
+        - Issue: [#211](https://github.com/bounswe/bounswe2025group4/issues/211)
+
+- **Pull requests that you have created, merged, and reviewed:**
+
+    - **Created Pull Requests:**
+        - [#303](https://github.com/bounswe/bounswe2025group4/pull/303)
+        - [#362](https://github.com/bounswe/bounswe2025group4/pull/362)
+        - [#366](https://github.com/bounswe/bounswe2025group4/pull/366)
+    
+    - **Reviewed Pull Requests:**
+        - [#306](https://github.com/bounswe/bounswe2025group4/pull/306)
+        - [#342](https://github.com/bounswe/bounswe2025group4/pull/342)
+        - [#343](https://github.com/bounswe/bounswe2025group4/pull/343)
+        - [#353](https://github.com/bounswe/bounswe2025group4/pull/353)
+        - [#363](https://github.com/bounswe/bounswe2025group4/pull/363)
 
 ---
 
