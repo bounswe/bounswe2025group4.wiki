@@ -680,7 +680,7 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
  
 - Pull requests that you have created, merged, and reviewed  
     - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- Additional information: -  
 
 ---
 
