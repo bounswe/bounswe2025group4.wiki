@@ -1,14 +1,43 @@
-# 🧩 Customer Milestone 1 Report of CMPE 451 Fall 2025
+# Customer Milestone 1 Report of CMPE 451 Fall 2025
+
+This milestone report has been prepared for bounswe2025group4, a team of dedicated students developing Ethica Jobs, which is a comprehensive ethical job listing and career development platform that connects job seekers with ethical employers. The platform promotes fair employment by featuring verified job postings from organizations committed to ethical labor practices and diversity. In addition to ethical job discovery, it offers a resume mentorship system for personalized feedback and a networking forum that fosters professional discussion and peer support. This report primarily focuses on the current project status, addressing the deliverables, implementation progress, and reflections on our development process to date.
+
+## Table of Contents
+
+- [1. Revised Software Requirements Specification (SRS)](#1-revised-software-requirements-specification-srs)
+- [2. Revised Software Design (UML Diagrams)](#2-revised-software-design-uml-diagrams)
+- [3. Team Development Policies](#3-team-development-policies)
+- [4. Project Plan](#4-project-plan)
+- [5. Weekly Reports and Additional Meeting Notes](#5-weekly-reports-and-additional-meeting-notes)
+  - [5.1. Week 1 (09.22)](#51-week-1-0922)
+  - [5.2. Week 2 (09.29)](#52-week-2-0929)
+  - [5.3. Week 3 (10.06)](#53-week-3-1006)
+  - [5.4. Week 4 (10.13)](#54-week-4-1013)
+  - [5.5. Additional Meeting Notes](#55-additional-meeting-notes)
+- [6. Milestone Review](#6-milestone-review)
+- [7. Individual Contributions](#7-individual-contributions)
+  - [7.1 Yağız Kaan Aydoğdu](#71-yağız-kaan-aydoğdu)
+  - [7.2 Mehmet Batuhan Çok](#72-mehmet-batuhan-çok)
+  - [7.3 Sezer Çot](#73-sezer-çot)
+  - [7.4 Enver Eren](#74-enver-eren)
+  - [7.5 İsmail Tarık Erkan](#75-i̇smail-tarık-erkan)
+  - [7.6 Asaf Kanlıpıçak](#76-asaf-kanlıpıçak)
+  - [7.7 Hande Karabul](#77-hande-karabul)
+  - [7.8 Ömer Faruk Koramaz](#78-ömer-faruk-koramaz)
+  - [7.9 Burcu Kılıç](#79-burcu-kılıç)
+  - [7.10 Burak Tigin](#710-burak-tigin)
+  - [7.11 Gökberk Yavuz](#711-gökberk-yavuz)
+- [8. Pre-release Version of the Software](#8-pre-release-version-of-the-software)
 
 ---
 
-## 📄 Revised Software Requirements Specification (SRS)
+## 1. Revised Software Requirements Specification (SRS)
 
 🔗 [View SRS Document](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 
 ---
 
-## 🧱 Revised Software Design (UML Diagrams)
+## 2. Revised Software Design (UML Diagrams)
 
 - [Class Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Updated-Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
@@ -16,13 +45,13 @@
 
 ---
 
-## 💬 Team Development Policies
+## 3. Team Development Policies
 
 🔗 [View Communication Plan and Development Policies](https://github.com/bounswe/bounswe2025group4/wiki/Communication-Plan-and-Policies)
 
 ---
 
-## 🗂️ Project Plan
+## 4. Project Plan
 
 The project plan includes milestones, task assignments, deadlines, and progress tracking through the GitHub Project Board.  
 
@@ -30,13 +59,13 @@ The project plan includes milestones, task assignments, deadlines, and progress 
 
 ---
 
-## 🗓️ Weekly Reports and Additional Meeting Notes
+## 5. Weekly Reports and Additional Meeting Notes
 
 Below are the weekly reports of all team members for Milestone 1, followed by meeting notes.
 
 ---
 
-### 🕐 Week 1 (09.22)
+### 5.1. Week 1 (09.22)
 
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9022%E2%80%90G%C3%B6kberkYavuz)
@@ -52,7 +81,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 
 ---
 
-### 🕑 Week 2 (09.29)
+### 5.2 Week 2 (09.29)
 
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90G%C3%B6kberkYavuz)
@@ -68,7 +97,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 
 ---
 
-### 🕒 Week 3 (10.06)
+### 5.3 Week 3 (10.06)
 
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90YağızKaanAydo%C4%9Fdu)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90G%C3%B6kberkYavuz)
@@ -84,7 +113,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 
 ---
 
-### 🕓 Week 4 (10.13)
+### 5.4 Week 4 (10.13)
 
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90G%C3%B6kberkYavuz)
@@ -100,7 +129,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 
 ---
 
-### 📝 Additional Meeting Notes
+### 5.5 Additional Meeting Notes
 
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
 - [2. Term - Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%232)
@@ -109,7 +138,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 - [2. Term - Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)
 ---
 
-## 🧾 Milestone Review
+## 6 Milestone Review
 
 The milestone review summarizes project progress, deliverable completion, and reflections on the process.  
 It includes an evaluation of deliverables’ status, customer feedback, and next steps.
