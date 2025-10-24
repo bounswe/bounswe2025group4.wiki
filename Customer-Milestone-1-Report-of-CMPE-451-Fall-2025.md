@@ -585,56 +585,47 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
 
 ---
 
-### 7.7. **Hande Karabul**
+### 7.7. Hande Karabul
 
-#### Responsibilities
-As a member of the frontend development team, I was responsible for implementing the authentication flow of the application and improving the user experience. My main focus was on developing the authentication module with JWT-based state management, implementing key authentication pages, and preparing sequence diagrams aligned with the revised requirements. I also participated in frontend planning, coordinated with other developers for design and layout consistency, and supported the milestone demo preparations.
+- Responsibilities: As a member of the frontend development team, I was responsible for implementing the authentication flow of the application and improving the user experience. My main focus was on developing the authentication module with JWT-based state management, implementing key authentication pages, and preparing sequence diagrams aligned with the revised requirements. I also participated in frontend planning, coordinated with other developers for design and layout consistency, and supported the milestone demo preparations.
 
-#### Main Contributions
-- Implemented the authentication module using AuthContext and Zustand for JWT-based session management.  
-- Developed core authentication pages including Register, Login, Reset Password, and Email Verification.  
-- Enhanced user experience by adding feedback and success screens to the auth process.  
-- Prepared the sequence diagram aligned with new requirements.  
-- Participated in milestone planning and demo preparation.
+- Main Contributions
+  - Implemented the authentication module using AuthContext and Zustand for JWT-based session management.  
+  - Developed core authentication pages including Register, Login, Reset Password, and Email Verification.  
+  - Enhanced user experience by adding feedback and success screens to the auth process.  
+  - Prepared the sequence diagram aligned with new requirements.  
+  - Participated in milestone planning and demo preparation.
 
----
 
-### Code-Related Significant Issues
-- [#244](https://github.com/bounswe/bounswe2025group4/issues/244) Implement AuthContext & Zustand Store (JWT)  
-- [#258](https://github.com/bounswe/bounswe2025group4/issues/258) Create Authentication Pages  
-- [#269](https://github.com/bounswe/bounswe2025group4/issues/269) Implement Login Page  
-- [#270](https://github.com/bounswe/bounswe2025group4/issues/270) Implement Reset Password Page  
-- [#264](https://github.com/bounswe/bounswe2025group4/issues/264) Implement Register Page  
-- [#348](https://github.com/bounswe/bounswe2025group4/issues/348) UX improvements for authentication flow
+- Code-Related Significant Issues
+  - [#244](https://github.com/bounswe/bounswe2025group4/issues/244) Implement AuthContext & Zustand Store (JWT)  
+  - [#258](https://github.com/bounswe/bounswe2025group4/issues/258) Create Authentication Pages  
+  - [#269](https://github.com/bounswe/bounswe2025group4/issues/269) Implement Login Page  
+  - [#270](https://github.com/bounswe/bounswe2025group4/issues/270) Implement Reset Password Page  
+  - [#264](https://github.com/bounswe/bounswe2025group4/issues/264) Implement Register Page  
+  - [#348](https://github.com/bounswe/bounswe2025group4/issues/348) UX improvements for authentication flow
 
----
 
-### Non-Code-Related Significant Issues
-- [#216](https://github.com/bounswe/bounswe2025group4/issues/216) Personal Folder Creation – Hande Karabul  
-- [#256](https://github.com/bounswe/bounswe2025group4/issues/256) Sequence Diagram (new requirements)  
-- Participated in milestone planning and frontend alignment
+- Non-Code-Related Significant Issues
+  - [#216](https://github.com/bounswe/bounswe2025group4/issues/216) Personal Folder Creation – Hande Karabul  
+  - [#256](https://github.com/bounswe/bounswe2025group4/issues/256) Sequence Diagram (new requirements)  
+  - Participated in milestone planning and frontend alignment
 
----
+- Pull Requests
+  - [#244](https://github.com/bounswe/bounswe2025group4/pull/244) AuthContext & Zustand Store (Created)  
+  - [#258](https://github.com/bounswe/bounswe2025group4/pull/258) Authentication Pages (Created)  
+  - [#269](https://github.com/bounswe/bounswe2025group4/pull/269) Login Page (Created)  
+  - [#270](https://github.com/bounswe/bounswe2025group4/pull/270) Reset Password Page (Created)  
+  - [#264](https://github.com/bounswe/bounswe2025group4/pull/264) Register Page (Created)  
+  - [#348](https://github.com/bounswe/bounswe2025group4/pull/348) UX Feedback Screens (Created)  
+  - [#331](https://github.com/bounswe/bounswe2025group4/pull/331) Implement Blue Color Palette Theme (Reviewed)  
+  - [#298](https://github.com/bounswe/bounswe2025group4/pull/298) Implement Home Page Design (Merged)
 
-### Pull Requests
-- [#244](https://github.com/bounswe/bounswe2025group4/pull/244) AuthContext & Zustand Store (Created)  
-- [#258](https://github.com/bounswe/bounswe2025group4/pull/258) Authentication Pages (Created)  
-- [#269](https://github.com/bounswe/bounswe2025group4/pull/269) Login Page (Created)  
-- [#270](https://github.com/bounswe/bounswe2025group4/pull/270) Reset Password Page (Created)  
-- [#264](https://github.com/bounswe/bounswe2025group4/pull/264) Register Page (Created)  
-- [#348](https://github.com/bounswe/bounswe2025group4/pull/348) UX Feedback Screens (Created)  
-- [#331](https://github.com/bounswe/bounswe2025group4/pull/331) Implement Blue Color Palette Theme (Reviewed)  
-- [#298](https://github.com/bounswe/bounswe2025group4/pull/298) Implement Home Page Design (Merged)
 
----
+- Pull Request Conflicts: No major merge conflicts. Minor UI inconsistencies during authentication flow development were resolved through team discussions and rebase.
 
-#### Pull Request Conflicts
-No major merge conflicts. Minor UI inconsistencies during authentication flow development were resolved through team discussions and rebase.
 
----
-
-#### Additional Contributions
-I regularly attended milestone and planning meetings, supported demo preparation, and provided UX & accessibility feedback during frontend development.
+- Additional Contributions: I regularly attended milestone and planning meetings, supported demo preparation, and provided UX & accessibility feedback during frontend development.
 
 
 ---
