@@ -326,9 +326,15 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
   - Created [PR #305 create global theme and layout](https://github.com/bounswe/bounswe2025group4/pull/305)
   - Created [PR #332 added blue color palette](https://github.com/bounswe/bounswe2025group4/pull/332)
   - Created [PR #358 design & implement profile page](https://github.com/bounswe/bounswe2025group4/pull/358)
+  - Reviewed [PR #300 eslint prettier](https://github.com/bounswe/bounswe2025group4/pull/300)
+  - Reviewed [PR #327 add JWT-based authentication with AuthContext and Zustand](https://github.com/bounswe/bounswe2025group4/pull/327)
+  - Reviewed [PR #351 Use authStore for authentication state instead of localStorage](https://github.com/bounswe/bounswe2025group4/pull/351)
+  - Reviewed [PR #354 internalization frontend](https://github.com/bounswe/bounswe2025group4/pull/354)
+  - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved. 
+    - [PR #341 added profile page & components](https://github.com/bounswe/bounswe2025group4/pull/341): While the authentication system is building, I created the profile page without the backend integration. Later when login and register routes are rolled out, I implemented the profile page with backend integration in another PR and we closed this as duplicate.
 
  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- Additional information: I have regularly attended to the lab sessions and meeting we held online, and provided feedback to other teams about the status of the development.  
 
 ---
 
