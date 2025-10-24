@@ -123,14 +123,35 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ### Yağız Kaan Aydoğdu
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+- Responsibilities: My main responsibility is Frontend development. I have actively created, tracked and reviewed frontend development issues indicated with the label domain:frontend. I have communicated with the Backend team about the improvements needed, devops configurations etc. Also, I have contributed to the discussions about the new features and ideas that can make the app better.
+- Main contributions: In this milestone, as we have decided in the project plan, my main focus was about the implementation of the selected functionality, namely auth, profile and jobs. Thus, I have implemented the job application and review flows, job post searching and creating functionalities. I have tried to create a good looking UI with intuitive UX, following responsive design principles as well. I have participated in integrating the new features onto the dev branch, coordinating PR tracking and merging processes, ensuring new features does not break anything. I have also provided reviews to the PRs opened in the frontend domain.
+- Code-related significant issues: 
+  - [#242](https://github.com/bounswe/bounswe2025group4/issues/242): Core setup of the frontend app. This involves creating the folder structure etc.
+  - [#245](https://github.com/bounswe/bounswe2025group4/issues/245): Configuring EsLint and other tools like prettier. This allowed our development to comply the common conventions as these tools check complience of the code to conventions regularly and provides fixes.
+  - [#257](https://github.com/bounswe/bounswe2025group4/issues/257): Frontend implementation of job related pages. This issue tracks the implementation of Job Search, Job Detail, Job Application, Employer Dashboard, Employer Job Detail pages as a parent issue. Relevant pages and flows are tracked through the subissues [#262](https://github.com/bounswe/bounswe2025group4/issues/262) [#265](https://github.com/bounswe/bounswe2025group4/issues/265) [#272](https://github.com/bounswe/bounswe2025group4/issues/272) [#364](https://github.com/bounswe/bounswe2025group4/issues/364)
+  - [#298](https://github.com/bounswe/bounswe2025group4/issues/298): Design and implementation of the Landing page. This also includes perfecting the design of the base layout which is used throughout all pages. Made layout components like Header and Footer responsive.
+  - [#356](https://github.com/bounswe/bounswe2025group4/issues/356) [#357](https://github.com/bounswe/bounswe2025group4/issues/357): Implementing mock UI for the missing pages to ensure completeness before the customer presentation.
+  - Reviewed several issues about frontend development, mainly about the implementation of the other main pages implemented in this milestone including
+     - [#263](https://github.com/bounswe/bounswe2025group4/issues/263): User profile page
+     - [#258](https://github.com/bounswe/bounswe2025group4/issues/258): Authentication pages (Login, Register, Reset Password)
+     - [#246](https://github.com/bounswe/bounswe2025group4/issues/246): Dark mode and themes
+- Non-code-related significant issues:
+  - [#208](https://github.com/bounswe/bounswe2025group4/issues/208): Archiving the old content from CMPE352 on the wiki side.
+  - [#225](https://github.com/bounswe/bounswe2025group4/issues/225): Deprecating the status labels used in tracking issues and PRs in order to migrate GitHub Projects, which provides more useful tools to track issue statuses, milestones, deadlines etc.
+  - [#283](https://github.com/bounswe/bounswe2025group4/issues/283): Updating the use case diagram following the enhancements proposed to the project, mainly about data deletion, control and activity streams.
+- Pull requests that you have created, merged, and reviewed
+  - [#297](https://github.com/bounswe/bounswe2025group4/pull/297): Created the frontend folder structure using .gitkeep files.
+  - [#302](https://github.com/bounswe/bounswe2025group4/pull/302): Fixed the configuration of the deployment workflows for the frontend, changing the package manager to pnpm from npm. I have communicated the changes with the backend team to ensure the integrity of the new workflow.
+  - [#330](https://github.com/bounswe/bounswe2025group4/pull/330): Design of the landing page, ensuring responsiveness of the base layout.
+  - [#354](https://github.com/bounswe/bounswe2025group4/pull/354): Internalization feature, supporting English, Turkish, and Arabic with RTL support.
+  - [#304](https://github.com/bounswe/bounswe2025group4/pull/304) [#305](https://github.com/bounswe/bounswe2025group4/pull/305) [#332](https://github.com/bounswe/bounswe2025group4/pull/332): Reviewed and gave feedback about basic layout, dark mode, and color palette features. 
+  - [#327](https://github.com/bounswe/bounswe2025group4/pull/327): Gave feedback about the handling of the auth state in the local memory. Some further problems were solved in [#351](https://github.com/bounswe/bounswe2025group4/pull/351) 
+  - [#333](https://github.com/bounswe/bounswe2025group4/pull/332): Extensively tested and gave feedback about the UX of the auth pages, merged after ensuring the functionality. Proposed improvements by me were implemented in [#349](https://github.com/bounswe/bounswe2025group4/pull/349)
+  - [#367](https://github.com/bounswe/bounswe2025group4/pull/367): Created needed mock UI pages.
+  - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved:
+    - [#355](https://github.com/bounswe/bounswe2025group4/pull/355): Due to lack of the necessary backend structure for auth and problems with the 2FA (mailing service problems), the development of the job search page became blocked. Thus, this PR was cancelled, and new PR [#365](https://github.com/bounswe/bounswe2025group4/pull/365) integrated all the features about the job object.
+    - [#341](https://github.com/bounswe/bounswe2025group4/pull/341): Due to changes in the backend structure and the new internalization feature, this PR about the implementation of the Profile page led to many conflicts and we have decided to just cancel it and after fixing the development, the features proposed were integrated through [#358](https://github.com/bounswe/bounswe2025group4/pull/358)
+- Additional information: I have regularly attended to the lab sessions and meeting we held online, and provided feedback to other teams about the status of the development. I have also proposed some new features and ideas that came out while designing the UI. I have participated in the releasing process, [creating](https://github.com/bounswe/bounswe2025group4/commit/773e4ac76ae6dcbae877ba3628c0fa58086710f3) the README file. 
 
 ---
 
