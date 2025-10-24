@@ -55,7 +55,7 @@ This milestone report has been prepared by bounswe2025group4, a team of dedicate
 
 The project plan includes milestones, task assignments, deadlines, and progress tracking through the GitHub Project Board.  
 
-🔗 [View Project Plan (GitHub Project Board)](https://github.com/orgs/bounswe/projects/118/views/4)
+🔗 [View Project Plan (GitHub Project Board)](https://github.com/orgs/bounswe/projects/118/views/4?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=224978695)
 
 ---
 
