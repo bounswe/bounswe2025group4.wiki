@@ -168,18 +168,82 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 ---
 
-### Sezer Çot
+### **Sezer Çot**
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+#### **Responsibilities**
+
+As a member of the backend team, I was responsible for designing and implementing the backend architecture, developing database entities, and preparing related UML artifacts such as sequence and class diagrams. I also contributed to the requirements documentation and system design discussions.
 
 ---
+
+#### **Main Contributions**
+
+* Designed and initialized the backend project structure and configuration from scratch.
+* Implemented core **security and authentication mechanisms**, including:
+  * JWT-based authentication and authorization flow.
+  * Email verification and registration workflows.
+  * OTP-based two-factor authentication (2FA) using an email server.
+  * Implemented all related authentication and user management endpoints in alignment with the designed flow.
+* Set up **email server integration** for authentication and notification processes.
+* Configured **CORS policies**, global exception handling, and standardized API documentation with **Swagger (OpenAPI)**.
+
+---
+
+### **Code-Related Significant Issues**
+
+| **Reference** | **Title / Description**                                                   | **Category**               |
+| ----------- | ------------------------------------------------------------------------- | -------------------------- |
+| [#241](https://github.com/bounswe/bounswe2025group4/issues/241)      | Implement Folder Structure for Backend Repository                         | Backend Architecture       |
+| [#248](https://github.com/bounswe/bounswe2025group4/issues/248)          | Set Up CORS Policy on Backend                                             | Configuration / Security   |
+| [#250](https://github.com/bounswe/bounswe2025group4/issues/250)          | Implement `/auth/` Endpoints for User Authentication & Account Management | Authentication             |
+| [#313](https://github.com/bounswe/bounswe2025group4/issues/313)          | Implement Swagger OpenAPI Documentation                                   | API Documentation          |
+| [#316](https://github.com/bounswe/bounswe2025group4/issues/316)          | Implement Two-Factor Authentication Endpoint                              | Security / 2FA             |
+| [#320](https://github.com/bounswe/bounswe2025group4/issues/320)          | Implement Global Error Handling and Custom Exception Responses            | Exception Handling         |
+| [#339](https://github.com/bounswe/bounswe2025group4/issues/339)          | Improve Email Module Structure to Reduce Redundancy                       | Refactoring / Optimization |
+
+---
+
+### **Non-Code-Related Significant Issues**
+
+| **Reference** | **Title / Description**                                                                                                                                                                   | **Category**             |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| [#226](https://github.com/bounswe/bounswe2025group4/issues/226)          | Personal Folder Creation – Sezer Çot                                                                                                                                                      | Project Setup            |
+| [#285](https://github.com/bounswe/bounswe2025group4/issues/285)          | Update Class Diagram                                                                                                                                                                      | Documentation / UML      |
+|   [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451)           | Added and documented new functional requirements: <br>• **1.1.3.6.1**: Job Postings and Applications <br>• **1.1.7.3 – 1.1.7.6**: Moderation Features <br>• **1.2.5.3**: Forum Management | Requirements Engineering |
+
+---
+
+### **Pull Requests**
+
+| **Reference**  | **Title / Description**                          | **Type**         |
+| --------- | ------------------------------------------------ | ---------------- |
+| [PR-295](https://github.com/bounswe/bounswe2025group4/pull/295)   | Implement Folder Structure                       | Created & Merged |
+| [PR-299](https://github.com/bounswe/bounswe2025group4/pull/299)    | Implement Authentication Endpoints               | Created & Merged |
+| [PR-301](https://github.com/bounswe/bounswe2025group4/pull/301)     | Configure CORS Policy                            | Created & Merged |
+| [PR-319](https://github.com/bounswe/bounswe2025group4/pull/319)    | Add Swagger OpenAPI Documentation                | Created & Merged |
+| [PR-328](https://github.com/bounswe/bounswe2025group4/pull/328)      | Implement Global Exception Handling              | Created & Merged |
+| [PR-336](https://github.com/bounswe/bounswe2025group4/pull/336)      | Add Two-Factor Authentication Endpoint           | Created & Merged |
+| [PR-352](https://github.com/bounswe/bounswe2025group4/pull/352)      | Improve Email Server Module Structure            | Created & Merged |
+| [PR-324](https://github.com/bounswe/bounswe2025group4/pull/324)    | Convert User Role System from Set to Single Role | Reviewed         |
+
+---
+
+#### **Pull Request Conflicts**
+
+During the `email server configuration` phase, [**merge conflict**](https://github.com/bounswe/bounswe2025group4/pull/352) occurred due to environment variables being set in different environments and in an incorrect order. These issues were resolved by correcting the configuration change flow and ensuring consistent environment variable management across development setups.
+
+---
+
+#### **Additional Contributions**
+
+* Participated in **backend design reviews** and documentation of API endpoint flows.
+* Assisted with **database schema revisions** and normalization decisions.
+* Contributed to **team knowledge sharing** by documenting setup instructions and debugging notes for authentication and email modules.
+
+---
+
+
+
 
 ### Enver Eren
 
