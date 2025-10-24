@@ -31,6 +31,7 @@
     - Branch from the dev branch, and after development is finished, open a PR with proper description to the dev branch.
 
 - Policy: Separate branches for mobile, backend, and frontend (as used in the previous term) will not be created. All features will be developed in unified feat/ branches to streamline collaboration.
+- [Detailed CI CD & Branching Policies](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies)
 
 ### 2. Collaboration Guidelines
 
