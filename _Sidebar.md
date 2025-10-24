@@ -7,8 +7,11 @@
 - [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group4/wiki/Elicitation-Questions)
-- [Project Plan]()
+- [Project Plan](GitHub Project Board)](https://github.com/orgs/bounswe/projects/118/views/4)
 - [CI/CD & Branching Policies](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies)
+
+## 📦 Milestone Reports
+- [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 ## 📘 User Scenarios
 <details>
