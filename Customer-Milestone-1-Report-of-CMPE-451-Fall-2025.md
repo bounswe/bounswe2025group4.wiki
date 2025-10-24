@@ -174,7 +174,6 @@ It includes an evaluation of deliverables’ status, customer feedback, and next
 
 As a member of the backend team, I was responsible for designing and implementing the backend architecture, developing database entities, and preparing related UML artifacts such as sequence and class diagrams. I also contributed to the requirements documentation and system design discussions.
 
----
 
 #### **Main Contributions**
 
@@ -187,7 +186,6 @@ As a member of the backend team, I was responsible for designing and implementin
 * Set up **email server integration** for authentication and notification processes.
 * Configured **CORS policies**, global exception handling, and standardized API documentation with **Swagger (OpenAPI)**.
 
----
 
 ### **Code-Related Significant Issues**
 
@@ -201,7 +199,6 @@ As a member of the backend team, I was responsible for designing and implementin
 | [#320](https://github.com/bounswe/bounswe2025group4/issues/320)          | Implement Global Error Handling and Custom Exception Responses            | Exception Handling         |
 | [#339](https://github.com/bounswe/bounswe2025group4/issues/339)          | Improve Email Module Structure to Reduce Redundancy                       | Refactoring / Optimization |
 
----
 
 ### **Non-Code-Related Significant Issues**
 
@@ -211,7 +208,6 @@ As a member of the backend team, I was responsible for designing and implementin
 | [#285](https://github.com/bounswe/bounswe2025group4/issues/285)          | Update Class Diagram                                                                                                                                                                      | Documentation / UML      |
 |   [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451)           | Added and documented new functional requirements: <br>• **1.1.3.6.1**: Job Postings and Applications <br>• **1.1.7.3 – 1.1.7.6**: Moderation Features <br>• **1.2.5.3**: Forum Management | Requirements Engineering |
 
----
 
 ### **Pull Requests**
 
@@ -226,13 +222,11 @@ As a member of the backend team, I was responsible for designing and implementin
 | [PR-352](https://github.com/bounswe/bounswe2025group4/pull/352)      | Improve Email Server Module Structure            | Created & Merged |
 | [PR-324](https://github.com/bounswe/bounswe2025group4/pull/324)    | Convert User Role System from Set to Single Role | Reviewed         |
 
----
 
 #### **Pull Request Conflicts**
 
 During the `email server configuration` phase, [**merge conflict**](https://github.com/bounswe/bounswe2025group4/pull/352) occurred due to environment variables being set in different environments and in an incorrect order. These issues were resolved by correcting the configuration change flow and ensuring consistent environment variable management across development setups.
 
----
 
 #### **Additional Contributions**
 
