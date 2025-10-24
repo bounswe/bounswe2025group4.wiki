@@ -662,9 +662,6 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
   - [#316](https://github.com/bounswe/bounswe2025group4/issues/316):
     - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/336)
 
-  - [#287](https://github.com/bounswe/bounswe2025group4/issues/287):
-    - Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group4/pull/353)
-
   - [#284](https://github.com/bounswe/bounswe2025group4/issues/284):
     - Created [PR](https://github.com/bounswe/bounswe2025group4/pull/342)
 
@@ -685,7 +682,6 @@ During the `email server configuration` phase, [**merge conflict**](https://gith
   - Created [#310](https://github.com/bounswe/bounswe2025group4/pull/310)
   - Reviewed and Merged [#362](https://github.com/bounswe/bounswe2025group4/pull/362)
   - Reviewed and Merged [#336](https://github.com/bounswe/bounswe2025group4/pull/336)
-  - Reviewed and Merged [#353](https://github.com/bounswe/bounswe2025group4/pull/353)
   - Reviewed and Merged [#306](https://github.com/bounswe/bounswe2025group4/pull/306)
 
   - No conflicts existed during merges.
