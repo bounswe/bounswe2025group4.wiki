@@ -122,7 +122,7 @@ Below are the weekly reports of all team members for Milestone 1, followed by me
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90EnverEren)
 - [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90HandeKarabul)
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90IsmailTarikErkan)
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90ÖmerFarukKoramaz)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90%C3%96merFarukKoramaz)
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90SezerCot)
