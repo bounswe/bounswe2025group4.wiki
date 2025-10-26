@@ -641,14 +641,55 @@ code reviews, tests and resolving infrastructure / devops related issues, becaus
 
 ### 7.8. Ömer Faruk Koramaz
 
-- Responsibilities: A general description of the responsibilities assigned to you  
-- Main contributions: The overall description of your contributions to the project for Customer Milestone 1  
-- Code-related significant issues: The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.  
-    You must provide the relevant PRs and commits.  
-- Non-code-related significant issues: The issues that you have personally resolved or reviewed; with brief explanations.  
-- Pull requests that you have created, merged, and reviewed  
-    - If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.  
-- Additional information: Mention any additional task you have performed that is not listed above.  
+**Responsibilities**
+As a member of the **mobile team**, my responsibilities included actively participating in the development of the mobile application, fixing bugs, and implementing new features. I was also responsible for **actively participating in all team meetings and lab sessions**, contributing to **project planning and documentation**, and maintaining communication with other teams. Additionally, I took part in **coordinating the mobile team's roadmap** and development plan.
+
+**Main contributions**
+For Customer Milestone 1, my main contributions focused on both **project planning/documentation** and **mobile application development**. I initiated the project's long-term planning by **drafting the scope for Milestones 2 and 3** ([#220](https://github.com/bounswe/bounswe2025group4/issues/220)) and contributed significantly to the project's wiki by **adding and refining user requirements** ([Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)). I also designed a key **sequence diagram for the content reporting and moderation workflow** ([#294](https://github.com/bounswe/bounswe2025group4/issues/294)).
+
+On the development side, I **implemented the User Profile screen** ([#353](https://github.com/bounswe/bounswe2025group4/pull/353)) and improved accessibility by **implementing text alternatives for non-text content** in compliance with WCAG standards ([#259](https://github.com/bounswe/bounswe2025group4/issues/259)). Finally, I contributed to team quality by **reviewing and testing pull requests** from other team members and helped **prepare the mobile demo plan** ([Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)).
+
+**Code-related significant issues**
+
+| **Reference** | **Title / Description** | **Category** |
+| --- | --- | --- |
+| [#353](https://github.com/bounswe/bounswe2025group4/pull/353) | Developed the User Profile screen for the mobile application. | Feature / UI |
+| [#259](https://github.com/bounswe/bounswe2025group4/issues/259) | Implemented text alternatives for non-text content to comply with WCAG accessibility standards. | Accessibility |
+| [#360](https://github.com/bounswe/bounswe2025group4/pull/360) | Completed code review and testing for mobile pull request (TFA/Login). | Code Review |
+| [#366](https://github.com/bounswe/bounswe2025group4/pull/366) | Completed code review and testing for mobile pull request (Job Page). | Code Review |
+
+**Non-code-related significant issues**
+
+| **Reference** | **Title / Description** | **Category** |
+| --- | --- | --- |
+| [#220](https://github.com/bounswe/bounswe2025group4/issues/220) | Created rough project plan and drafted the scope for Milestone 2 and 3. | Project Planning |
+| [#294](https://github.com/bounswe/bounswe2025group4/issues/294) | Designed a sequence diagram for the content reporting and moderation workflow. | Documentation / Design |
+| [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements) | Added new user requirements (1.1.7.1, 1.1.7.2, 1.1.7.3) and refined existing ones. | Documentation |
+| [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan) | Contributed to the preparation of the Mobile demo plan. | Demo / Planning 
+| [#219](https://github.com/bounswe/bounswe2025group4/issues/219) | Created personal folder and information page in the project repository. | Project Setup |
+|| Actively participated in discussions regarding all Labs.| Meeting |
+|| Created and documented tasks for mobile application development. ([#259](https://github.com/bounswe/bounswe2025group4/issues/259), [#287](https://github.com/bounswe/bounswe2025group4/issues/287), [#291](https://github.com/bounswe/bounswe2025group4/issues/291), [#292](https://github.com/bounswe/bounswe2025group4/issues/292), [#293](https://github.com/bounswe/bounswe2025group4/issues/293), [#294](https://github.com/bounswe/bounswe2025group4/issues/294)) | Task Management |
+
+**Pull requests that you have created, merged, and reviewed**
+
+**Created and Merged**
+| **Reference** | **Title / Description** | **Type** |
+| --- | --- | --- |
+| [#323](https://github.com/bounswe/bounswe2025group4/pull/323) | Feat: Add accessibility support to mobile app | Created & Merged |
+| [#353](https://github.com/bounswe/bounswe2025group4/pull/353) | Feat: Develop User Profile screen | Created & Merged |
+
+
+**Reviewed**
+| **Reference** | **Title / Description** | **Type** |
+| --- | --- | --- |
+| [#360](https://github.com/bounswe/bounswe2025group4/pull/360) | Feat: Add Two-Factor Authentication (TFA) to Login | Reviewed |
+| [#366](https://github.com/bounswe/bounswe2025group4/pull/366) | Feat: Implement the Job Page for mobile | Reviewed |
+
+No conflicts were experienced during the merge of my pull request.
+
+**Additional information**
+* Researched how to integrate the requirements indicated in the [Enhancements to projects](https://moodle.bogazici.edu.tr/mod/page/view.php?id=997853) page into the application.
+* Coordinated with the mobile team on the application roadmap and development plan throughout the milestone.
 
 ---
 
