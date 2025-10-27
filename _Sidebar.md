@@ -110,6 +110,7 @@
 - [09-29-IsmailTarikErkan](https://github.com/bounswe/bounswe2025group4/wiki/09%E2%80%9029%E2%80%90IsmailTarikErkan)
 - [10-06-IsmailTarikErkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90IsmailTarikErkan)
 - [10-13-IsmailTarikErkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90IsmailTarikErkan)
+- [10-20-IsmailTarikErkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90IsmailTarikErkan)
 </details>
 
 <details>
