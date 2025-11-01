@@ -1,0 +1,3 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | Implemented and tested all /workplace endpoints, including creation, update, deletion, review management, and employer request workflows.|  [Issue #255](https://github.com/bounswe/bounswe2025group4/issues/255), [Commits](https://github.com/bounswe/bounswe2025group4/commits/feat/255-workplace-endpoints/?author=enverern&since=2025-11-01&until=2025-11-01) |
