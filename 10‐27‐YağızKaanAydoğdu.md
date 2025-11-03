@@ -1,0 +1,4 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | Reviewed PR about the mentorship system implementation in frontend. | [#369](https://github.com/bounswe/bounswe2025group4/pulls) |
+| 2  | Started implementation of the workplace review feature in frontend. | [commits](https://github.com/bounswe/bounswe2025group4/commits/feat/370-workplace-review-frontend?since=2025-10-23&until=2025-10-31)
