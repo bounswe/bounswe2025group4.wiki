@@ -11,3 +11,7 @@
 
 - Engaged in MVP planning sessions and contributed to the conceptualization of the new non-profit jobs feature.
 - Consolidated frontend MVP goals and objectives into the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document. 
+
+## Asaf Kanlıpıçak
+- Contributed on discussions for what functionalities to prioritize in Milestone 2.
+- Wrote the 1.3 Backend Objective and Goals part for Lab 5 report
