@@ -32,6 +32,6 @@
 
 ## Gökberk Yavuz
 
-- Participated in the MVP planning sessions and played an active role in defining the MVP features for the mobile application.  
+- Actively contributed to MVP planning sessions, defining core features for the mobile application.  
 - Created the Meeting 5 Notes.
-- 
+- Contributed to the MVP Implementation & Planning document.
