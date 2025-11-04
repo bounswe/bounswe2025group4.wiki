@@ -82,9 +82,9 @@ Our mission is to support transparent hiring practices and help users build mean
 - [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/Personal-Wiki:-Burak-Tigin) Lab #3 Meeting Note
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/Enver-Eren) Lab #4 Meeting Note
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/Gökberk-Yavuz)  Lab #5 Meeting Note
-- [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu) Lab #6 Meeting Note
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz) Lab #6 Meeting Note
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/Mehmet-Batuhan-%C3%87ok) Lab #7 Meeting Note
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/%C3%96mer-Faruk-Koramaz) Lab #8 Meeting Note
+- [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/Ya%C4%9F%C4%B1z-Kaan-Aydo%C4%9Fdu) Lab #8 Meeting Note
 - [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/Burcu-K%C4%B1l%C4%B1%C3%A7) Lab #9 Meeting Note
 - [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/Hande-Karabul) Lab #10 Meeting Note
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/Sezer-Cot) Lab #11 Meeting Note
