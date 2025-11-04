@@ -35,3 +35,10 @@
 - Actively contributed to MVP planning sessions, defining core features for the mobile application.  
 - Created the Meeting 5 Notes.
 - Contributed to the MVP Implementation & Planning document.
+
+## Ömer Faruk Koramaz
+
+- Actively participated in MVP planning meetings and related strategic discussions.
+- Contributed to the idea and concept development of the new **non-profit jobs** feature.
+- Contributed to defining the Goals/MVP objectives section for our team in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document.
+- Opened and defined the GitHub issues for the [job page filter](https://github.com/bounswe/bounswe2025group4/issues/376) and [non-profit job tab](https://github.com/bounswe/bounswe2025group4/issues/378) features.
