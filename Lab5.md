@@ -25,3 +25,6 @@
 
 - Participated in the MVP planning sessions and played an active role in defining the MVP features for the mobile application.  
 - Contributed ideas for determining the Mobile MVP goals and wrote the Testing Strategy section in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document.
+
+## Hande Karabul
+- Contributed to the preparation of the Frontend Implementation Plan section in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document, outlining key critical points, issue tracking, and testing practices for the MVP.
