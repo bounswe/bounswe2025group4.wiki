@@ -1,0 +1,7 @@
+# Lab 5 Report
+
+## Yağız Kaan Aydoğdu
+
+- Participated in MVP planning and related discussions.
+- Contributed in the idea development of the new discover feature.
+- Compiled our discussions about the Lessons Learned & Mitigation part in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document. 
