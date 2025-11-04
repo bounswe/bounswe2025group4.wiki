@@ -36,6 +36,12 @@
 - Created the Meeting 5 Notes.
 - Contributed to the MVP Implementation & Planning document.
 
+## Sezer Çot
+
+* Contributed to MVP planning sessions and related discussions, including collaborating with the backend team to define MVP requirements.
+* Participated in discussions regarding the translation API.
+* Summarized and compiled the team's discussions for the Acceptance Test Plan section within the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) document.
+
 ## Ömer Faruk Koramaz
 
 - Actively participated in MVP planning meetings and related strategic discussions.
@@ -46,3 +52,6 @@
 ## Enver Eren
 - Contributed on discussions about Milestone 2 targets.
 - Contributed to Acceptance Test Plan part in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) document. 
+
+
+
