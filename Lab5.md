@@ -42,3 +42,7 @@
 - Contributed to the idea and concept development of the new **non-profit jobs** feature.
 - Contributed to defining the Goals/MVP objectives section for our team in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document.
 - Opened and defined the GitHub issues for the [job page filter](https://github.com/bounswe/bounswe2025group4/issues/376) and [non-profit jobs tab](https://github.com/bounswe/bounswe2025group4/issues/378) features.
+
+## Enver Eren
+- Contributed on discussions about Milestone 2 targets.
+- Contributed to Acceptance Test Plan part in the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) document. 
