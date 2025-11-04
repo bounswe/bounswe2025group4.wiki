@@ -14,4 +14,4 @@
 
 ## Asaf Kanlıpıçak
 - Contributed on discussions for what functionalities to prioritize in Milestone 2.
-- Wrote the 1.3 Backend Objective and Goals part for Lab 5 report
+- Wrote the 1.3 Backend Objective and Goals part for [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/) document.
