@@ -142,6 +142,7 @@
 - [10-06-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9006%E2%80%90AsafKanlipicak)
 - [10-13-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90AsafKanlipicak)
 - [10-20-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90AsafKanlipicak)
+- [10-27-AsafKanlipicak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90AsafKanlipicak)
 </details>
 
 <details>
