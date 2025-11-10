@@ -1,0 +1,3 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  |  Integrate workplaces feature into backend implementation of jobs. | [#383](https://github.com/bounswe/bounswe2025group4/issues/383), [#392](https://github.com/bounswe/bounswe2025group4/pull/392)   |
