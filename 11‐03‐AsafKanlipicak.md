@@ -1,0 +1,2 @@
+- Contributed on discussions for planning features and prioritization at Milestone 2
+- Wrote the 1.3 Backend Objective and Goals part for [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) document
