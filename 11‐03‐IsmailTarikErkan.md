@@ -5,3 +5,4 @@
 | 3  | Reviewed a PR for testing framework | [PR #389](https://github.com/bounswe/bounswe2025group4/pull/389) |
 | 4  | Reviewed a PR about the mentorship module for the frontend app. | [PR #385](https://github.com/bounswe/bounswe2025group4/pull/385) 
 | 5  | Reviewed a PR for toast notifications. | [PR #386](https://github.com/bounswe/bounswe2025group4/pull/386)|
+| 6  | Created the issue for non-profit jobs. | [Issue #377](https://github.com/bounswe/bounswe2025group4/issues/377)|
