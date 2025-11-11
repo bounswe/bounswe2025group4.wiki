@@ -386,4 +386,3 @@ pnpm lint && pnpm type-check && pnpm test
 * Implement E2E tests for user journeys (login, job application, mentorship) as subissues linked to the Selenium setup task.
 * Maintain minimum 80% code coverage.
 * All new test cases must be referenced in their respective pull requests and linked to related issues.
-
