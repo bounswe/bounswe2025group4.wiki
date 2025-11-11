@@ -1,0 +1,2 @@
+- Prepared for the Milestone 1 presentation and presented for the mobile team.
+- Created my individual report for Milestone 1.
