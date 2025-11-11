@@ -2,9 +2,9 @@
 
 ## Ömer Faruk Koramaz
 
-- I actively participated in the discussions regarding mobile testing strategies.
-- I implemented the unit tests for the mobile app's profile page provider [#412](https://github.com/bounswe/bounswe2025group4/issues/412) [#415](https://github.com/bounswe/bounswe2025group4/pull/415).
-- I created the [Meeting 6](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%236) Notes.
+- I've actively participated in the discussions regarding mobile testing strategies.
+- I've implemented the unit tests for the mobile app's profile page provider [#412](https://github.com/bounswe/bounswe2025group4/issues/412) [#415](https://github.com/bounswe/bounswe2025group4/pull/415).
+- I've created the [Meeting 6](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%236) Notes.
 
 ## Yağız Kaan Aydoğdu
 - Planned the implementation of remaining tests in the frontend with the frontend team and documented the testing suite in [Frontend Testing Suite](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
