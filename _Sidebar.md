@@ -10,6 +10,7 @@
 - [Project Plan](https://github.com/orgs/bounswe/projects/118/views/4)
 - [CI/CD & Branching Policies](https://github.com/bounswe/bounswe2025group4/wiki/CI-CD-&-Branching-Policies)
 - [MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- [Frontend Testing Suite Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
 
 ## 📦 Milestone Reports
 - [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
