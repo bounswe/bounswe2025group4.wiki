@@ -1,0 +1,2 @@
+- Contributed to Milestone 2 planning discussions and updated the Mobile section in the Lab 5: MVP Implementation & Planning document.  
+- Continued working on unit and integration tests for the mobile app.
