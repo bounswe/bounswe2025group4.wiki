@@ -36,3 +36,9 @@
 - I involved backend team discussion for testing strategies and task distribution.
 - I created 4 issue for backend tests for job features. [#399](https://github.com/bounswe/bounswe2025group4/issues/399), [#401](https://github.com/bounswe/bounswe2025group4/issues/401), [#402](https://github.com/bounswe/bounswe2025group4/issues/402), [#406](https://github.com/bounswe/bounswe2025group4/issues/406).
  - I started to implement tests for job post repository. [Related Commit](https://github.com/bounswe/bounswe2025group4/commit/4307d4330fea7b4602bbf72a7389e6f9d8d0380f).
+
+## Mehmet Batuhan Çok
+- Coordinated with the mobile team to align on the roadmap and next steps for the remaining milestone.
+- Implemented unit tests for the locale provider and quote provider in the mobile app [#281](https://github.com/bounswe/bounswe2025group4/issues/281) [#416](https://github.com/bounswe/bounswe2025group4/pull/416).
+- Implemented integration tests for the sign-in screen.
+- Reviewed the pull request [#410](https://github.com/bounswe/bounswe2025group4/pull/410) for theme provider unit tests.
