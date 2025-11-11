@@ -11,7 +11,7 @@
 ## Burcu Kılıç
 - Contributed to the discussions for testing in the mobile.
 - Created the unit tests for the theme provider in the mobile [#407](https://github.com/bounswe/bounswe2025group4/issues/407) [#410](https://github.com/bounswe/bounswe2025group4/pull/410).
-- Tested and merged the pull request for the unit tests for font size provider [#411](https://github.com/bounswe/bounswe2025group4/pull/411).
+- Tested and merged the pull request for the unit tests for font size provider [#411](https://github.com/bounswe/bounswe2025group4/pull/411) and the profile provider [#412](https://github.com/bounswe/bounswe2025group4/issues/412) [#415](https://github.com/bounswe/bounswe2025group4/pull/415).
 
 ## Asaf Kanlıpıçak
 - Contributed backend team discussion on testing strategies and task distribution
