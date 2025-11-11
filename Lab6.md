@@ -46,4 +46,4 @@
 ## İsmail Tarık Erkan
 - Planned the implementation of remaining tests in the frontend with the frontend team and documented the testing suite in [Frontend Testing Suite](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
 - Opened the issue for [Selenium E2E – Profile Page](https://github.com/bounswe/bounswe2025group4/issues/413)
-- Finished my User Profiles (Unit & Integration) tests and pushed my final commit [PR](https://github.com/bounswe/bounswe2025group4/pull/391)
+- Finished my User Profiles (Unit & Integration) tests and pushed my final [commit](https://github.com/bounswe/bounswe2025group4/pull/391/commits/4b4ff926320b94aeff2f8a9d3b1777ef879a5df2) for [PR](https://github.com/bounswe/bounswe2025group4/pull/391)
