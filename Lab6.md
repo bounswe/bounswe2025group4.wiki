@@ -18,6 +18,15 @@
 - Created issues [#394](https://github.com/bounswe/bounswe2025group4/issues/394) [#397](https://github.com/bounswe/bounswe2025group4/issues/397) [#398](https://github.com/bounswe/bounswe2025group4/issues/398) [#400](https://github.com/bounswe/bounswe2025group4/issues/400) for testing the Profile module on backend
 - Started on tests for profile repository: [Commit](https://github.com/bounswe/bounswe2025group4/commit/f067f555084b68ff414314fffc980e8b9540d3c5)
 
+## Sezer Çot
+
+- I contributed to backend team discussions on testing strategies and task distribution.  
+- I created backend-related unit test issues for the **auth** and **mentorship** modules:  
+  - [#404](https://github.com/bounswe/bounswe2025group4/issues/404)  
+  - [#409](https://github.com/bounswe/bounswe2025group4/issues/409)  
+- I started implementing **auth module** unit tests using **JwtUtils**:  
+  - [Commit](https://github.com/bounswe/bounswe2025group4/commit/06ef00dec36094d48c2216e407aa0a3711fe073a)
+
 ## Gökberk Yavuz
 - Discussed the roadmap with the mobile team for the remaining milestone.
 - Created the unit test for the font size provider in the mobile [#405](https://github.com/bounswe/bounswe2025group4/issues/405) [#411](https://github.com/bounswe/bounswe2025group4/pull/411).
