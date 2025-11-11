@@ -56,3 +56,11 @@
 - I contributed to backend team discussions on testing strategies and task distribution. 
 - I created backend-related unit test issue for the workplace module [Add Unit & Integration Tests for Workplace Module](https://github.com/bounswe/bounswe2025group4/issues/396).
 - I started to implement tests for workplace service [commit](https://github.com/bounswe/bounswe2025group4/commit/e8b5a198973eba690308c665fb59a7e22ef3f945).
+
+
+## Hande Karabul
+
+- Planned the implementation of Jobs Page (Job Seeker View) tests in coordination with the frontend team and contributed to the overall testing roadmap.
+- Opened the issue for [Tests: Jobs Page (Job Seeker View)](https://github.com/bounswe/bounswe2025group4/issues/408)
+ to track the development of unit and integration tests.
+- Implemented the Jobs Page test suite covering guest user flows, including job listings, filters, search, and localization using Jest and React Testing Library.  [Commit](https://github.com/bounswe/bounswe2025group4/commit/4a5e008) 
