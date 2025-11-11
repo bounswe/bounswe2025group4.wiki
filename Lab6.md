@@ -6,7 +6,7 @@
 - Planned the implementation of remaining tests in the frontend with the frontend team and documented the testing suite in [Frontend Testing Suite](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
 - Opened the issue for [Implement Unit Tests for Employer Dashboard and Job Management Pages](https://github.com/bounswe/bounswe2025group4/issues/403)
 - Decided on using Selenium for E2E testing with the frontend team and opened the issue for initializing the framework. [#395](https://github.com/bounswe/bounswe2025group4/issues/395)
-- Started the implementation of unit tests for employer dashboard and job post creation. [Commits](https://github.com/bounswe/bounswe2025group4/commits/feat/403-employer-job-testing-frontend)
+- Started the implementation of unit tests for employer dashboard and job post creation. [Commit](https://github.com/bounswe/bounswe2025group4/commit/ae56a7a907f9d8353203c4b732b71081482e3193)
 
 ## Burcu Kılıç
 - Contributed to the discussions for testing in the mobile.
