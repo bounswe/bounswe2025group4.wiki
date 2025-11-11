@@ -42,3 +42,8 @@
 - Implemented unit tests for the locale provider and quote provider in the mobile app [#281](https://github.com/bounswe/bounswe2025group4/issues/281) [#416](https://github.com/bounswe/bounswe2025group4/pull/416).
 - Implemented integration tests for the sign-in screen.
 - Reviewed the pull request [#410](https://github.com/bounswe/bounswe2025group4/pull/410) for theme provider unit tests.
+
+## İsmail Tarık Erkan
+- Planned the implementation of remaining tests in the frontend with the frontend team and documented the testing suite in [Frontend Testing Suite](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
+- Opened the issue for [Selenium E2E – Profile Page](https://github.com/bounswe/bounswe2025group4/issues/413)
+- Finished my User Profiles (Unit & Integration) tests and pushed my final commit [PR](https://github.com/bounswe/bounswe2025group4/pull/391)
