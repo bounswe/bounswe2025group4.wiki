@@ -12,3 +12,9 @@
 - Contributed to the discussions for testing in the mobile.
 - Created the unit tests for the theme provider in the mobile [#407](https://github.com/bounswe/bounswe2025group4/issues/407) [#410](https://github.com/bounswe/bounswe2025group4/pull/410).
 - Tested and merged the pull request for the unit tests for font size provider [#411](https://github.com/bounswe/bounswe2025group4/pull/411).
+
+
+## Asaf Kanlıpıçak
+- Contributed backend team discussion on testing strategies and task distribution
+- Created issues [#394](https://github.com/bounswe/bounswe2025group4/issues/394) [#397](https://github.com/bounswe/bounswe2025group4/issues/397) [#398](https://github.com/bounswe/bounswe2025group4/issues/398) [#400](https://github.com/bounswe/bounswe2025group4/issues/400) for testing the Profile module on backend
+- Started on tests for profile repository: (Commit)[https://github.com/bounswe/bounswe2025group4/commit/f067f555084b68ff414314fffc980e8b9540d3c5]
