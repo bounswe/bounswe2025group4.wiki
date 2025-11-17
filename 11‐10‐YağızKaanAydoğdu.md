@@ -1,0 +1,6 @@
+| No | Contribution                                                                                                   | Reference                                                                 |
+|----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I have participated in the discussions about the frontend testing suite tasks. We have established a concrete plan of testing based on the testing strategy from Lab 5 with the team, and we divided the work among ourselves. | [Lab6](https://github.com/bounswe/bounswe2025group4/wiki/Lab6)  |
+| 2  | I created frontend test related GitHub issues. | [**#403:** [Task] Implement Unit Tests for Employer Dashboard and Job Management Pages](https://github.com/bounswe/bounswe2025group4/issues/403) |
+| 3  | I started to implement unit tests for job module.| [commit](https://github.com/bounswe/bounswe2025group4/commit/ae56a7a907f9d8353203c4b732b71081482e3193) |    
+| 4  | I have documented the testing conventions we have determined with the team. | [Frontend Testing Suite Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation) |                                      
