@@ -1,0 +1,4 @@
+| No | Contribution                                                                                          | Reference                                                                 |
+|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | Discussed the roadmap with the mobile team for the remaining milestone. | |
+| 2  | Continued implementation of the job filter feature in mobile. | [commits](https://github.com/bounswe/bounswe2025group4/commits/feat/mobile-job-filter)
