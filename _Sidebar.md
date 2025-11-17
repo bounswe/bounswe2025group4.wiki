@@ -176,6 +176,7 @@
 - [10-20-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90SezerCot)
 - [10-27-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90SezerCot)
 - [11-03-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90SezerCot)
+- [11-10-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90SezerCot)
 </details>
 
 
