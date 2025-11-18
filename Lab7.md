@@ -27,7 +27,7 @@
 
 ## Sezer Çot
 
-- I contributed to developing the demo scenarios and sample data used to effectively showcase the new platform for the MVP milestone of the mentorship program on [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation). 
+- I contributed to developing the demo scenarios and sample data used to effectively showcase the new platform for the MVP milestone of the mentorship program and mentors on [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation). 
 - I collaborated with the backend team to ensure MVP coverage.
 
 ## Hande Karabul
