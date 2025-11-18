@@ -198,6 +198,7 @@
 - [2. Term - Customer Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Customer-Meeting-%231)
 - [2. Term - Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%235)
 - [2. Term - Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%236)
+- [2. Term - Meeting #7](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%237)
 
 ## 📝 Lab Reports
 1. [Lab 1](https://github.com/bounswe/bounswe2025group4/wiki/Lab1)
