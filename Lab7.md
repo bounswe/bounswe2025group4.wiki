@@ -3,11 +3,11 @@
 ## Yağız Kaan Aydoğdu
 
 - I have participated in Demo data creation via creating scenarios to demonstrate new features adressed in this milestone.
-- Created a demo scenario, involving the new workplace feature about an employee exiting the company after bad experiences and seeking for guidance about finding a new job and creating meaningful contributions to the society by volunteering. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab7)
+- Created a demo scenario, involving the new workplace feature about an employee exiting the company after bad experiences and seeking for guidance about finding a new job and creating meaningful contributions to the society by volunteering. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - We have discussed the plan for dockerizing the web app with the frontend team.
 
 ## İsmail Tarık Erkan
 
 - I participated in development of the demo scenarios and sample data to effectively demonstrate the new platform features delivered in this milestone.
-- I participated in creation of an end-to-end demo narrative showcasing the workplace review feature, which follows a user's complete journey: submitting a review of their previous employer, seeking career mentorship, and applying for volunteer opportunities aligned with their values. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab7)
+- I participated in creation of an end-to-end demo narrative showcasing the workplace review feature, which follows a user's complete journey: submitting a review of their previous employer, seeking career mentorship, and applying for volunteer opportunities aligned with their values. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - We engaged in technical planning discussions with the frontend team regarding the dockerization approach for the web application.
