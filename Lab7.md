@@ -17,3 +17,10 @@
 - I contributed to the discussions in the team for the mobile demo in the MVP.
 - I created the Mobile Demo Plan and the Mobile Demo Cases by creating the character 'Zeynep Kaya' and writing the flow that we will show in the MVP step by step. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - I discussed the technical details for the MVP with the mobile team for the current status of the app and dockerization. 
+
+
+## Hande Karabul
+
+- I participated in the development of demo scenarios and contributed to preparing sample data to clearly demonstrate the new features delivered in this milestone.
+- I contributed to the end-to-end demo flow by validating the user journey and ensuring consistency across the workplace review and volunteer opportunity features. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- We discussed the technical approach for dockerizing the web application together with the frontend and backend teams.
