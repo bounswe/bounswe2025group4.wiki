@@ -11,3 +11,9 @@
 - I participated in development of the demo scenarios and sample data to effectively demonstrate the new platform features delivered in this milestone.
 - I participated in creation of an end-to-end demo narrative showcasing the workplace review feature, which follows a user's complete journey: submitting a review of their previous employer, seeking career mentorship, and applying for volunteer opportunities aligned with their values. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - We engaged in technical planning discussions with the frontend team regarding the dockerization approach for the web application.
+
+## Burcu Kılıç
+
+- I contributed to the discussions in the team for the mobile demo in the MVP.
+- I created the Mobile Demo Plan and the Mobile Demo Cases by creating the character 'Zeynep Kaya' and writing the flow that we will show in the MVP step by step. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- I discussed the technical details for the MVP with the mobile team for the current status of the app and dockerization. 
