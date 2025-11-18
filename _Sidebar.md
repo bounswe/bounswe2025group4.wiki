@@ -77,6 +77,7 @@
 - [10-13-BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
 - [10-20-BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
 - [11-03-BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
+- [11-10-BurcuKılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
 
 </details>
 
