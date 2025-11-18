@@ -54,3 +54,10 @@
 - We discussed the plan for making the apps runnable locally with a single docker compose. We evaluated options for replicating the environment variables.
 - I created issues #419, #420, #421 for dockerizing the frontend and mobile apps and running all apps with compose.
 - I joined discussions on the software requirements and status of compliance to them with the backend team. 
+
+
+## Burak Tigin
+
+- I updated the job post description size and made the tag filtering logic with AND (it was OR before) 
+according to the feedback I received from team members. [commit1](https://github.com/bounswe/bounswe2025group4/commit/8e03e6357748d5742cebbc79e64675a1c7a13cfb), [commit2](https://github.com/bounswe/bounswe2025group4/commit/cfce9bade969ce330784423a342820a0515aa10f).
+-  I ensured that whether the demo cases are parallel with backend implementation. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
