@@ -111,6 +111,7 @@ Our mission is to support transparent hiring practices and help users build mean
 3. [Lab 3](https://github.com/bounswe/bounswe2025group4/wiki/Lab3)
 4. [Lab 4](https://github.com/bounswe/bounswe2025group4/wiki/Lab-4)
 5. [Lab 5](https://github.com/bounswe/bounswe2025group4/wiki/Lab5)
+6. [Lab 6](https://github.com/bounswe/bounswe2025group4/wiki/Lab6)
 
 ---
 
