@@ -47,3 +47,10 @@
 - I've helped Burcu to create the Mobile Demo Plan and the Mobile Demo Cases and write the flow that we will show in the MVP step by step. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - I've helped Batuhan to create the Mobile Demo Plan Strategy. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - I've discussed the technical details for the MVP with the mobile team for the current status of the app and dockerization.
+
+## Asaf Kanlıpıçak
+
+- I have participated in discussions of demo data strategy to decide what type of data elements we will have [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- We discussed the plan for making the apps runnable locally with a single docker compose. We evaluated options for replicating the environment variables.
+- I created issues #419, #420, #421 for dockerizing the frontend and mobile apps and running all apps with compose.
+- I joined discussions on the software requirements and status of compliance to them with the backend team. 
