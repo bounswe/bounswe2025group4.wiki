@@ -18,6 +18,13 @@
 - I created the Mobile Demo Plan and the Mobile Demo Cases by creating the character 'Zeynep Kaya' and writing the flow that we will show in the MVP step by step. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - I discussed the technical details for the MVP with the mobile team for the current status of the app and dockerization. 
 
+## Mehmet Batuhan Çok
+
+- I've actively participated in discussions regarding the mobile scenario and demo plan.
+- I wrote the Mobile Data Strategy. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- I've created the [Meeting 7 Notes](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%237).
+
+
 ## Sezer Çot
 
 - I contributed to developing the demo scenarios and sample data used to effectively showcase the new platform for the MVP milestone of the mentorship program on [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation). 
