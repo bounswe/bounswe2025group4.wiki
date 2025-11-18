@@ -24,3 +24,9 @@
 - I participated in the development of demo scenarios and contributed to preparing sample data to clearly demonstrate the new features delivered in this milestone.
 - I contributed to the end-to-end demo flow by validating the user journey and ensuring consistency across the workplace review and volunteer opportunity features. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - We discussed the technical approach for dockerizing the web application together with the frontend and backend teams.
+
+## Enver Eren
+
+- I worked on the **Status of Software Requirements Compliance** section in [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation).
+- I participated in **software requirements planning** discussions for Milestone 2.
+- I participated in **tag design discussions** for volunteer-based works.
