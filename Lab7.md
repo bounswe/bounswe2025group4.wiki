@@ -41,3 +41,9 @@
 - I worked on the **Status of Software Requirements Compliance** section in [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation).
 - I participated in **software requirements planning** discussions for Milestone 2.
 - I participated in **tag design discussions** for volunteer-based works.
+
+## Ömer Faruk Koramaz
+- I've participated in the discussions in the mobile team for the mobile demo in the MVP milestone.
+- I've helped Burcu to create the Mobile Demo Plan and the Mobile Demo Cases and write the flow that we will show in the MVP step by step. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- I've helped Batuhan to create the Mobile Demo Plan Strategy. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- I've discussed the technical details for the MVP with the mobile team for the current status of the app and dockerization.
