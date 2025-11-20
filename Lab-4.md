@@ -37,8 +37,8 @@
 ## Ömer Faruk Koramaz
 
 - Discussed the current issues with the mobile team and the plan for the upcoming milestone.
-- Finalized the user scenario and the main topics for discussion.
-- The application was tested and merged to the dev
+- Finalized the user scenario and the main topics for discussion. [Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)
+- The application was tested and merged to the dev [#360](https://github.com/bounswe/bounswe2025group4/pull/360) [#366](https://github.com/bounswe/bounswe2025group4/pull/366)
 
 ## Mehmet Batuhan Çok
 
