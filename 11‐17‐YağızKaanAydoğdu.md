@@ -1,0 +1,5 @@
+| No | Contribution                                                                                                   | Reference                                                                 |
+|----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I have involved in the demo planning, which included planning our remaining tasks as the frontend team as well as creating rough plan about the milestone presentation. | [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation) | 
+| 2  | I have finished the development of the Workplace Review feature. | [Issue #370](https://github.com/bounswe/bounswe2025group4/issues/370) [PR #384](https://github.com/bounswe/bounswe2025group4/pull/384) |
+| 2  | I have finished the development of the Workplace Review feature. | [Issue #370](https://github.com/bounswe/bounswe2025group4/issues/370) [PR #384](https://github.com/bounswe/bounswe2025group4/pull/384) |
