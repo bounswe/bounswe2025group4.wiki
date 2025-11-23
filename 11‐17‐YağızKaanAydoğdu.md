@@ -2,4 +2,7 @@
 |----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | 1  | I have involved in the demo planning, which included planning our remaining tasks as the frontend team as well as creating rough plan about the milestone presentation. | [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation) | 
 | 2  | I have finished the development of the Workplace Review feature. | [Issue #370](https://github.com/bounswe/bounswe2025group4/issues/370) [PR #384](https://github.com/bounswe/bounswe2025group4/pull/384) |
-| 2  | I have finished the development of the Workplace Review feature. | [Issue #370](https://github.com/bounswe/bounswe2025group4/issues/370) [PR #384](https://github.com/bounswe/bounswe2025group4/pull/384) |
+| 3  | I have written unit and integration tests for the workplace review feature. | [Issue #433](https://github.com/bounswe/bounswe2025group4/issues/433) [PR #438](https://github.com/bounswe/bounswe2025group4/pull/438) |
+| 4  | I have implemented a shared modal for reporting and overhauled the content report system in frontend. | [Issue #430](https://github.com/bounswe/bounswe2025group4/issues/430) [PR #442](https://github.com/bounswe/bounswe2025group4/pull/442) |
+| 5  | I have reviewed a PR about a bug about the profile page. | [PR #446](https://github.com/bounswe/bounswe2025group4/pull/446) | 
+| 6  | I have worked on migrating to label-based testing and establishment of the E2E testing framework using Selenium | 
