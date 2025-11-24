@@ -1,0 +1,7 @@
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Created an issue for the backend to request new endpoints regarding resume file upload for the mentee. | [#440](https://github.com/bounswe/bounswe2025group4/issues/440) |
+| 2   | Reviewed and approved the PR for the requested endpoints for the mentorship functionality. | [#448](https://github.com/bounswe/bounswe2025group4/pull/448) |
+| 3   | Tested and reviewed the PR for the workplace review funcitonality in the mobile |  [#425](https://github.com/bounswe/bounswe2025group4/pull/425) |
+| 4   | Created the Mobile Demo Plan and the Mobile Demo Cases for the MVP during the lab sessions. | [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation) |
+| 5   | Worked on implementing the fully functioning mentorship system in the mobile. | [1](https://github.com/bounswe/bounswe2025group4/commit/0fb1eb98baf37a354371bc07641a653f3b7348d4) [2](https://github.com/bounswe/bounswe2025group4/commit/c88053b9f693adb284436f9a896d0b8169b78390) [3](https://github.com/bounswe/bounswe2025group4/commit/2d1c0a34cc76462ce984e86e582dc0d985aa573b) [4](https://github.com/bounswe/bounswe2025group4/commit/3ab05fb068f4bb626bd4eab77d54458fc22b0cc1) [5](https://github.com/bounswe/bounswe2025group4/commit/5db60e6112e5cb87711fa06625ff89cff3f0aaa6) [6](https://github.com/bounswe/bounswe2025group4/commit/53bb0ac58276a1d7ea6cdfb11702070e3abf6f51) |
