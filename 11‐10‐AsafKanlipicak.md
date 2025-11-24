@@ -1,0 +1,5 @@
+| No | Contribution                                                                                                   | Reference                                                                 |
+|----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I have participated backend team discussion on testing strategies and task distribution | [Lab6](https://github.com/bounswe/bounswe2025group4/wiki/Lab6)  |
+| 2  | I created backend profile module test issues. | [#394](https://github.com/bounswe/bounswe2025group4/issues/394) [#397](https://github.com/bounswe/bounswe2025group4/issues/397) [#398](https://github.com/bounswe/bounswe2025group4/issues/398) [#400](https://github.com/bounswe/bounswe2025group4/issues/400)|
+| 3  | I started to implement unit tests for profile module.| [commit](https://github.com/bounswe/bounswe2025group4/commit/f067f555084b68ff414314fffc980e8b9540d3c5) |                                 
