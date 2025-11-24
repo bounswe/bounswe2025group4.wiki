@@ -1,0 +1,3 @@
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Created PR for the complete workplace management system to the mobile app, allowing employers to create, manage, and review workplaces (companies), while enabling users to review and rate workplaces based on ethical policies. | [#405](https://github.com/bounswe/bounswe2025group4/issues/288) [#288](https://github.com/bounswe/bounswe2025group4/pull/425) |
