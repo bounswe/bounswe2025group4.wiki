@@ -1,1 +1,5 @@
--
+| No. | Contribution                                                                                                     | Reference                                                       |
+| --- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| 6   | Created a bug report about the mentee mentorship status filtering issue.                                         | [#445](https://github.com/bounswe/bounswe2025group4/issues/445) |
+| 7   | Created the backend integration PR for the mentorship feature, including necessary service and API updates.      | [#385](https://github.com/bounswe/bounswe2025group4/pull/385)  |
+| 8   | Contributed to Milestone 2 preparation, ensuring required mentorship flows and features were ready for the demo. | [Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation) |             
