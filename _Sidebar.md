@@ -127,7 +127,7 @@
 - [10-13-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9013%E2%80%90HandeKarabul)
 - [10-20-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90HandeKarabul)
 - [11-03-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90HandeKarabul)
-- [11-10-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90HandeKarabul)
+- [11-10-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90HandeKarabul)
 - [11-17-HandeKarabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90HandeKarabul)
 
 </details>
