@@ -1,1 +1,4 @@
--
+| No | Contribution                                                                                                   | Reference                                                                 |
+|----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | Participated in the frontend testing suite discussions and helped create the testing plan based on Lab 6. | [Lab6](https://github.com/bounswe/bounswe2025group4/wiki/Lab6)  |
+| 2 | Planned the remaining tests and outlined the team’s agreed testing conventions. | [Frontend Testing Suite Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation) |                                      
