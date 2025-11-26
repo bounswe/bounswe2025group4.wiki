@@ -1,3 +1,4 @@
-| No | Contribution                                                                                          | Reference                                                                 |
-|----|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| 1  | Prepared for the presentation and set up data for the demo plan|[Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Demo-Plan)        |
+| No. | Contribution | Reference |
+| --- | ------------ | --------- |
+| 1   | Attended Milestone 1 Presentation | |
+| 2   | Created Individiual Report For Milestone 1 | [Report](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025) |
