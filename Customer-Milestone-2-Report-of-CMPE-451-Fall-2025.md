@@ -283,13 +283,33 @@ We follow the **Testing Pyramid**: a large base of Unit Tests, a medium layer of
 ## 3. Individual Contributions
 
 ### 3.1. Yağız Kaan Aydoğdu
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
+- Responsibilities:
+I was responsible for developing major frontend features for Milestone 2, including Workplace Reviews, integration of the new Non-Profit feature to the Job Posting and application module, and the unified reporting system. I also handled refactoring required after backend API changes, established frontend testing infrastructure including unit, integration and E2E tests, maintained UI/UX consistency, and coordinated cross-team communication regarding API updates and integration requirements. I have created a framework around Selenium to make writing tests for our app easier for my team.
+
+- Main contributions:
+I implemented the complete Workplace Review flow, including Job post creation, application review, creation of workplaces, joining and managing the workplaces as well as review and rating module. I have also built the dynamic ReportModal component reused across profiles, forum, workplaces, and job listings. I refactored job-related pages to match new backend workplace-based endpoints, and updated filtering and caching behavior. I also improved testing by introducing mock-i18n and label-based access in React Testing Library. This refactor delayed the development process much as it broke pretty much every test we have but the result was an extensible testing framework as we needed to append translations for the tests for each test we wrote. Throughout the milestone, I coordinated the planning of frontend tasks, performed extensive code reviews, and maintained stable development and deployment workflows.
+
+- Code-related significant issues:
+  - #383 — Fixed workplace API mismatches and adapted job pages
+  - #410 — Cleaned up job creation flow and removed legacy ethical tag UI
+  - #421 — Implemented reusable dynamic ReportModal
+  - #427 — Implemented forum thread/detail pages and reporting workflows
+  - #435 — Implemented mentorship directory + request UI
+  - #442 — Migrated test suite to mock-i18n\
+  - #451 — Job search filter redesign + TanStack Query migration
+  - #459 — Workplace Review UI and backend integration
+
+- Non-code-related significant issues:
+  - Organized Milestone 2 planning, breakdown of frontend tasks, and demo preparation
+-Pull requests created, merged, or reviewed:
+  - Created & merged: #399, #406, #417, #429, #438, #445, #452, #463
+  - Reviewed: #411, #420, #431, #439
+- Conflict notes (if any):
+  - Workplace API refactor caused major merge conflicts; resolved through coordinated DTO alignment and refactoring job flows.
+  - Testing i18n were not logical as we know the module is working, thus we needed to migrate the existing tests to use i18n labels as selectors. This refactor broke all the tests and we have managed to fix most of them.
+  - Workplace review PR conflicts resolved by extracting shared UI components and rebasing on updated layout work.
+- Additional information:
+I actively participated in milestone meetings, demo preparation, and cross-team integration discussions. I kept frontend development stable during breaking backend changes, expanded testing practices, and contributed to documentation and planning.
 
 ### 3.2. Mehmet Batuhan Çok
 - Responsibilities:  
