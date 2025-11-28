@@ -279,6 +279,13 @@ We follow the **Testing Pyramid**: a large base of Unit Tests, a medium layer of
 *   **Responsive Testing:** The layout is manually verified on Desktop (1920x1080), Tablet (iPad Air), and Mobile (Pixel 5) viewports through Chrome Webtools.
 *   **Dark Mode:** All new components (Forum, Mentorship) were verified in both Light and Dark themes to ensure visibility.
 
+#### 2.9.6. Continuous Integration (CI)
+To maintain code quality, we configured **GitHub Actions** workflows.
+* **Backend:** Every Pull Request triggers a workflow that builds the Spring Boot application and runs all unit tests.
+* **Frontend:** A separate workflow checks for linting errors and build failures.
+* **Mobile:** A Workflow that builds & relases the .apk file.
+* **Policy:** The `dev` branch is protected; no PR can be merged unless these automated CI checks pass.
+
 ---
 
 ## 3. Individual Contributions
