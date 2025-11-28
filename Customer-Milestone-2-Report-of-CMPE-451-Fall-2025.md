@@ -490,14 +490,25 @@ I implemented the comprehensive **Job Filtering System** on mobile, allowing use
   - I successfully built and deployed the final APK for the Milestone 2 Release.
   - I actively participated in roadmap discussions to ensure mobile development was aligned with the backend API availability, specifically regarding the Non-Profit and Filtering endpoints. 
 
+
 ### 3.10. Burak Tigin
-- Responsibilities:  
-- Main contributions:  
+- Responsibilities: During Customer Milestone 2, I worked in the backend team. My primary responsibility was refactoring the Job Post module to integrate the new Workplace feature, ensuring that job listings are correctly linked to verified workplaces rather than static text fields. Additionally, I developed the Community Dashboard API and established a comprehensive testing strategy for the job modules.
+
+- Main contributions: My principal contribution for this milestone was the integration of the Workplace entity into the existing JobPost architecture. I refactored the data models and DTOs to replace string-based company fields with relational Workplace references and implemented strict authorization logic to verify employer-workplace associations during job creation. I also implemented the Community Dashboard API to serve aggregated system statistics using an optimized caching mechanism. Furthermore, I implemented backend tests for both JobPost and JobApplication modules, covering repository queries, service logic, and API endpoints to ensure system stability. I also implemented non-profit jobs feature.
+
+
 - Code-related significant issues:  
-- Non-code-related significant issues:  
+  - Assignee: [#253](https://github.com/bounswe/bounswe2025group4/issues/253)
+  - Assignee: [#383](https://github.com/bounswe/bounswe2025group4/issues/383)
+  - Assignee: [#399](https://github.com/bounswe/bounswe2025group4/issues/399)
+
+
 - Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
+  - Created & Merged: [#392](https://github.com/bounswe/bounswe2025group4/pull/392), [#422](https://github.com/bounswe/bounswe2025group4/pull/422), [#428](https://github.com/bounswe/bounswe2025group4/pull/428), [#461](https://github.com/bounswe/bounswe2025group4/pull/461).
+  - Reviewed: [#435](https://github.com/bounswe/bounswe2025group4/pull/435), [#427](https://github.com/bounswe/bounswe2025group4/pull/427).
+
+- Additional information: During the implementation of the Job Post-Workplace integration and the addition of the non-profit field, I collaborated with the frontend and mobile teams at Lab meetings. We held discussions to align on the necessary data structure modifications and API updates, ensuring a smooth integration of these new features across all platforms. After the implementation, I explained them the updated job creation workflow.
+
 
 ### 3.11. Gökberk Yavuz
 - Responsibilities: During Customer Milestone 2, I worked in the mobile development team. My main responsibility was implementing the Workplace Page on the mobile application. I integrated the backend endpoints to build the feature's interface, ensuring seamless data retrieval and display. I also coordinated closely with the backend team to align on API specifications and ensured a smooth user experience.
