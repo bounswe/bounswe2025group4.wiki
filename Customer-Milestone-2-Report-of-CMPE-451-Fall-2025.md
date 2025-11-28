@@ -44,8 +44,8 @@
    - 3.5. [İsmail Tarık Erkan](#35-ismail-tarık-erkan)  
    - 3.6. [Asaf Kanlıpıçak](#36-asaf-kanlıpıçak)  
    - 3.7. [Hande Karabul](#37-hande-karabul)  
-   - 3.8. [Burcu Kılıç](#38-burcu-kılıç)
-   - 3.9. [Ömer Faruk Koramaz](#39-ömer-faruk-koramaz)   
+   - 3.8. [Ömer Faruk Koramaz](#38-ömer-faruk-koramaz)  
+   - 3.9. [Burcu Kılıç](#39-burcu-kılıç)  
    - 3.10. [Burak Tigin](#310-burak-tigin)  
    - 3.11. [Gökberk Yavuz](#311-gökberk-yavuz)  
 
@@ -61,69 +61,65 @@
 ## 1. Weekly Reports and Additional Meeting Notes
 ### 1.1. Week 5 (10.20)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90G%C3%B6kberkYavuz)
+- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
+- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90BurakTigin)
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90EnverEren)
+- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90HandeKarabul)
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90IsmailTarikErkan)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90%C3%96merFarukKoramaz)
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90SezerCot)
-- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90EnverEren)
-- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90IsmailTarikErkan)
-- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90AsafKanlipicak)
-- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90HandeKarabul)
-- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90%C3%96merFarukKoramaz)
-- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90BurakTigin)
-- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9020%E2%80%90G%C3%B6kberkYavuz)
 
 ### 1.2. Week 6 (10.27)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Gökberk Yavuz]()
+- [Burcu Kılıç]()
+- [Burak Tigin]()
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90EnverEren)
+- [Hande Karabul]()
+- [İsmail Tarık Erkan]()
+- [Ömer Faruk Koramaz]()
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok]()
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90SezerCot)
-- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90EnverEren)
-- [İsmail Tarık Erkan]()
-- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/10%E2%80%9027%E2%80%90AsafKanlipicak)
-- [Hande Karabul]()
-- [Burcu Kılıç]()
-- [Ömer Faruk Koramaz]()
-- [Burak Tigin]()
-- [Gökberk Yavuz]()
-
 ### 1.3. Week 7 (11.03)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90G%C3%B6kberkYavuz)
+- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
+- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurakTigin)
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90EnverEren)
+- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90HandeKarabul)
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90IsmailTarikErkan)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90%C3%96merFarukKoramaz)
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90SezerCot)
-- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90EnverEren)
-- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90IsmailTarikErkan)
-- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90AsafKanlipicak)
-- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90HandeKarabul)
-- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90%C3%96merFarukKoramaz)
-- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurakTigin)
-- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90G%C3%B6kberkYavuz)
-
 ### 1.4. Week 8 (11.10)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90G%C3%B6kberkYavuz)
+- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
+- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurakTigin)
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90EnverEren)
+- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90HandeKarabul)
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90IsmailTarikErkan)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90%C3%96merFarukKoramaz)
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok]()
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90SezerCot)
-- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90EnverEren)
-- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90IsmailTarikErkan)
-- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90AsafKanlipicak)
-- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90HandeKarabul)
-- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90%C3%96merFarukKoramaz)
-- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurakTigin)
-- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90G%C3%B6kberkYavuz)
-
 ### 1.5. Week 9 (11.17)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90G%C3%B6kberkYavuz)
+- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
+- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90BurakTigin)
+- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90EnverEren)
+- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90HandeKarabul)
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90IsmailTarikErkan)
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90%C3%96merFarukKoramaz)
+- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90AsafKanlipicak)
 - [Mehmet Batuhan Çok]()
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90SezerCot)
-- [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90EnverEren)
-- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90IsmailTarikErkan)
-- [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90AsafKanlipicak)
-- [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90HandeKarabul)
-- [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90%C3%96merFarukKoramaz)
-- [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90BurakTigin)
-- [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90G%C3%B6kberkYavuz)
-
 ### 1.6. Additional Meeting Notes
 - [2. Term - Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%235)
 - [2. Term - Meeting #6](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%236)
@@ -294,64 +290,64 @@ I was responsible for developing major frontend features for Milestone 2, includ
 I implemented the complete Workplace Review flow, including Job post creation, application review, creation of workplaces, joining and managing the workplaces as well as review and rating module. I have also built the dynamic ReportModal component reused across profiles, forum, workplaces, and job listings. I refactored job-related pages to match new backend workplace-based endpoints, and updated filtering and caching behavior. I also improved testing by introducing mock-i18n and label-based access in React Testing Library. This refactor delayed the development process much as it broke pretty much every test we have but the result was an extensible testing framework as we needed to append translations for the tests for each test we wrote. Throughout the milestone, I coordinated the planning of frontend tasks, performed extensive code reviews, and maintained stable development and deployment workflows.
 
 - Code-related significant issues:
-  - #383 — Fixed workplace API mismatches and adapted job pages
-  - #410 — Cleaned up job creation flow and removed legacy ethical tag UI
-  - #421 — Implemented reusable dynamic ReportModal
-  - #427 — Implemented forum thread/detail pages and reporting workflows
-  - #435 — Implemented mentorship directory + request UI
-  - #442 — Migrated test suite to mock-i18n\
-  - #451 — Job search filter redesign + TanStack Query migration
-  - #459 — Workplace Review UI and backend integration
+
+  - Assignee: [#457 Fix Job Creation Flow After Workplace API Changes](https://github.com/bounswe/bounswe2025group4/issues/457)
+  - Assignee: [#436 Integrate Community Dashboard into Frontend Home Page](https://github.com/bounswe/bounswe2025group4/issues/436)
+  - Assignee: [#433 Unit & Integration Tests for Workplace Module (Profile, Reviews, Creation & Joining Flows)](https://github.com/bounswe/bounswe2025group4/issues/433)
+  - Assignee: [#432 Selenium E2E Test – Employer Creates Workplace & Submits Review to Another Workplace](https://github.com/bounswe/bounswe2025group4/issues/432)
+  - Assignee: [#430 Frontend Report System Overhaul (Modular Dynamic Report Modal)](https://github.com/bounswe/bounswe2025group4/issues/430)
+  - Assignee: [#403 Implement Unit Tests for Employer Dashboard and Job Management Pages](https://github.com/bounswe/bounswe2025group4/issues/403)
+  - Assignee: [#393 Integrate Workplace Feature into Job Posts & Applications (Frontend)](https://github.com/bounswe/bounswe2025group4/issues/393)
+
+  - Assignee: [#370 Workplace Review Feature – Frontend Development](https://github.com/bounswe/bounswe2025group4/issues/370)
+  - Assignee: [#280 Implement Toast Notification Provider](https://github.com/bounswe/bounswe2025group4/issues/280)
 
 - Non-code-related significant issues:
-  - Organized Milestone 2 planning, breakdown of frontend tasks, and demo preparation
--Pull requests created, merged, or reviewed:
-  - Created & merged: #399, #406, #417, #429, #438, #445, #452, #463
-  - Reviewed: #411, #420, #431, #439
+  - Organized Milestone 2 planning, breakdown of frontend tasks, and demo preparation [Demo Preperation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+
+- Pull requests created, merged, or reviewed:
+  - Created & Merged: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)
+  - Created & Merged: [#381 Refactor/255-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/381)
+  - Created & Merged: [#385 Feat: add mentorship chat mock experience](https://github.com/bounswe/bounswe2025group4/pull/385)
+  - Created & Merged: [#369 Feat/274 mentor profile system](https://github.com/bounswe/bounswe2025group4/pull/369)
+  - Created & Merged: [#473 Feat: add job creation E2E test and related page objects](https://github.com/bounswe/bounswe2025group4/pull/473)
+  - Created & Merged: [#472 Feat/432 e2e workspace create review](https://github.com/bounswe/bounswe2025group4/pull/472)
+  - Created & Merged: [#463 Fix/457 job creation fix frontend](https://github.com/bounswe/bounswe2025group4/pull/463)
+  - Created & Merged: [#443 Feat: implement workplace management features in job posting features](https://github.com/bounswe/bounswe2025group4/pull/443)
+  - Created & Merged: [#442 Feat/430 report system frontend](https://github.com/bounswe/bounswe2025group4/pull/442)
+  - Created & Merged: [#438 Feat/433 workplace test frontend](https://github.com/bounswe/bounswe2025group4/pull/438)
+  - Created & Merged: [#437 Feat: community dashboard frontend](https://github.com/bounswe/bounswe2025group4/pull/437)
+  - Created & Merged: [#389 Feat/372 frontend testing framework](https://github.com/bounswe/bounswe2025group4/pull/389)
+  - Created & Merged: [#386 Feat/280-toast-notification](https://github.com/bounswe/bounswe2025group4/pull/386)
+  - Created & Merged: [#384 Feat/370 workplace review frontend](https://github.com/bounswe/bounswe2025group4/pull/384)
+  - Reviewed: [#462 added unit and integration tests for public profiles](https://github.com/bounswe/bounswe2025group4/pull/462)
+  - Reviewed: [#459 Feat/439 mentorship features implementation](https://github.com/bounswe/bounswe2025group4/pull/459)
+  - Reviewed: [#446 Feat/434 added public profile page](https://github.com/bounswe/bounswe2025group4/pull/446)
+  - Reviewed: [#444 Feat/377 Add Nonprofit Jobs Feature](https://github.com/bounswe/bounswe2025group4/pull/444)
+  - Reviewed: [#391 Feat/279 user profile tests](https://github.com/bounswe/bounswe2025group4/pull/391)
+  - Reviewed: [#423 Feat/432 e2e workspace create review](https://github.com/bounswe/bounswe2025group4/pull/472)
+  - Reviewed: [#430 report system frontend](https://github.com/bounswe/bounswe2025group4/pull/442)
+  - Reviewed: [#433 workplace test frontend](https://github.com/bounswe/bounswe2025group4/pull/438)
+  - Reviewed: [#372 frontend testing framework](https://github.com/bounswe/bounswe2025group4/pull/389)
+  - Reviewed: [#280 toast-notification](https://github.com/bounswe/bounswe2025group4/pull/386)
+  - Reviewed: [#370 workplace review frontend](https://github.com/bounswe/bounswe2025group4/pull/384)
+
 - Conflict notes (if any):
   - Workplace API refactor caused major merge conflicts; resolved through coordinated DTO alignment and refactoring job flows.
   - Testing i18n were not logical as we know the module is working, thus we needed to migrate the existing tests to use i18n labels as selectors. This refactor broke all the tests and we have managed to fix most of them.
   - Workplace review PR conflicts resolved by extracting shared UI components and rebasing on updated layout work.
+
 - Additional information:
 I actively participated in milestone meetings, demo preparation, and cross-team integration discussions. I kept frontend development stable during breaking backend changes, expanded testing practices, and contributed to documentation and planning.
 
 ### 3.2. Mehmet Batuhan Çok
-
-- **Responsibilities:**  
-  During Customer Milestone 2, I worked as a member of the mobile development team. My main responsibilities included implementing unit and integration tests for the core mobile application features to ensure overall functionality and reliability. Additionally, I contributed to improving the connection between the Job Creation flow and the Workplace module, helping to align data structures across different components of the system. Throughout the milestone, I also reviewed and tested other mobile features to maintain consistent performance and functionality.
-
-- **Main contributions:**  
-  In this milestone, my main contributions focused on two areas:  
-  1. Implementing comprehensive unit and integration tests for key mobile features.  
-  2. Integrating the Workplace object model into the Job Creation workflow.  
-
-  For the testing-related task ([#281](https://github.com/bounswe/bounswe2025group4/issues/281)), I developed both unit tests and integration tests for major parts of the mobile application.  
-  - The unit tests were implemented under `apps/jobboard-mobile/test/unit/locale_provider_test.dart` and `quote_provider_test.dart`, covering core functionalities in localization and quote providers.  
-  - The integration tests were developed under `apps/jobboard-mobile/test/widget/sign_in_screen_test.dart`, ensuring that critical workflows such as user authentication and localization function as expected in real scenarios.  
-  These tests collectively increased reliability, reduced regressions, and strengthened the testing culture in the mobile codebase.  
-
-  For the second contribution, the integration of the Workplace Object Model ([#414](https://github.com/bounswe/bounswe2025group4/issues/414)) modernized how workplace data is used in job creation. Previously, the job creation form relied on workplace names stored as strings, which led to data inconsistency. I updated the system to use workplace IDs directly from workplace objects. This change improved data integrity and alignment with backend API requirements.  
-
-- **Code-related significant issues:**  
-  - Assignee: [#281 Implement Unit and Integration Tests for Main Features](https://github.com/bounswe/bounswe2025group4/issues/281) – Created both unit and integration tests to ensure reliability and functional correctness of main features.  
-  - Assignee: [#414 Integrate Workplace Object Model in Job Creation](https://github.com/bounswe/bounswe2025group4/issues/414) – Updated job creation to use workplace IDs instead of names for consistency and backend integration.  
-
-- **Non-code-related significant issues:**  
-  - N/A  
-
-
-- **Pull requests created, merged, or reviewed:**  
-  - Created & Merged: [#416 Feat/281 implement integration and unit tests](https://github.com/bounswe/bounswe2025group4/pull/416) – Implemented and merged both unit and integration tests for localization, quote providers, and sign-in workflows.  
-  - Directly Merged (no PR): [#414 Integrate Workplace Object Model in Job Creation](https://github.com/bounswe/bounswe2025group4/issues/414) – Integrated workplace object model to replace string-based data handling in job creation flow.  
-
-
-- **Conflict notes (if any):**  
-  No major merge conflicts occurred. Minor testing environment configuration adjustments were resolved collaboratively with the team before merging.
-
-- **Additional information:**  
-  I participated actively in team discussions and testing sessions, contributing feedback to ensure stable mobile releases. I also helped verify the consistency of workplace integration between mobile and backend systems.  
-  The implemented test cases significantly improved the test coverage of the mobile project and provided a more reliable foundation for future features.
-
+- Responsibilities:  
+- Main contributions:  
+- Code-related significant issues:  
+- Non-code-related significant issues:  
+- Pull requests created, merged, or reviewed:  
+- Conflict notes (if any):  
+- Additional information:  
 
 ### 3.3. Sezer Çot
 - Responsibilities:  
@@ -421,67 +417,23 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 - Conflict notes (if any):  
 - Additional information: 
 
-### 3.8. Burcu Kılıç
-- Responsibilities: I worked in the mobile team. During Customer Milestone 2, I was mainly working on developing the mobile side of the 'Mentorship' functionalities, such as UI changes, added functions in the API service and the provider, creating a flow and communicating with the backend team for the creation of necessary endpoints.
-
-- Main contributions: In this milestone, I was mainly responsible for the mentorship functionalities, which are sending mentor requests, becoming a mentor, listing mentors, accepting/rejecting a mentorship request, canceling/completing a mentorship process, and rating a mentor. I also created unit tests for the theme provider I developed. Additionally, I communicated with the backend and the frontend team to smoothly operate on the mentorship functionalities. I also created the demo cases and the demo plan for the mobile demo in the customer milestone 2.  
-   
+### 3.8. Ömer Faruk Koramaz
+- Responsibilities:  
+- Main contributions:  
 - Code-related significant issues:  
-  - Assignee: [#289 Implement Mentor-Mentee functionalities](https://github.com/bounswe/bounswe2025group4/issues/289) 
-  - Assignee: [#407 Write Unit Tests for Theme Provider in Mobile](https://github.com/bounswe/bounswe2025group4/issues/407)   
-  - Reviewer: [#288 Completion of Workplace Review Page](https://github.com/bounswe/bounswe2025group4/issues/288)  
-  - Reviewer: [#378 Implement Non-Profit Tab on Job Page](https://github.com/bounswe/bounswe2025group4/issues/378)  
-  - Reviewer: [#412 Write Unit Tests for Profile Page in Mobile](https://github.com/bounswe/bounswe2025group4/issues/412)  
-  - Reviewer: [#440 Resume File Upload Endpoint](https://github.com/bounswe/bounswe2025group4/issues/440)  
-  - Reviewer: [#467 Widget tests for the Workplace feature pages](https://github.com/bounswe/bounswe2025group4/issues/467)
-  
+- Non-code-related significant issues:  
 - Pull requests created, merged, or reviewed:  
-  - Created & Merged: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)  
-  - Created & Merged: [#410 Tests: Add theme provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/410)  
-  - Reviewer: [#470 feat: improve mobile job filtering](https://github.com/bounswe/bounswe2025group4/pull/470)  
-  - Reviewer: [#390 implement mentor endpoints](https://github.com/bounswe/bounswe2025group4/pull/390)  
-  - Reviewer: [#411 Tests: Add Font Size Provider Unit Test for mobile](https://github.com/bounswe/bounswe2025group4/pull/411)  
-  - Reviewer: [#415 Tests: Add profile provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/415)  
-  - Reviewer: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)  
-  - Reviewer: [#448 resume file upload endpoint](https://github.com/bounswe/bounswe2025group4/pull/448)  
-  - Reviewer: [#468 Created required tests for Workplace Page](https://github.com/bounswe/bounswe2025group4/pull/468)  
-  
+- Conflict notes (if any):  
 - Additional information:  
-  - Created the Mobile Demo Plan and the Mobile Demo Cases for the MVP during the lab sessions. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)  
-  - Actively participated in all discussions in the lab meetings, and coordinated between the frontend and backend teams for the operation of functionalities.  
 
-### 3.9. Ömer Faruk Koramaz
-- **Responsibilities:**
-I worked in mobile team for Milestone 2. My primary focus was enhancing the job discovery experience by implementing advanced filtering mechanisms and creating the dedicated Non-Profit Jobs interface. Additionally, I was responsible for the release management of the mobile application, including generating the final APK and ensuring the mobile codebase was properly containerized and integrated with the Docker ecosystem.
-
-- **Main contributions:**
-I implemented the comprehensive **Job Filtering System** on mobile, allowing users to filter listings by department, location, and employment type, which was a key deliverable for this milestone. I also developed the **Non-Profit Job Page**, creating a custom UI to distinguish volunteering and low-profit roles from standard corporate listings. Furthermore, I managed the build process for the release, generating the `customer-milestone-2` [signed APK](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-2_cmpe451-fall2025), and contributed to the DevOps effort by reviewing and testing the mobile Dockerization setup.
-
-- **Code-related significant issues:**
-
-  - Assignee: [#292 Complete Ethical Features Implementation](https://github.com/bounswe/bounswe2025group4/issues/292)
-  - Assignee: [#376 Implement Filter Button for Mobile](https://github.com/bounswe/bounswe2025group4/issues/376)
-  - Assignee: [#378 Implement Non-Profit Tab on Job Page](https://github.com/bounswe/bounswe2025group4/issues/378)
-  - Assignee: [#412 Write Unit Tests for Profile Page in Mobile](https://github.com/bounswe/bounswe2025group4/issues/412)
-
-- **Non-code-related significant issues:**
-  - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) – Contributed to the mobile section of the MVP planning.
-
-- **Pull requests created, merged, or reviewed:**
-  - Created & Merged: [#470 feat: improve mobile job filtering](https://github.com/bounswe/bounswe2025group4/pull/470)
-  - Created & Merged: [#471 feat: implement non-profit job page mobile](https://github.com/bounswe/bounswe2025group4/pull/471)
-  - Reviewed: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)
-  - Reviewed: [#460 Integrated workplace objects into the job creation flow.](https://github.com/bounswe/bounswe2025group4/pull/460)
-  - Reviewed: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)
-  - Reviewed: [#474 Dockerize mobile, frontend, and backend](https://github.com/bounswe/bounswe2025group4/pull/474)
-
-- **Conflict notes (if any):**
-  - None.
-
-- **Additional information:**
-  - I successfully built and deployed the final APK for the Milestone 2 Release.
-  - I actively participated in roadmap discussions to ensure mobile development was aligned with the backend API availability, specifically regarding the Non-Profit and Filtering endpoints. 
-  
+### 3.9. Burcu Kılıç
+- Responsibilities:  
+- Main contributions:  
+- Code-related significant issues:  
+- Non-code-related significant issues:  
+- Pull requests created, merged, or reviewed:  
+- Conflict notes (if any):  
+- Additional information:  
 
 ### 3.10. Burak Tigin
 - Responsibilities:  
@@ -493,29 +445,13 @@ I implemented the comprehensive **Job Filtering System** on mobile, allowing use
 - Additional information:  
 
 ### 3.11. Gökberk Yavuz
-- Responsibilities: During Customer Milestone 2, I worked in the mobile development team. My main responsibility was implementing the Workplace Page on the mobile application. I integrated the backend endpoints to build the feature's interface, ensuring seamless data retrieval and display. I also coordinated closely with the backend team to align on API specifications and ensured a smooth user experience.
-
-- Main contributions:  My principal contribution for this milestone was the end-to-end development of the Workplace Page on the mobile platform, covering the implementation of the user interface, state management, and the integration of workplace details and review flows. I also established a testing setup for the workplace feature, creating unit and widget tests to ensure the reliability of the UI components and logic. Additionally, I collaborated closely with the backend team, playing a key role in finalizing the API endpoint structures to ensure efficient data consumption and seamless integration on the mobile client.
-
-- Code-related significant issues:
-  - Assignee: [#288 Completion of Workplace Review Page](https://github.com/bounswe/bounswe2025group4/issues/288)
-  - Assignee: [#405 Create Unit Test for Font Size Provider](https://github.com/bounswe/bounswe2025group4/issues/405)
-  - Assignee: [#467 Widget tests for the Workplace feature pages](https://github.com/bounswe/bounswe2025group4/issues/467)  
-
+- Responsibilities:  
+- Main contributions:  
+- Code-related significant issues:  
 - Non-code-related significant issues:  
-  - Assignee: [#374 Create Lab 5 Meeting Notes](https://github.com/bounswe/bounswe2025group4/issues/374) 
-
 - Pull requests created, merged, or reviewed:  
-  - Created & Merged: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)  
-  - Created & Merged: [#468 Created required tests for Workplace Page](https://github.com/bounswe/bounswe2025group4/pull/468)
-  - Created & Merged: [#411 Tests: Add Font Size Provider Unit Test for mobile](https://github.com/bounswe/bounswe2025group4/pull/411)  
-  - Reviewer: [#460 [feat] Integrated workplace objects into the job creation flow.](https://github.com/bounswe/bounswe2025group4/pull/460)
-  - Reviewer: [#424 Feat/423-review-limit-and-request-status](https://github.com/bounswe/bounswe2025group4/pull/424)
-  - Reviewer: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)  
-  - Reviewer: [#416 Feat/281 implement integration and unit tests](https://github.com/bounswe/bounswe2025group4/pull/416)  
-
-- **Additional information:**  
-  - Coordinated closely with the backend team throughout the development of the workplace feature, ensuring consistent behavior and smooth integration across platforms. 
+- Conflict notes (if any):  
+- Additional information:  
 
 ---
 
