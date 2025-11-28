@@ -300,7 +300,6 @@ I implemented the complete Workplace Review flow, including Job post creation, a
   - Reviewed: [#458 Profile Tests](https://github.com/bounswe/bounswe2025group4/issues/458) Testing an integral page like Profile is essential.
 
 - Pull requests created, merged, or reviewed:
-- Pull requests created, merged, or reviewed:
   - Reviewed: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)
   - Reviewed: [#381 Refactor/255-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/381)
   - Reviewed: [#385 Feat: add mentorship chat mock experience](https://github.com/bounswe/bounswe2025group4/pull/385)
