@@ -389,6 +389,8 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 
 - **Non-code-related significant issues:**  
   - Assignee: [#445 Separate Authentication Features by Environment ](https://github.com/bounswe/bounswe2025group4/issues/445)  - It includes a few code, but it is mainly an environment-based authentication design
+  - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab5) - I summarized and compiled the team's discussions for the Acceptance Test Plan section
+  - [Lab 7: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab7) – I contributed to developing the demo scenarios and sample data used to effectively showcase the new platform for the MVP milestone of the mentorship program and mentors
 
 - **Pull requests created, merged, or reviewed:**
   - Created & Merged: [#379 Feat/373 separate auth feat](https://github.com/bounswe/bounswe2025group4/pull/379)  
