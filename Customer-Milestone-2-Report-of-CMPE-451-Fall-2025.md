@@ -381,17 +381,13 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 
 - **Code-related significant issues:**  
   - Assignee: [#256 Implement Mentor Endpoints at Backend](https://github.com/bounswe/bounswe2025group4/issues/256) 
-  - Assignee: [#373 Separate Authentication Features by Environment](https://github.com/bounswe/bounswe2025group4/issues/373)  
   - Assignee: [#404 Add Unit & Integration Tests for Mentorship Module ](https://github.com/bounswe/bounswe2025group4/issues/404)  
-  - Assignee: [#426 Fix duplicate enum constant in ErrorCode.java](https://github.com/bounswe/bounswe2025group4/issues/426)  
-  - Assignee: [#440 Mentee Mentorship Status Filtering Issue](https://github.com/bounswe/bounswe2025group4/issues/440)  
-  - Reviewer: [#455 Forum Unit Tests](https://github.com/bounswe/bounswe2025group4/issues/455) - w/ all sub-issues
-  - Reviewer: [#417 Implement Non-Profit Jobs Support for Job API](https://github.com/bounswe/bounswe2025group4/issues/417)
+  - Assignee: [#440 Resume File Upload Endpoint](https://github.com/bounswe/bounswe2025group4/issues/440)  
+
 
 - **Non-code-related significant issues:**  
-  - Assignee: [#445 Separate Authentication Features by Environment ](https://github.com/bounswe/bounswe2025group4/issues/445)  - It includes a few code, but it is mainly an environment-based authentication design
-  - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab5) - I summarized and compiled the team's discussions for the Acceptance Test Plan section
-  - [Lab 7: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab7) – I contributed to developing the demo scenarios and sample data used to effectively showcase the new platform for the MVP milestone of the mentorship program and mentors
+  - Assignee: [#373 Separate Authentication Features by Environment](https://github.com/bounswe/bounswe2025group4/issues/373)  - It includes a few code, but it is mainly an environment-based authentication design
+  - Reviewer: [#455 Forum Unit Tests](https://github.com/bounswe/bounswe2025group4/issues/455) - w/ all sub-issues
 
 - **Pull requests created, merged, or reviewed:**
   - Created & Merged: [#379 Feat/373 separate auth feat](https://github.com/bounswe/bounswe2025group4/pull/379)  
