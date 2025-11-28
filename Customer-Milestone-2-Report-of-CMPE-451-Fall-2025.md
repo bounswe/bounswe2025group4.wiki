@@ -478,13 +478,39 @@ I implemented the complete non profit jobs flow. Created a separate flow from th
 - Additional information: 
 
 ### 3.6. Asaf Kanlıpıçak
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:
+
+- **Responsibilities:**
+  During Customer Milestone 2, I took on a dual role involving both Backend Development and DevOps. My primary backend responsibility was designing and implementing the **Forum Module**, serving as the platform's community interaction layer. I also initiated the backend testing culture by implementing the unit testing suite for the Profile module. On the DevOps side, I was responsible for completing the project's containerization by adding Frontend and Mobile support and creating the orchestration logic.
+
+- **Main contributions:**
+
+  - **Forum Backend Implementation:** I implemented the complete backend architecture for the Forum module, including features for creating posts, threaded comments, liking/disliking content, and an admin moderation system with rate limiting. While the Frontend and Mobile integrations are scheduled for Milestone 3, the backend API is fully functional, secured, and ready for integration.
+
+  - **DevOps & Orchestration:** Building upon the existing backend containerization from Milestone 1, I expanded the infrastructure by creating dedicated Dockerfiles for the **Frontend** (React/Vite) and **Mobile** (Android) applications. I unified these with the backend into a single `docker-compose.yml` file, enabling the entire stack to be deployed with a single command.
+
+  - **CI & Testing Infrastructure:** I created GitHub Actions workflows to automate testing and implemented a comprehensive unit test suite for the Profile and Forum Module, covering Controller, Service, and Repository layers to ensure business logic stability.
+
+- **Code-related significant issues:**
+
+  - **Assignee:** [#449 Implement Forum Module](https://github.com/bounswe/bounswe2025group4/issues/449) (Implemented the full backend logic for posts, comments, and moderation)
+
+  - **Assignee:** [#421 Create Docker Compose File](https://github.com/bounswe/bounswe2025group4/issues/421) (Orchestration of the full stack including new Frontend/Mobile containers)
+
+  - **Assignee:** [#394 Write Tests for Profile](https://github.com/bounswe/bounswe2025group4/issues/394) (Parent issue for the backend unit testing suite)
+
+- **Non-code-related significant issues:**
+
+  - **Collaborator:** [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) (Drafted Backend Objectives 1.3)
+
+  - **Collaborator:** [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation) (Participated in demo data strategy discussions)
+
+- **Pull requests created, merged, or reviewed:**
+
+  - **Created & Merged:** [#456 Feat: Forum Module Implementation](https://github.com/bounswe/bounswe2025group4/pull/456) (Backend implementation of Forum features)
+
+  - **Created & Merged:** [#474 Feat/docker compose](https://github.com/bounswe/bounswe2025group4/pull/474) (Implemented Frontend/Mobile Dockerfiles and Docker Compose)
+
+  - **Created & Merged:** [#447 Test/397 profile](https://github.com/bounswe/bounswe2025group4/pull/447) (Implemented unit tests for the Profile module)
 
 ### 3.7. Hande Karabul
 - Responsibilities:  
