@@ -316,13 +316,42 @@ I implemented the complete Workplace Review flow, including Job post creation, a
 I actively participated in milestone meetings, demo preparation, and cross-team integration discussions. I kept frontend development stable during breaking backend changes, expanded testing practices, and contributed to documentation and planning.
 
 ### 3.2. Mehmet Batuhan Çok
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
+
+- **Responsibilities:**  
+  During Customer Milestone 2, I worked as a member of the mobile development team. My main responsibilities included implementing unit and integration tests for the core mobile application features to ensure overall functionality and reliability. Additionally, I contributed to improving the connection between the Job Creation flow and the Workplace module, helping to align data structures across different components of the system. Throughout the milestone, I also reviewed and tested other mobile features to maintain consistent performance and functionality.
+
+- **Main contributions:**  
+  In this milestone, my main contributions focused on two areas:  
+  1. Implementing comprehensive unit and integration tests for key mobile features.  
+  2. Integrating the Workplace object model into the Job Creation workflow.  
+
+  For the testing-related task ([#281](https://github.com/bounswe/bounswe2025group4/issues/281)), I developed both unit tests and integration tests for major parts of the mobile application.  
+  - The unit tests were implemented under `apps/jobboard-mobile/test/unit/locale_provider_test.dart` and `quote_provider_test.dart`, covering core functionalities in localization and quote providers.  
+  - The integration tests were developed under `apps/jobboard-mobile/test/widget/sign_in_screen_test.dart`, ensuring that critical workflows such as user authentication and localization function as expected in real scenarios.  
+  These tests collectively increased reliability, reduced regressions, and strengthened the testing culture in the mobile codebase.  
+
+  For the second contribution, the integration of the Workplace Object Model ([#414](https://github.com/bounswe/bounswe2025group4/issues/414)) modernized how workplace data is used in job creation. Previously, the job creation form relied on workplace names stored as strings, which led to data inconsistency. I updated the system to use workplace IDs directly from workplace objects. This change improved data integrity and alignment with backend API requirements.  
+
+- **Code-related significant issues:**  
+  - Assignee: [#281 Implement Unit and Integration Tests for Main Features](https://github.com/bounswe/bounswe2025group4/issues/281) – Created both unit and integration tests to ensure reliability and functional correctness of main features.  
+  - Assignee: [#414 Integrate Workplace Object Model in Job Creation](https://github.com/bounswe/bounswe2025group4/issues/414) – Updated job creation to use workplace IDs instead of names for consistency and backend integration.  
+
+- **Non-code-related significant issues:**  
+  - N/A  
+
+
+- **Pull requests created, merged, or reviewed:**  
+  - Created & Merged: [#416 Feat/281 implement integration and unit tests](https://github.com/bounswe/bounswe2025group4/pull/416) – Implemented and merged both unit and integration tests for localization, quote providers, and sign-in workflows.  
+  - Directly Merged (no PR): [#414 Integrate Workplace Object Model in Job Creation](https://github.com/bounswe/bounswe2025group4/issues/414) – Integrated workplace object model to replace string-based data handling in job creation flow.  
+
+
+- **Conflict notes (if any):**  
+  No major merge conflicts occurred. Minor testing environment configuration adjustments were resolved collaboratively with the team before merging.
+
+- **Additional information:**  
+  I participated actively in team discussions and testing sessions, contributing feedback to ensure stable mobile releases. I also helped verify the consistency of workplace integration between mobile and backend systems.  
+  The implemented test cases significantly improved the test coverage of the mobile project and provided a more reliable foundation for future features.
+
 
 ### 3.3. Sezer Çot
 - Responsibilities:  
