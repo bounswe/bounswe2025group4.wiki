@@ -172,6 +172,7 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 | **GitHub Actions** | CI/CD | **Stable.** Automated deployments to Cloud Run and Cloudflare Pages allowed for rapid iteration and testing. |
 | **Strict Code Review** | Process | **Crucial.** We enforced a "2-approval" rule for PRs touching core logic (Auth, Mentorship), which significantly reduced regression bugs in M2. |
 | **Vitest + Selenium** | Testing | **Necessary**, we have seen that writing tests can lead to insights about the missing or broken features that we do not notice. |
+| **Docker & Docker Compose** | Infrastructure | **Crucial.** Unified the development environment across Windows/Mac/Linux and solved the complex Android SDK dependency issues for the mobile build. |
 
 ---
 
