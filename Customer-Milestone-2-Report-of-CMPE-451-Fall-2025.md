@@ -398,13 +398,33 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 - Additional information:  
 
 ### 3.9. Burcu Kılıç
-- Responsibilities:  
-- Main contributions:  
+- Responsibilities: I worked in the mobile team. During Customer Milestone 2, I was mainly working on developing the mobile side of the 'Mentorship' functionalities, such as UI changes, added functions in the API service and the provider, creating a flow and communicating with the backend team for the creation of necessary endpoints.
+
+- Main contributions: In this milestone, I was mainly responsible for the mentorship functionalities, which are sending mentor requests, becoming a mentor, listing mentors, accepting/rejecting a mentorship request, canceling/completing a mentorship process, and rating a mentor. I also created unit tests for the theme provider I developed. Additionally, I communicated with the backend and the frontend team to smoothly operate on the mentorship functionalities. I also created the demo cases and the demo plan for the mobile demo in the customer milestone 2.  
+   
 - Code-related significant issues:  
-- Non-code-related significant issues:  
+  - Assignee: [#289 Implement Mentor-Mentee functionalities](https://github.com/bounswe/bounswe2025group4/issues/289) 
+  - Assignee: [#407 Write Unit Tests for Theme Provider in Mobile](https://github.com/bounswe/bounswe2025group4/issues/407)   
+  - Reviewer: [#288 Completion of Workplace Review Page](https://github.com/bounswe/bounswe2025group4/issues/288)  
+  - Reviewer: [#378 Implement Non-Profit Tab on Job Page](https://github.com/bounswe/bounswe2025group4/issues/378)  
+  - Reviewer: [#412 Write Unit Tests for Profile Page in Mobile](https://github.com/bounswe/bounswe2025group4/issues/412)  
+  - Reviewer: [#440 Resume File Upload Endpoint](https://github.com/bounswe/bounswe2025group4/issues/440)  
+  - Reviewer: [#467 Widget tests for the Workplace feature pages](https://github.com/bounswe/bounswe2025group4/issues/467)
+  
 - Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
+  - Created & Merged: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)  
+  - Created & Merged: [#410 Tests: Add theme provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/410)  
+  - Reviewer: [#470 feat: improve mobile job filtering](https://github.com/bounswe/bounswe2025group4/pull/470)  
+  - Reviewer: [#390 implement mentor endpoints](https://github.com/bounswe/bounswe2025group4/pull/390)  
+  - Reviewer: [#411 Tests: Add Font Size Provider Unit Test for mobile](https://github.com/bounswe/bounswe2025group4/pull/411)  
+  - Reviewer: [#415 Tests: Add profile provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/415)  
+  - Reviewer: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)  
+  - Reviewer: [#448 resume file upload endpoint](https://github.com/bounswe/bounswe2025group4/pull/448)  
+  - Reviewer: [#468 Created required tests for Workplace Page](https://github.com/bounswe/bounswe2025group4/pull/468)  
+  
 - Additional information:  
+  - Created the Mobile Demo Plan and the Mobile Demo Cases for the MVP during the lab sessions. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)  
+  - Actively participated in all discussions in the lab meetings, and coordinated between the frontend and backend teams for the operation of functionalities.  
 
 ### 3.10. Burak Tigin
 - Responsibilities:  
