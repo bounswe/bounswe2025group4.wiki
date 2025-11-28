@@ -440,13 +440,30 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 - Additional information:  
 
 ### 3.11. Gökberk Yavuz
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
+- Responsibilities: During Customer Milestone 2, I worked in the mobile development team. My main responsibility was implementing the Workplace Page on the mobile application. I integrated the backend endpoints to build the feature's interface, ensuring seamless data retrieval and display. I also coordinated closely with the backend team to align on API specifications and ensured a smooth user experience.
+
+- Main contributions:  My principal contribution for this milestone was the end-to-end development of the Workplace Page on the mobile platform, covering the implementation of the user interface, state management, and the integration of workplace details and review flows. I also established a testing setup for the workplace feature, creating unit and widget tests to ensure the reliability of the UI components and logic. Additionally, I collaborated closely with the backend team, playing a key role in finalizing the API endpoint structures to ensure efficient data consumption and seamless integration on the mobile client.
+
+- Code-related significant issues:
+  - Assignee: [#288 Completion of Workplace Review Page](https://github.com/bounswe/bounswe2025group4/issues/288)
+  - Assignee: [#405 Create Unit Test for Font Size Provider](https://github.com/bounswe/bounswe2025group4/issues/405)
+  - Assignee: [#467 Widget tests for the Workplace feature pages](https://github.com/bounswe/bounswe2025group4/issues/467)  
+  - Reviewer: [#420 Create Mobile Dockerfile](https://github.com/bounswe/bounswe2025group4/issues/420)  
+
 - Non-code-related significant issues:  
+  - Assignee: [#374 Create Lab 5 Meeting Notes](https://github.com/bounswe/bounswe2025group4/issues/374) 
+
 - Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
+  - Created & Merged: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)  
+  - Created & Merged: [#468 Created required tests for Workplace Page](https://github.com/bounswe/bounswe2025group4/pull/468)
+  - Created & Merged: [#411 Tests: Add Font Size Provider Unit Test for mobile](https://github.com/bounswe/bounswe2025group4/pull/411)  
+  - Reviewer: [#460 [feat] Integrated workplace objects into the job creation flow.](https://github.com/bounswe/bounswe2025group4/pull/460)
+  - Reviewer: [#424 Feat/423-review-limit-and-request-status](https://github.com/bounswe/bounswe2025group4/pull/424)
+  - Reviewer: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)  
+  - Reviewer: [#416 Feat/281 implement integration and unit tests](https://github.com/bounswe/bounswe2025group4/pull/416)  
+
+- **Additional information:**  
+  - Coordinated closely with the backend team throughout the development of the workplace feature, ensuring consistent behavior and smooth integration across platforms. 
 
 ---
 
