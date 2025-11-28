@@ -238,7 +238,7 @@ We continue to use GitHub Projects for tracking. The board has been updated with
 
 #### 2.8.1. Key Use Case Description
 **Use Case:** *A Junior Developer seeking a Resume Review.*
-1.  **Discovery:** The user navigates to the "Mentorship" tab. They use filters to select "Tech Industry" and "Resume Review" expertise.
+1.  **Discovery:** The user navigates to the "Mentorship" tab. They use search bar to select "Tech Industry" expertise.
 2.  **Selection:** They view a mentor's profile, seeing their bio and past reviews.
 3.  **Action:** The user clicks "Request Review," fills out a brief form explaining their goals, and attaches their resume (PDF).
 4.  **Feedback:** The system provides immediate toast notification success and redirects the user to their dashboard to track the "Pending" status.
@@ -251,6 +251,7 @@ We continue to use GitHub Projects for tracking. The board has been updated with
 #### 2.8.3. Inclusivity Analysis
 *   **Language:** The platform supports English, Turkish, and Arabic (RTL), ensuring broader demographic access.
 *   **Profile:** Users can choose not to disclose gender or age to prevent bias during the initial mentorship screening.
+*   **Anonymity:** Users can submit anonymous workplace reviews to workplaces.
 
 #### 2.8.4. Ethical Considerations
 *   **Moderation:** To prevent harassment, all forum posts and mentorship interactions can be reported. The Admin Dashboard allows for rapid intervention.
@@ -265,18 +266,20 @@ We follow the **Testing Pyramid**: a large base of Unit Tests, a medium layer of
 
 #### 2.9.2. Unit Tests
 *   **Backend:** JUnit 5 and Mockito are used to test Service Layer logic (e.g., calculating mentorship availability, validating file types).
-*   **Frontend:** Jest is used to test utility functions (date formatting, validation schemas).
+*   **Frontend:** Vitest is used to test utility functions (date formatting, validation schemas).
 
 #### 2.9.3. Integration Tests
 *   **Backend:** Spring Boot Test is used to spin up a test context and verify Controller-Service-Repository interaction with an H2 in-memory database.
 *   **Focus:** Critical paths like "Job Application Submission" and "Forum Post Creation" have integration coverage.
+*   **Frontend:** Utilizing Vitest and mocking the API layer with M2W, we have created integration tests for most major pages incorporating the flows within these pages.
 
 #### 2.9.4. End-to-End (E2E) Tests
 *   Currently performed manually before every release candidate.
 *   **Scenario:** A full "Register -> Login -> Apply for Job -> Logout" cycle is tested on both Web (Chrome/Firefox) and Mobile (Android Emulator).
+*   We have integrated Selenium and established a structure to write E2E tests for frontend and wrote several functional tests, automation of these will be completed within the next milestone.
 
 #### 2.9.5. UI/UX Tests
-*   **Responsive Testing:** The layout is manually verified on Desktop (1920x1080), Tablet (iPad Air), and Mobile (Pixel 5) viewports.
+*   **Responsive Testing:** The layout is manually verified on Desktop (1920x1080), Tablet (iPad Air), and Mobile (Pixel 5) viewports through Chrome Webtools.
 *   **Dark Mode:** All new components (Forum, Mentorship) were verified in both Light and Dark themes to ensure visibility.
 
 ---
