@@ -300,10 +300,11 @@ I implemented the complete Workplace Review flow, including Job post creation, a
   - Reviewed: [#458 Profile Tests](https://github.com/bounswe/bounswe2025group4/issues/458) Testing an integral page like Profile is essential.
 
 - Pull requests created, merged, or reviewed:
-  - Created & Merged: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)
-  - Created & Merged: [#381 Refactor/255-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/381)
-  - Created & Merged: [#385 Feat: add mentorship chat mock experience](https://github.com/bounswe/bounswe2025group4/pull/385)
-  - Created & Merged: [#369 Feat/274 mentor profile system](https://github.com/bounswe/bounswe2025group4/pull/369)
+- Pull requests created, merged, or reviewed:
+  - Reviewed: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)
+  - Reviewed: [#381 Refactor/255-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/381)
+  - Reviewed: [#385 Feat: add mentorship chat mock experience](https://github.com/bounswe/bounswe2025group4/pull/385)
+  - Reviewed: [#369 Feat/274 mentor profile system](https://github.com/bounswe/bounswe2025group4/pull/369)
   - Created & Merged: [#473 Feat: add job creation E2E test and related page objects](https://github.com/bounswe/bounswe2025group4/pull/473)
   - Created & Merged: [#472 Feat/432 e2e workspace create review](https://github.com/bounswe/bounswe2025group4/pull/472)
   - Created & Merged: [#463 Fix/457 job creation fix frontend](https://github.com/bounswe/bounswe2025group4/pull/463)
@@ -319,12 +320,7 @@ I implemented the complete Workplace Review flow, including Job post creation, a
   - Reviewed: [#446 Feat/434 added public profile page](https://github.com/bounswe/bounswe2025group4/pull/446)
   - Reviewed: [#444 Feat/377 Add Nonprofit Jobs Feature](https://github.com/bounswe/bounswe2025group4/pull/444)
   - Reviewed: [#391 Feat/279 user profile tests](https://github.com/bounswe/bounswe2025group4/pull/391)
-  - Reviewed: [#423 Feat/432 e2e workspace create review](https://github.com/bounswe/bounswe2025group4/pull/472)
-  - Reviewed: [#430 report system frontend](https://github.com/bounswe/bounswe2025group4/pull/442)
-  - Reviewed: [#433 workplace test frontend](https://github.com/bounswe/bounswe2025group4/pull/438)
-  - Reviewed: [#372 frontend testing framework](https://github.com/bounswe/bounswe2025group4/pull/389)
-  - Reviewed: [#280 toast-notification](https://github.com/bounswe/bounswe2025group4/pull/386)
-  - Reviewed: [#370 workplace review frontend](https://github.com/bounswe/bounswe2025group4/pull/384)
+
 
 - Conflict notes (if any):
   - Workplace API refactor caused major merge conflicts; resolved through coordinated DTO alignment and refactoring job flows.
