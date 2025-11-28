@@ -416,11 +416,36 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 
 ### 3.5. İsmail Tarık Erkan
 - Responsibilities:  
-- Main contributions:  
+I was responsible for developing the main feedback feature from Milestone 1 which is non-profit jobs. There was some changes in the job structure when the workplaces are integrated to the codebase. I handled the integration of this new structure to the non profit jobs feature. I wrote unit and integration tests to this new feature as well. I also added the public profile feature where people can see other peoples profiles but some data is hidden.
+
+- Main contributions: 
+I implemented the complete non profit jobs flow. Created a separate flow from the normal jobs posting system. Non profit jobs or the volunteer jobs's UI/UX is different from the normal job flow. I created different new pages for listing, showing the deatils and applying to the new non profit jobs. I refactored the jobs to integrate this new feature. I added unit and integration tests to this feature. I also added a new page for public profile where sensitive data and edit buttons are hidden. I also wrote unit and integration tests for this page. I also made code reviews for the frontend team during this milestone.
+
 - Code-related significant issues:  
+  - Assignee: [#377 Design Non-Profit Jobs Page](https://github.com/bounswe/bounswe2025group4/issues/377)
+  - Assignee: [#434 Design Public Profile Page](https://github.com/bounswe/bounswe2025group4/issues/434)
+  - Assignee: [#458 Unit and Integration Tests for Public Profile Feature](https://github.com/bounswe/bounswe2025group4/issues/458)
+
 - Non-code-related significant issues:  
+  - Reviewed: [#432 E2E Tests for Workplaces](https://github.com/bounswe/bounswe2025group4/issues/432) Tested the E2E testing framework for frontend.
+  - Reviewed: [#457 Job Api Changes](https://github.com/bounswe/bounswe2025group4/issues/457) Tested the new job structure.
+  - Reviewed: [#430 Frontend Report System Overhaul](https://github.com/bounswe/bounswe2025group4/issues/430) Tested the new report modal.
+
 - Pull requests created, merged, or reviewed:  
+  - Created & Merged: [#446 Feat/434 added public profile page](https://github.com/bounswe/bounswe2025group4/pull/446)
+  - Created & Merged: [#444 Feat/377 Add Nonprofit Jobs Feature](https://github.com/bounswe/bounswe2025group4/pull/444)
+  - Created & Merged: [#391 Feat/279 user profile tests](https://github.com/bounswe/bounswe2025group4/pull/391)
+  - Created & Merged: [#459 Feat/439 mentorship features implementation](https://github.com/bounswe/bounswe2025group4/pull/459)
+  - Reviewed: [#473 Feat: add job creation E2E test and related page objects](https://github.com/bounswe/bounswe2025group4/pull/473)
+  - Reviewed: [#472 Feat/432 e2e workspace create review](https://github.com/bounswe/bounswe2025group4/pull/472)
+  - Reviewed: [#463 Fix/457 job creation fix frontend](https://github.com/bounswe/bounswe2025group4/pull/463)
+  - Reviewed: [#443 Feat: implement workplace management features in job posting features](https://github.com/bounswe/bounswe2025group4/pull/443)
+  - Reviewed: [#438 Feat/433 workplace test frontend](https://github.com/bounswe/bounswe2025group4/pull/438)
+
 - Conflict notes (if any):  
+  - Changes in the testing for i18n broke current tests and I changed some tests to work with the new setup.
+  - Changes in the job flow where the job takes some information from workplace broke all job flow. We managed to integrate the existing features to the new job type.
+
 - Additional information: 
 
 ### 3.6. Asaf Kanlıpıçak
