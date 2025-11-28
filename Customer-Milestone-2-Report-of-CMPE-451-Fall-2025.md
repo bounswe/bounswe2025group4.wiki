@@ -462,13 +462,33 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
   - Actively participated in all discussions in the lab meetings, and coordinated between the frontend and backend teams for the operation of functionalities.  
 
 ### 3.9. Ömer Faruk Koramaz
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:
+- **Responsibilities:**
+I worked in mobile team for Milestone 2. My primary focus was enhancing the job discovery experience by implementing advanced filtering mechanisms and creating the dedicated Non-Profit Jobs interface. Additionally, I was responsible for the release management of the mobile application, including generating the final APK and ensuring the mobile codebase was properly containerized and integrated with the Docker ecosystem.
+
+- **Main contributions:**
+I implemented the comprehensive **Job Filtering System** on mobile, allowing users to filter listings by department, location, and employment type, which was a key deliverable for this milestone. I also developed the **Non-Profit Job Page**, creating a custom UI to distinguish volunteering and low-profit roles from standard corporate listings. Furthermore, I managed the build process for the release, generating the `customer-milestone-2` [signed APK](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-2_cmpe451-fall2025), and contributed to the DevOps effort by reviewing and testing the mobile Dockerization setup.
+
+- **Code-related significant issues:**
+
+  - Assignee: [#292 Complete Ethical Features Implementation](https://github.com/bounswe/bounswe2025group4/issues/292)
+  - Assignee: [#376 Implement Filter Button for Mobile](https://github.com/bounswe/bounswe2025group4/issues/376)
+  - Assignee: [#378 Implement Non-Profit Tab on Job Page](https://github.com/bounswe/bounswe2025group4/issues/378)
+  - Assignee: [#412 Write Unit Tests for Profile Page in Mobile](https://github.com/bounswe/bounswe2025group4/issues/412)
+
+- **Non-code-related significant issues:**
+  - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-5:-MVP-Implementation-&-Planning) – Contributed to the mobile section of the MVP planning.
+
+- **Pull requests created, merged, or reviewed:**
+  - Created & Merged: [#470 feat: improve mobile job filtering](https://github.com/bounswe/bounswe2025group4/pull/470)
+  - Created & Merged: [#471 feat: implement non-profit job page mobile](https://github.com/bounswe/bounswe2025group4/pull/471)
+  - Reviewed: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)
+  - Reviewed: [#460 Integrated workplace objects into the job creation flow.](https://github.com/bounswe/bounswe2025group4/pull/460)
+  - Reviewed: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)
+  - Reviewed: [#474 Dockerize mobile, frontend, and backend](https://github.com/bounswe/bounswe2025group4/pull/474)
+
+- **Additional information:**
+  - I successfully built and deployed the final APK for the Milestone 2 Release.
+  - I actively participated in roadmap discussions to ensure mobile development was aligned with the backend API availability, specifically regarding the Non-Profit and Filtering endpoints. 
 
 ### 3.10. Burak Tigin
 - Responsibilities:  
