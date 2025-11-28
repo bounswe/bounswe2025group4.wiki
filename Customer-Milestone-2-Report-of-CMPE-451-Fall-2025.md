@@ -480,7 +480,13 @@ I implemented the complete non profit jobs flow. Created a separate flow from th
 - Pull requests created, merged, or reviewed:  
   - Created & Merged: [#465 Mentor Functionalities Mobile](https://github.com/bounswe/bounswe2025group4/pull/465)  
   - Created & Merged: [#410 Tests: Add theme provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/410)  
+  - Reviewer: [#470 feat: improve mobile job filtering](https://github.com/bounswe/bounswe2025group4/pull/470)  
+  - Reviewer: [#390 implement mentor endpoints](https://github.com/bounswe/bounswe2025group4/pull/390)  
+  - Reviewer: [#411 Tests: Add Font Size Provider Unit Test for mobile](https://github.com/bounswe/bounswe2025group4/pull/411)  
+  - Reviewer: [#415 Tests: Add profile provider unit tests for mobile](https://github.com/bounswe/bounswe2025group4/pull/415)  
   - Reviewer: [#425 Workplace Review Mobile](https://github.com/bounswe/bounswe2025group4/pull/425)  
+  - Reviewer: [#448 resume file upload endpoint](https://github.com/bounswe/bounswe2025group4/pull/448)  
+  - Reviewer: [#468 Created required tests for Workplace Page](https://github.com/bounswe/bounswe2025group4/pull/468)  
   
 - Additional information:  
   - Created the Mobile Demo Plan and the Mobile Demo Cases for the MVP during the lab sessions. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)  
