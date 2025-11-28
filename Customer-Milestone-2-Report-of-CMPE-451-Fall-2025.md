@@ -371,13 +371,50 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 
 
 ### 3.3. Sezer Çot
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
+- **Responsibilities:** During Customer Milestone 2, I was a member of the backend development team, focused entirely on the **Mentorship Module**. My primary responsibility was the implementation of the backend for this module, This included defining and implementing **RESTful endpoints** for mentorship management, developing the core business logic for all features, and integrating the real-time chat messaging feature using **WebSockets**. I also developed the related controllers for both standard HTTP requests and WebSocket communication, ensuring all necessary authorization/access control rules were correctly applied. I was responsible for coordinating data structures (DTOs) with the frontend and mobile teams and maintaining high code quality and test coverage for the module.
+
+- **Main contributions:**  My principal contribution for this milestone was the end-to-end development of the Mentorship Module, covering all critical backend workflows:
+
+    * **Mentor/Mentee Management:** I developed the full lifecycle management for **Mentor Profiles** (creation, retrieval, update, deletion) and implemented the logic for searching and viewing **Mentor Details**.
+    * **Mentorship Request and Review Flows:** I implemented the complete flow for **creating mentorship requests**, **mentor response** (accept/reject), and the subsequent **completion/closure of mentorship sessions**.
+    * **Resume Review Functionality:** I integrated the ability for users to **upload and retrieve resume files** associated with a review, and exposed endpoints for fetching **resume review details**.
+    * **Rating and Feedback System:** I implemented the backend logic for **rating a mentor** following the completion of a mentorship.
+    * **Real-time Communication Integration:** I successfully developed and integrated the **real-time chat messaging feature**, including the **WebSocket controller** and logic to **create conversations** for each new resume review, along with the functionality for **saving, broadcasting, and retrieving message history**.
+    * **Testing and Stability (Mentorship Core):** I developed and implemented **unit tests** for all service logic within the core mentorship features (excluding chat). Furthermore, I developed **integration tests** covering all **RESTful controller endpoints** for the Mentorship Module to validate end-to-end data flow and interaction with the database.
+    * **Team Collaboration:** I worked with the members who are handling mentorship for the mobile and frontend teams , adapting **DTOs and related backend structures** based on their feedback to ensure an efficient user experience across all platforms. Additionally, I discussed within backend team members to clarify requirements and align on technical decisions for the Mentorship Module
+
+- **Code-related significant issues:**  
+  - Assignee: [#256 Implement Mentor Endpoints at Backend](https://github.com/bounswe/bounswe2025group4/issues/256) 
+  - Assignee: [#373 Separate Authentication Features by Environment](https://github.com/bounswe/bounswe2025group4/issues/373)  
+  - Assignee: [#404 Add Unit & Integration Tests for Mentorship Module ](https://github.com/bounswe/bounswe2025group4/issues/404)  
+  - Assignee: [#426 Fix duplicate enum constant in ErrorCode.java](https://github.com/bounswe/bounswe2025group4/issues/426)  
+  - Assignee: [#440 Mentee Mentorship Status Filtering Issue](https://github.com/bounswe/bounswe2025group4/issues/440)  
+  - Reviewer: [#455 Forum Unit Tests (with all sub-issues)](https://github.com/bounswe/bounswe2025group4/issues/455)
+  - Reviewer: [#417 Implement Non-Profit Jobs Support for Job API](https://github.com/bounswe/bounswe2025group4/issues/417)
+
+- **Non-code-related significant issues:**  
+  - Assignee: [#445 Separate Authentication Features by Environment (includes a few code, but it is mainly an environment-based authentication design)](https://github.com/bounswe/bounswe2025group4/issues/445)  
+
+- **Pull requests created, merged, or reviewed:**
+  - Created & Merged: [#379 Feat/373 separate auth feat](https://github.com/bounswe/bounswe2025group4/pull/379)  
+  - Created & Merged: [#390 Feat/256 implement mentor endpoints](https://github.com/bounswe/bounswe2025group4/pull/390)  
+  - Created & Merged: [#427 Remove duplicate REVIEW_NOT_FOUND enum constant in ErrorCode](https://github.com/bounswe/bounswe2025group4/pull/427)  
+  - Created & Merged: [#448 Feat/440 resume file upload endpoint](https://github.com/bounswe/bounswe2025group4/pull/448)
+  - Created & Merged: [#464 fix: removed mr.status = 'ACCEPTED' filter](https://github.com/bounswe/bounswe2025group4/pull/464)
+  - Created & Merged: [#466 test: add unit tests for MentorshipServiceImpl (entire mentorship module (excludes chat))](https://github.com/bounswe/bounswe2025group4/pull/466)
+  - Reviewed: [#456 feat: forum](https://github.com/bounswe/bounswe2025group4/pull/456)  
+  - Reviewed: [#375 Feat/255 workplace endpoints](https://github.com/bounswe/bounswe2025group4/pull/375)  
+
+- **Conflict:**  
+  - I encountered a conflict while merging [PR: #390](https://github.com/bounswe/bounswe2025group4/pull/390) due to the use of the same enum. I resolved it through [PR: #426](https://github.com/bounswe/bounswe2025group4/issues/426).
+
+- **Additional information:**  
+  - I collaborated continuously with the frontend and mobile teams to align DTO structures, validation rules, and API behavior for the Mentorship Module across platforms.
+  - I coordinated closely with QA to validate mentorship workflows end-to-end, am assisting in creating test scenarios and resolving backend-related issues quickly.
+  - I designed the real-time messaging workflow, contributing to decisions on WebSocket channel structure, message persistence strategies, and scalability considerations.
+  - I contributed to improving team productivity by sharing backend insights during cross-team standups.
+
+
 
 ### 3.4. Enver Eren
 - **Responsibilities:** During Customer Milestone 2, I worked in the backend development team. My main responsibility was implementing the backend side of the **Workplace feature**, including its endpoints, business logic, and related authorization rules. I also ensured smooth coordination with the frontend and mobile teams and contributed to maintaining code quality and test coverage.
