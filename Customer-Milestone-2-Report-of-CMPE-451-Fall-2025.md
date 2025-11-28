@@ -50,10 +50,7 @@
    - 3.11. [Gökberk Yavuz](#311-gökberk-yavuz)  
 
 4. [Pre-release of the Software](#4-pre-release-of-the-software)  
-   - 4.1. [Repository Structure and Branching Policy](#41-repository-structure-and-branching-policy)  
-   - 4.2. [Containerization and Deployment](#42-containerization-and-deployment)  
-   - 4.3. [Pre-release 0.2.0-beta](#43-pre-release-020-beta)  
-   - 4.4. [Build and Run Instructions](#44-build-and-run-instructions)
+   - 4.1. [Pre-release 0.2.0-beta](#41-pre-release-020-beta) 
 
 ---
 
@@ -569,15 +566,6 @@ I implemented the comprehensive **Job Filtering System** on mobile, allowing use
 ---
 
 ## 4. Pre-release of the Software
-
-### 4.1. Repository Structure and Branching Policy
-<!-- Fill -->
-
-### 4.2. Containerization and Deployment
-<!-- Fill -->
-
-### 4.3. Pre-release 0.2.0-beta
-<!-- Fill -->
-
-### 4.4. Build and Run Instructions
-<!-- Fill -->
+### 4.1. Pre-release 0.2.0-beta
+- [Ethica Jobs:0.2.0-beta](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-2_cmpe451-fall2025)
+- The pre-release has been prepared according to the milestone requirements, including containerization, environment configuration, and deployment readiness. All build and run instructions for the backend, web, and mobile applications—along with Docker setup, environment variable examples, and both development/production workflows—are documented in the project’s root [README](https://github.com/bounswe/bounswe2025group4/blob/main/README.md)
