@@ -290,20 +290,14 @@ I was responsible for developing major frontend features for Milestone 2, includ
 I implemented the complete Workplace Review flow, including Job post creation, application review, creation of workplaces, joining and managing the workplaces as well as review and rating module. I have also built the dynamic ReportModal component reused across profiles, forum, workplaces, and job listings. I refactored job-related pages to match new backend workplace-based endpoints, and updated filtering and caching behavior. I also improved testing by introducing mock-i18n and label-based access in React Testing Library. This refactor delayed the development process much as it broke pretty much every test we have but the result was an extensible testing framework as we needed to append translations for the tests for each test we wrote. Throughout the milestone, I coordinated the planning of frontend tasks, performed extensive code reviews, and maintained stable development and deployment workflows.
 
 - Code-related significant issues:
-
-  - Assignee: [#457 Fix Job Creation Flow After Workplace API Changes](https://github.com/bounswe/bounswe2025group4/issues/457)
-  - Assignee: [#436 Integrate Community Dashboard into Frontend Home Page](https://github.com/bounswe/bounswe2025group4/issues/436)
-  - Assignee: [#433 Unit & Integration Tests for Workplace Module (Profile, Reviews, Creation & Joining Flows)](https://github.com/bounswe/bounswe2025group4/issues/433)
+  - Assignee: [#370 Workplace Review Feature – Frontend Development](https://github.com/bounswe/bounswe2025group4/issues/370)
   - Assignee: [#432 Selenium E2E Test – Employer Creates Workplace & Submits Review to Another Workplace](https://github.com/bounswe/bounswe2025group4/issues/432)
   - Assignee: [#430 Frontend Report System Overhaul (Modular Dynamic Report Modal)](https://github.com/bounswe/bounswe2025group4/issues/430)
-  - Assignee: [#403 Implement Unit Tests for Employer Dashboard and Job Management Pages](https://github.com/bounswe/bounswe2025group4/issues/403)
-  - Assignee: [#393 Integrate Workplace Feature into Job Posts & Applications (Frontend)](https://github.com/bounswe/bounswe2025group4/issues/393)
-
-  - Assignee: [#370 Workplace Review Feature – Frontend Development](https://github.com/bounswe/bounswe2025group4/issues/370)
-  - Assignee: [#280 Implement Toast Notification Provider](https://github.com/bounswe/bounswe2025group4/issues/280)
 
 - Non-code-related significant issues:
-  - Organized Milestone 2 planning, breakdown of frontend tasks, and demo preparation [Demo Preperation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+  - Reviewed: [#419 Frontend Dockerfile](https://github.com/bounswe/bounswe2025group4/issues/419) Creating the dockerfile for the frontend app was essential to include it in the compose file.
+  - Reviewed: [#377 Design Non-Profit Page](https://github.com/bounswe/bounswe2025group4/issues/377) Creating the feature recommended in the feedback.
+  - Reviewed: [#458 Profile Tests](https://github.com/bounswe/bounswe2025group4/issues/458) Testing an integral page like Profile is essential.
 
 - Pull requests created, merged, or reviewed:
   - Created & Merged: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)
