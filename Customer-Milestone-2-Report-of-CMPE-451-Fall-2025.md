@@ -669,6 +669,67 @@ I implemented the comprehensive **Job Filtering System** on mobile, allowing use
 ---
 
 ## 4. Pre-release of the Software
-### 4.1. Pre-release 0.2.0-beta
-- [Ethica Jobs:0.2.0-beta](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-2_cmpe451-fall2025)
-- The pre-release has been prepared according to the milestone requirements, including containerization, environment configuration, and deployment readiness. All build and run instructions for the backend, web, and mobile applications—along with Docker setup, environment variable examples, and both development/production workflows—are documented in the project’s root [README](https://github.com/bounswe/bounswe2025group4/blob/main/README.md)
+
+### 4.1. Repository Structure and Branching Policy
+
+We maintain a three-tier environment strategy to ensure stability and quality assurance:
+
+* **Production (`main`):** The stable release branch. Pushes to `main` automatically deploy the Backend to **Google Cloud Run** and the Frontend to **Cloudflare Pages (Production)**.
+
+* **Test (PRs to `dev`):** A transient testing environment. When a Pull Request is opened against the `dev` branch, a preview deployment is triggered (Cloud Run Revision / Cloudflare Preview) to allow for functional testing before merging.
+
+* **Development (`dev`):** The active integration branch where feature branches are merged.
+
+* **Feature Branches:** Naming convention `feat/<issue-id>-<description>`.
+
+### 4.2. Containerization and Deployment
+
+To satisfy the milestone requirements and ensure consistent behavior across all developer machines, we have containerized the stack using **Docker** and **Docker Compose**.
+
+1. **Backend:** A Dockerfile builds the Spring Boot application (Java 21) and runs it in a lightweight container.
+
+2. **Frontend:** Containerized using a multi-stage build (Node.js for building, Nginx for serving static files).
+
+3. **Mobile (Web Preview Strategy):**
+   To allow evaluators to test the mobile application without needing complex Android Emulators or local SDK setups, we containerize the **Flutter Web** version of the mobile app. This runs the mobile interface in a browser container alongside the backend, ensuring the "runnable" requirement is met instantly via Docker Compose.
+
+4. **Database:** A PostgreSQL 17 container is included in the composition to provide a fresh, isolated database for local testing.
+
+### 4.3. Pre-release 0.2.0-beta
+
+* **Release Name:** 0.2.0-beta
+
+* **Tag:** `customer-milestone-2_cmpe451-fall2025`
+
+* **Download:** [Ethica Jobs: 0.2.0-beta](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-2_cmpe451-fall2025)
+
+* **Release Notes:** This release includes major feature updates across the Jobboard Mobile App and Backend–Frontend ecosystem, focusing on improving job discovery, ethical transparency, user engagement, and mentorship workflows.
+
+Detailed step-by-step instructions are provided in the [Root README](https://github.com/bounswe/bounswe2025group4/blob/main/README.md).
+
+**Option A: Run the Full Stack (Docker Compose)**
+This is the recommended method for evaluation. It spins up the Backend, Frontend, Database, and the Mobile App (running in Web Mode) simultaneously:
+
+```bash
+docker compose up --build
+```
+* Frontend: http://localhost:5173
+
+* Mobile (Web View): http://localhost:8081
+
+* Backend API: http://localhost:8080
+
+**Option B:*** Build the .apk: 
+Prerequisites:
+
+* Android Studio + SDK + Build-Tools installed.
+
+* ANDROID_HOME environment variable configured.
+
+* Configure API URL: Set the API_BASE_URL environment variable to point to your backend (local or deployed)
+
+```bash
+cd apps/jobboard-mobile/android
+./gradlew assembleRelease
+```
+Output: The unsigned APK will be generated at: apps/jobboard-mobile/android/app/build/outputs/apk/release/app-release.apk
