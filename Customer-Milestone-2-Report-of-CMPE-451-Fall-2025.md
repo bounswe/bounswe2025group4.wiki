@@ -157,10 +157,10 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 
 ### 2.3. Evaluation of Deliverables and Impact on Project Plan
 
-*   **Quality of Deliverables:** The **Mentorship System** is more robust than originally planned, featuring a state-machine approach to handle various application statuses (Pending, Approved, Rejected, Completed). The **Forum** successfully handles nested data structures for comments.
-*   **Impact on Timeline:** The **Frontend Refactor** (Tanstack Query migration) consumed approximately 15% more time than allocated due to the learning curve and the need to rewrite existing Job/Profile logic.
-*   **Plan Deviation:** Consequently, the **Notification UI** implementation was pushed to the post-milestone sprint. However, the time invested in the refactor has drastically reduced debugging time for state synchronization issues, effectively "buying back" time for the final phase.
-*   **Correction Strategy:** The team has adjusted the final sprint plan to parallelize the Notification UI development with the Recommendation Engine logic to ensure on-time delivery.
+*   **Quality of Deliverables:** The **Mentorship System** is more robust than originally planned, featuring a state-machine approach to handle various application statuses (Pending, Approved, Rejected, Completed). The **Workplace** feature was planned from scratch in this iteration, and solved lots of logical problems about job posts and the way both employers and employees interact with them.
+*   **Impact on Timeline:** New modules consumed approximately 15% more time than allocated due to the flow changes they cause in existing parts of the application.
+*   **Plan Deviation:** Consequently, the **Tanstack Query Refactor** and **Real Time Chat** was pushed to the final sprint. However, the time invested in the refactor has drastically reduced debugging time for state synchronization issues, effectively "buying back" time for the final phase.
+*   **Correction Strategy:** The team has adjusted the final sprint plan to parallelize the Notification UI development with the Activity Streams logic to ensure on-time delivery.
 
 ---
 
@@ -168,11 +168,10 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 
 | Tool / Process | Usage | Evaluation |
 | :--- | :--- | :--- |
-| **Tanstack Query** | Frontend Data Fetching | **Highly Effective.** solved issues with stale data and reduced network request volume by ~40%. |
 | **React Hook Form + Zod** | Form Validation | **Effective.** Essential for the complex Mentorship Application forms, ensuring data validity before API calls. |
 | **GitHub Actions** | CI/CD | **Stable.** Automated deployments to Cloud Run and Cloudflare Pages allowed for rapid iteration and testing. |
 | **Strict Code Review** | Process | **Crucial.** We enforced a "2-approval" rule for PRs touching core logic (Auth, Mentorship), which significantly reduced regression bugs in M2. |
-| **Mock Data Generators** | Testing | **Helpful.** Allowed the frontend team to build the Forum UI before the backend endpoints were fully finalized. |
+| **Vitest + Selenium** | Testing | **Necessary**, we have seen that writing tests can lead to insights about the missing or broken features that we do not notice. |
 
 ---
 
@@ -200,7 +199,7 @@ This milestone focused on the **Community** and **Administration** domains of th
 #### 2.6.2. Plan for Completing the Project
 The final phase (Milestone 3 / Final Release) will focus on:
 1.  **Notification System:** Finalizing the UI for push notifications.
-2.  **Recommendation Engine:** Implementing a content-based filtering algorithm to suggest jobs and mentors.
+2.  **Forum System:** Creating a way for the users to interact with each other while keeping things domain specific.
 3.  **Testing & Polish:** Increasing test coverage to >80% and conducting User Acceptance Testing (UAT) with external students.
 4.  **Documentation:** Finalizing the User Manual and API documentation.
 
