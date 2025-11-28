@@ -145,12 +145,21 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 
 ### 2.2. List and Status of Project Deliverables
 
-| Deliverable | Description | Status | Remarks |
-| :--- | :--- | :--- | :--- |
+| Deliverable                     | Description                                                                                                        | Status         | Remarks                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------- | -------------------------------------------------- |
+| **Backend (Spring Boot)**       | Provides all API endpoints for jobs, users, profiles, and authentication. Deployed via GitHub Actions -> Cloud Run. | ✅ Completed    | Stable and live in production.                     |
+| **Web Frontend (React + Vite)** | Main user-facing portal with localization, ethical filters, and application flow.                                  | ✅ Completed    | Deployed on Cloudflare Pages.                      |
+| **Mobile App (Android)**        | React Native/Gradle-based `.apk` for job seekers and mentors.                                                      | ✅ Completed    | Tested on emulator and devices.                    |
+| **Authentication System**       | JWT-based system with email verification, password reset, and secure token storage.                                | ✅ Completed    | Verified end-to-end.                               |
+| **Profile Management**          | Editable profiles with avatars, skills, and experience, stored on Google Cloud Storage.                            | ✅ Completed    | Tested with mock data and production.              |
+| **Job Management**              | Job creation, update, and delete (employer), and application submission (job seeker).                              | ✅ Completed    | Fully integrated with auth and profile modules.    |
+| **CI/CD Pipeline**              | Automated builds and deployments for backend & frontend; manual merging for production pushes.                               | ✅ Completed    | |
+| **Project Documentation**       | README and milestone reports.                                                                                     | ✅ Completed    | Updated with every release.                        |
 | **Mentorship System** | Full workflow for applying to be a mentor, searching mentors, and requesting resume reviews. | ✅ Completed | Integrated across Web and Mobile excluding the real time chat system. |
 | **Workplace Review** | Migration from string based companies to workplaces in the job posts, workplace creation, joining management flows. | ✅ Completed | Integrated across Web and Mobile apps. |
 | **Forum** | A community forum where users will share their opinions and interact. | ⚙️ In Progress | Backend endpoints are ready; UI integration is scheduled for the next sprint. |
 | **Moderation** | Report and administration system. | ⚙️ In Progress | Report UI for the frontend has established, administration and backend integration is scheduled for the next sprint. |
+| **Notification System** | Centralized system for delivering alerts and updates (mentor requests, job activity, moderation events) across all platforms. | ⚙️ In Progress | Backend event triggers are almost ready; UI integration in progress.|
 | **Automated Testing Suite** | Unit and Integration tests for core logic. | ⚙️ In Progress | Coverage has reached ~60%; target is 80% by release. |
 
 ---
