@@ -139,8 +139,7 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 | :--- | :--- | :--- |
 | **Community Engagement** | The M1 prototype felt "empty" and lacked mechanisms for user-to-user interaction, which is critical for a networking platform. | **Action:** We prioritized the development of the **Mentorship** and **Forum** modules to foster community interaction. <br> **Reflection:** Technical stability is not enough; the "human element" is essential for the product's value proposition. |
 | **Moderation & Safety** | Concerns were raised about unmoderated content in a professional setting. How will the platform prevent spam or toxic behavior? | **Action:** We implemented a comprehensive **Admin Dashboard** and a "Report Content" workflow. <br> **Reflection:** Trust is a functional requirement. Security features must be user-facing (reporting tools), not just backend-facing. |
-| **Data Persistence** | Questions arose regarding how complex data structures, specifically resume feedback and mentorship history, would be stored and accessed. | **Action:** We refined the database schema to handle structured feedback and file attachments efficiently, ensuring data integrity. |
-| **UI Responsiveness** | While functional, some transitions felt sluggish during data loading. | **Action:** We migrated the frontend data fetching layer to **Tanstack Query**, implementing aggressive caching and background refetching to improve perceived performance. |
+| **Discover Jobs** | Job module was fully functional but customer indicated that we must offer some opportunities for the users who do not know specifically what they are looking for. | **Action:** We have integrated a new feature called non-profit workplaces and jobs to ensure we offer the users who does not want to directly search for jobs but still do something beneficial to the society. |
 
 ---
 
@@ -148,12 +147,10 @@ Following the presentation of the Milestone 1 prototype, the customer provided s
 
 | Deliverable | Description | Status | Remarks |
 | :--- | :--- | :--- | :--- |
-| **Mentorship System** | Full workflow for applying to be a mentor, searching mentors, and requesting resume reviews. | ✅ Completed | Integrated across Web and Mobile. |
-| **Networking Forum** | Categorized discussion boards allowing thread creation, commenting, and sorting. | ✅ Completed | Includes rich text support. |
-| **Admin Dashboard** | Protected interface for administrators to manage users, review reports, and ban accounts. | ✅ Completed | Implements Role-Based Access Control (RBAC). |
-| **Frontend Architecture Refactor** | Migration from local state (useEffect) to Server State management (Tanstack Query). | ✅ Completed | Significantly reduced boilerplate code and improved caching. |
-| **Mobile Feature Parity** | Porting Forum and Mentorship functionalities to the Android application. | ✅ Completed | The mobile app now matches the web feature set. |
-| **Notification Infrastructure** | Backend support for real-time alerts (Socket.io/Push). | ⚙️ In Progress | Backend logic is ready; UI integration is scheduled for the next sprint. |
+| **Mentorship System** | Full workflow for applying to be a mentor, searching mentors, and requesting resume reviews. | ✅ Completed | Integrated across Web and Mobile excluding the real time chat system. |
+| **Workplace Review** | Migration from string based companies to workplaces in the job posts, workplace creation, joining management flows. | ✅ Completed | Integrated across Web and Mobile apps. |
+| **Forum** | A community forum where users will share their opinions and interact. | ⚙️ In Progress | Backend endpoints are ready; UI integration is scheduled for the next sprint. |
+| **Moderation** | Report and administration system. | ⚙️ In Progress | Report UI for the frontend has established, administration and backend integration is scheduled for the next sprint. |
 | **Automated Testing Suite** | Unit and Integration tests for core logic. | ⚙️ In Progress | Coverage has reached ~60%; target is 80% by release. |
 
 ---
