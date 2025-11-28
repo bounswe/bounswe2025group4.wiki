@@ -514,13 +514,41 @@ I implemented the complete non profit jobs flow. Created a separate flow from th
   - **Reviewed:** [#466 test: add unit tests for MentorshipServiceImpl](https://github.com/bounswe/bounswe2025group4/pull/466) (Implemented unit tests for Mentorship Service)
 
 ### 3.7. Hande Karabul
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information: 
+
+- **Responsibilities:**  
+  During Customer Milestone 2, I worked in the frontend team. My main responsibility was implementing the **Mentorship module**, including mentor profiles, mentorship requests, mentor request management, My Mentorships, Resume Review, and chat integration. I handled complete frontend–backend integration, fixed navigation and state management issues, ensured localization (EN/TR/AR) including RTL behavior, and contributed to improving the Job Seeker Jobs page with test coverage and translation fixes.
+
+- **Main contributions:**  
+  I implemented the full Mentorship flow: the Mentorship Directory, Mentor Profile Page, Mentorship Request Page, My Mentorships Page, Mentor Requests Page, and Resume Review Page. I updated UI/UX elements, added loading/error/empty states, refactored outdated fields, and integrated all pages with the backend APIs.  
+  I also contributed to the Jobs page by improving test coverage, ensuring search/filter behavior was correct, and fixing localization issues. Additionally, I ensured chat functionality (WebSocket-based) aligned with mentorship workflows.
+
+- **Code-related significant issues:**  
+  - Assignee: [#439 Mentorship Feature – Frontend–Backend Integration](https://github.com/bounswe/bounswe2025group4/issues/439)  
+  - Assignee: [#276 Design Chat Thread Page](https://github.com/bounswe/bounswe2025group4/issues/276)  
+  - Assignee: [#408 Tests: Jobs Page (Job Seeker View)](https://github.com/bounswe/bounswe2025group4/issues/408)
+
+- **Non-code-related significant issues:**  
+  - Reviewed: [#370 Workplace Review Feature – Frontend Development](https://github.com/bounswe/bounswe2025group4/issues/370)  
+  - Reviewed: [#280 Toast Notification Provider](https://github.com/bounswe/bounswe2025group4/issues/280)  
+  - Reviewed: [#445 Mentee Mentorship Status Filtering Issue](https://github.com/bounswe/bounswe2025group4/issues/445)
+
+- **Pull requests created, merged, or reviewed:**  
+
+  **Created & Merged:**  
+  - [#369 Mentor Profile System](https://github.com/bounswe/bounswe2025group4/pull/369)  
+  - [#385 Mentorship Chat Mock Experience](https://github.com/bounswe/bounswe2025group4/pull/385)  
+  - [#459 Mentorship Features Implementation](https://github.com/bounswe/bounswe2025group4/pull/459)  
+
+  **Reviewed:**  
+  - [#464 Fix/445 Mentee Mentorship Status Filtering](https://github.com/bounswe/bounswe2025group4/pull/464)  
+
+- **Conflict notes (if any):**  
+  - Mentor profile, mentorship DTOs, and WebSocket message structures changed during backend integration; resolved by updating type definitions and refactoring affected components.  
+  - Localization updates across mentorship pages created merge conflicts; resolved by consolidating translation keys and rebasing on the latest dev branch.  
+  - Chat page experienced re-render loops due to dependency issues; resolved by restructuring `useEffect` dependencies and stabilizing room/message loading.
+
+- **Additional information:**  
+  I actively participated in milestone discussions and collaborated closely with backend and mobile teams to ensure mentorship flows behaved consistently across platforms. I also supported frontend stability by reviewing key features such as workplace review and toast notifications.
   
 ### 3.8. Burcu Kılıç
 - Responsibilities: I worked in the mobile team. During Customer Milestone 2, I was mainly working on developing the mobile side of the 'Mentorship' functionalities, such as UI changes, added functions in the API service and the provider, creating a flow and communicating with the backend team for the creation of necessary endpoints.  
