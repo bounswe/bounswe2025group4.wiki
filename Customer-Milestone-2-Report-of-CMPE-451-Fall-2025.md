@@ -477,7 +477,6 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
   - Assignee: [#288 Completion of Workplace Review Page](https://github.com/bounswe/bounswe2025group4/issues/288)
   - Assignee: [#405 Create Unit Test for Font Size Provider](https://github.com/bounswe/bounswe2025group4/issues/405)
   - Assignee: [#467 Widget tests for the Workplace feature pages](https://github.com/bounswe/bounswe2025group4/issues/467)  
-  - Reviewer: [#420 Create Mobile Dockerfile](https://github.com/bounswe/bounswe2025group4/issues/420)  
 
 - Non-code-related significant issues:  
   - Assignee: [#374 Create Lab 5 Meeting Notes](https://github.com/bounswe/bounswe2025group4/issues/374) 
