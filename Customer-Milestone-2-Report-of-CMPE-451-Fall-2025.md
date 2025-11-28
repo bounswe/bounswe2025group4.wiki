@@ -44,8 +44,8 @@
    - 3.5. [İsmail Tarık Erkan](#35-ismail-tarık-erkan)  
    - 3.6. [Asaf Kanlıpıçak](#36-asaf-kanlıpıçak)  
    - 3.7. [Hande Karabul](#37-hande-karabul)  
-   - 3.8. [Ömer Faruk Koramaz](#38-ömer-faruk-koramaz)  
-   - 3.9. [Burcu Kılıç](#39-burcu-kılıç)  
+   - 3.8. [Burcu Kılıç](#38-burcu-kılıç)
+   - 3.9. [Ömer Faruk Koramaz](#39-ömer-faruk-koramaz)   
    - 3.10. [Burak Tigin](#310-burak-tigin)  
    - 3.11. [Gökberk Yavuz](#311-gökberk-yavuz)  
 
@@ -392,16 +392,7 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 - Conflict notes (if any):  
 - Additional information: 
 
-### 3.8. Ömer Faruk Koramaz
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information:  
-
-### 3.9. Burcu Kılıç
+### 3.8. Burcu Kılıç
 - Responsibilities: I worked in the mobile team. During Customer Milestone 2, I was mainly working on developing the mobile side of the 'Mentorship' functionalities, such as UI changes, added functions in the API service and the provider, creating a flow and communicating with the backend team for the creation of necessary endpoints.
 
 - Main contributions: In this milestone, I was mainly responsible for the mentorship functionalities, which are sending mentor requests, becoming a mentor, listing mentors, accepting/rejecting a mentorship request, canceling/completing a mentorship process, and rating a mentor. I also created unit tests for the theme provider I developed. Additionally, I communicated with the backend and the frontend team to smoothly operate on the mentorship functionalities. I also created the demo cases and the demo plan for the mobile demo in the customer milestone 2.  
@@ -429,6 +420,15 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
 - Additional information:  
   - Created the Mobile Demo Plan and the Mobile Demo Cases for the MVP during the lab sessions. [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)  
   - Actively participated in all discussions in the lab meetings, and coordinated between the frontend and backend teams for the operation of functionalities.  
+
+### 3.9. Ömer Faruk Koramaz
+- Responsibilities:  
+- Main contributions:  
+- Code-related significant issues:  
+- Non-code-related significant issues:  
+- Pull requests created, merged, or reviewed:  
+- Conflict notes (if any):  
+- Additional information:  
 
 ### 3.10. Burak Tigin
 - Responsibilities:  
