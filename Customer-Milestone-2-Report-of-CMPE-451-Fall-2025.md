@@ -514,7 +514,7 @@ I implemented the complete non profit jobs flow. Created a separate flow from th
 
   - **Created & Merged:** [#447 Test/397 profile](https://github.com/bounswe/bounswe2025group4/pull/447) (Implemented unit tests for the Profile module)
 
-  - **Reviewed:** [#466 test: add unit tests for MentorshipServiceImpl](https://github.com/bounswe/bounswe2025group4/pull/#466) (Implemented unit tests for Mentorship Service)
+  - **Reviewed:** [#466 test: add unit tests for MentorshipServiceImpl](https://github.com/bounswe/bounswe2025group4/pull/466) (Implemented unit tests for Mentorship Service)
 
 ### 3.7. Hande Karabul
 - Responsibilities:  
