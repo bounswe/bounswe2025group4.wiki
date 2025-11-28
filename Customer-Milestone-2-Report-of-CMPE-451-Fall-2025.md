@@ -719,7 +719,7 @@ docker compose up --build
 
 * Backend API: http://localhost:8080
 
-**Option B:*** Build the .apk: 
+**Option B:** Build the .apk: 
 Prerequisites:
 
 * Android Studio + SDK + Build-Tools installed.
