@@ -106,7 +106,7 @@
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90IsmailTarikErkan)
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90%C3%96merFarukKoramaz)
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90AsafKanlipicak)
-- [Mehmet Batuhan Çok]()
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90SezerCot)
 ### 1.5. Week 9 (11.17)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
@@ -118,7 +118,7 @@
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90IsmailTarikErkan)
 - [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90%C3%96merFarukKoramaz)
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90AsafKanlipicak)
-- [Mehmet Batuhan Çok]()
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90SezerCot)
 ### 1.6. Additional Meeting Notes
 - [2. Term - Meeting #5](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%235)
