@@ -239,13 +239,36 @@
 - Additional information:  
 
 ### 3.4. Enver Eren
-- Responsibilities:  
-- Main contributions:  
-- Code-related significant issues:  
-- Non-code-related significant issues:  
-- Pull requests created, merged, or reviewed:  
-- Conflict notes (if any):  
-- Additional information: 
+- **Responsibilities:** During Customer Milestone 2, I worked in the backend development team. My main responsibility was implementing the backend side of the **Workplace feature**, including its endpoints, business logic, and related authorization rules. I also ensured smooth coordination with the frontend and mobile teams and contributed to maintaining code quality and test coverage.
+
+- **Main contributions:**  My principal contribution for this milestone was the end-to-end development of the **Workplace Feature**, covering all major backend workflows such as workplace management, review and reply flows, rating computations, employer management, and reporting mechanisms. I also implemented a full testing setup for the workplace feature, covering unit tests for service logic and integration tests for all controller endpoints. Additionally, I collaborated closely with the frontend and mobile teams, applying their feedback to implement several improvements and fixes across DTOs and related backend structures for workplace feature.
+
+- **Code-related significant issues:**  
+  - Assignee: [#255 Implement /workplace/ endpoints for workplace review functionality (with sub-issues)](https://github.com/bounswe/bounswe2025group4/issues/255)  
+  - Reviewer: [#383 Integrate Workplaces Into Job Implementation](https://github.com/bounswe/bounswe2025group4/issues/383)
+  - Reviewer: [#417 Implement Non-Profit Jobs Support for Job API](https://github.com/bounswe/bounswe2025group4/issues/417)
+
+- **Non-code-related significant issues:**  
+  - Reviewer: [#373 Separate Authentication Features by Environment](https://github.com/bounswe/bounswe2025group4/issues/373) – Reviewed the environment-based authentication design to ensure strict security in production while simplifying flows in development and test environments, so they do not hinder the development process.
+
+- **Pull requests created, merged, or reviewed:**
+  - Created & Merged: [#375 Feat/255-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/375)  
+  - Created & Merged: [#388 Refactor/387-workplace-endpoints](https://github.com/bounswe/bounswe2025group4/pull/388)  
+  - Created & Merged: [#424 Feat/423-review-limit-and-request-status](https://github.com/bounswe/bounswe2025group4/pull/424)  
+  - Created & Merged: [#435 Test/396-workplace-tests](https://github.com/bounswe/bounswe2025group4/pull/435)
+  - Reviewed: [#379 Feat/373-separate-auth-feat](https://github.com/bounswe/bounswe2025group4/pull/379)  
+  - Reviewed: [#384 Feat/370-workplace-review-frontend](https://github.com/bounswe/bounswe2025group4/pull/384)  
+  - Reviewed: [#392 Feat/383-job-endpoints-workplace-integration](https://github.com/bounswe/bounswe2025group4/pull/392)  
+  - Reviewed: [#422 Feat/417-backend-implement-non-profit-jobs](https://github.com/bounswe/bounswe2025group4/pull/422)
+  - Reviewed: [#427 Remove duplicate REVIEW_NOT_FOUND enum constant in ErrorCode](https://github.com/bounswe/bounswe2025group4/pull/427) – Reviewed the fix resolving a duplicate ErrorCode constant that conflicted with my earlier PR #424.
+  - Reviewed: [#428 Feat/253-backend-community-dashboard](https://github.com/bounswe/bounswe2025group4/pull/428)  
+  - Reviewed: [#442 Feat/430-report-system-frontend](https://github.com/bounswe/bounswe2025group4/pull/442)  
+  - Reviewed: [#447 Test/397-profile](https://github.com/bounswe/bounswe2025group4/pull/447)  
+  - Reviewed: [#461 Test/399-jobs-backend-test](https://github.com/bounswe/bounswe2025group4/pull/461)
+
+- **Additional information:**  
+  - Coordinated closely with the mobile and frontend teams throughout the development of the workplace feature, ensuring consistent behavior and smooth integration across platforms.
+  - Facilitated cross-team collaboration (frontend, mobile, backend) during the integration of workplace structures into the job module to maintain compatibility and unified system behavior.
 
 ### 3.5. İsmail Tarık Erkan
 - Responsibilities:  
