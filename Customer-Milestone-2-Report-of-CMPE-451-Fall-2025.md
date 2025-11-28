@@ -384,11 +384,11 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
   - Assignee: [#404 Add Unit & Integration Tests for Mentorship Module ](https://github.com/bounswe/bounswe2025group4/issues/404)  
   - Assignee: [#426 Fix duplicate enum constant in ErrorCode.java](https://github.com/bounswe/bounswe2025group4/issues/426)  
   - Assignee: [#440 Mentee Mentorship Status Filtering Issue](https://github.com/bounswe/bounswe2025group4/issues/440)  
-  - Reviewer: [#455 Forum Unit Tests (with all sub-issues)](https://github.com/bounswe/bounswe2025group4/issues/455)
+  - Reviewer: [#455 Forum Unit Tests](https://github.com/bounswe/bounswe2025group4/issues/455) - w/ all sub-issues
   - Reviewer: [#417 Implement Non-Profit Jobs Support for Job API](https://github.com/bounswe/bounswe2025group4/issues/417)
 
 - **Non-code-related significant issues:**  
-  - Assignee: [#445 Separate Authentication Features by Environment (includes a few code, but it is mainly an environment-based authentication design)](https://github.com/bounswe/bounswe2025group4/issues/445)  
+  - Assignee: [#445 Separate Authentication Features by Environment ](https://github.com/bounswe/bounswe2025group4/issues/445)  - It includes a few code, but it is mainly an environment-based authentication design
 
 - **Pull requests created, merged, or reviewed:**
   - Created & Merged: [#379 Feat/373 separate auth feat](https://github.com/bounswe/bounswe2025group4/pull/379)  
@@ -396,7 +396,7 @@ I actively participated in milestone meetings, demo preparation, and cross-team 
   - Created & Merged: [#427 Remove duplicate REVIEW_NOT_FOUND enum constant in ErrorCode](https://github.com/bounswe/bounswe2025group4/pull/427)  
   - Created & Merged: [#448 Feat/440 resume file upload endpoint](https://github.com/bounswe/bounswe2025group4/pull/448)
   - Created & Merged: [#464 fix: removed mr.status = 'ACCEPTED' filter](https://github.com/bounswe/bounswe2025group4/pull/464)
-  - Created & Merged: [#466 test: add unit tests for MentorshipServiceImpl (entire mentorship module (excludes chat))](https://github.com/bounswe/bounswe2025group4/pull/466)
+  - Created & Merged: [#466 test: add unit tests for MentorshipServiceImpl](https://github.com/bounswe/bounswe2025group4/pull/466) - For entire module (excluding chat)
   - Reviewed: [#456 feat: forum](https://github.com/bounswe/bounswe2025group4/pull/456)  
   - Reviewed: [#375 Feat/255 workplace endpoints](https://github.com/bounswe/bounswe2025group4/pull/375)  
 
