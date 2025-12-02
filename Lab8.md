@@ -31,3 +31,8 @@
 - I created [#480](https://github.com/bounswe/bounswe2025group4/issues/480) to revisit notification system requirements after coordination with the backend team.
 - I created [#477](https://github.com/bounswe/bounswe2025group4/issues/477) for the implementation of the notification system in the mobile application.
 - I participated in the mobile team meeting to discuss the roadmap and task distribution for the final sprint.
+
+## Mehmet Batuhan Çok
+- I contributed to [Acceptance Test Planning section of the Lab 8 report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) detailing how we will plan and structure our acceptance tests  for the Revisit Requirements section.
+- I contributed to backend and mobile team discussions on badges endpoints.  
+- I created the issue for implementing the new badges feature: [#478 – Implement Badges on Mobile App](https://github.com/bounswe/bounswe2025group4/issues/478)
