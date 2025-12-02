@@ -9,3 +9,14 @@
 - Contributed to the discussion in the mobile team for the rest requirements and with the backend and frontend team for the requirements for mentorship.
 - Contributed to the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
 - Created the issue for creating unit tests for the mentorship in mobile. [#482](https://github.com/bounswe/bounswe2025group4/issues/482)
+
+## Sezer Çot
+
+- I contributed to [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) for the Revisit Requirements section.
+- I contributed to frontend and mobile team discussions on notification system flow and endpoints.  
+- I created document-related issues for the **notification** and **mentorship** requirements:  
+  - [#476](https://github.com/bounswe/bounswe2025group4/issues/476)  
+  - [#480](https://github.com/bounswe/bounswe2025group4/issues/480)  
+- I am assigned to implement backend-related issues through final milestone for the **auth** and **notification** modules:  
+  - [#271](https://github.com/bounswe/bounswe2025group4/issues/271) 
+  - [#475](https://github.com/bounswe/bounswe2025group4/issues/475) 
