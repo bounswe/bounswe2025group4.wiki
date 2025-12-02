@@ -24,3 +24,10 @@
 ## İsmail Tarık Erkan
 - Contributed to the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
 - Created issue for Forum changes. [#479](https://github.com/bounswe/bounswe2025group4/issues/479)
+
+## Ömer Faruk Koramaz
+
+- I authored the **Revisit Requirements** section for the [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) report.
+- I created [#480](https://github.com/bounswe/bounswe2025group4/issues/480) to revisit notification system requirements after coordination with the backend team.
+- I created [#477](https://github.com/bounswe/bounswe2025group4/issues/477) for the implementation of the notification system in the mobile application.
+- I participated in the mobile team meeting to discuss the roadmap and task distribution for the final sprint.
