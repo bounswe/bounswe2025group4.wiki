@@ -2,7 +2,9 @@
 
 ## Gökberk Yavuz
 
-- Created the Current Compliance Status for the Lab 8: Requirements Review & Acceptance Planning Report.
+- Contributed to the mobile team discussion for the rest of the requirements.
+- Contributed to the [endpoint issue for the forum page](https://github.com/bounswe/bounswe2025group4/issues/479) by suggesting an update for response parameters.
+- Created the Current Compliance Status for the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 - Created [#475](https://github.com/bounswe/bounswe2025group4/issues/475) for the update of the register endpoint in backend.
 
 ## Burcu Kılıç
