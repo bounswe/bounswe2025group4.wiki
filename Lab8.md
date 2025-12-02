@@ -4,3 +4,14 @@
 
 - Created the Current Compliance Status for the Lab 8: Requirements Review & Acceptance Planning Report.
 - Created [#475](https://github.com/bounswe/bounswe2025group4/issues/475) for the update of the register endpoint in backend.
+
+## Sezer Çot
+
+- I contributed to [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) for the Revisit Requirements section.
+- I contributed to frontend and mobile team discussions on notification system flow and endpoints.  
+- I created document-related issues for the **notification** and **mentorship** requirements:  
+  - [#476](https://github.com/bounswe/bounswe2025group4/issues/476)  
+  - [#480](https://github.com/bounswe/bounswe2025group4/issues/480)  
+- I am assigned to implement backend-related issues through final milestone for the **auth** and **notification** modules:  
+  - [#271](https://github.com/bounswe/bounswe2025group4/issues/271) 
+  - [#475](https://github.com/bounswe/bounswe2025group4/issues/475) 
