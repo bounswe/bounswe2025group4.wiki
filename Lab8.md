@@ -20,3 +20,7 @@
 - I am assigned to implement backend-related issues through final milestone for the **auth** and **notification** modules:  
   - [#271](https://github.com/bounswe/bounswe2025group4/issues/271) 
   - [#475](https://github.com/bounswe/bounswe2025group4/issues/475) 
+
+## İsmail Tarık Erkan
+- Contributed to the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
+- Created issue for Forum changes. [#479](https://github.com/bounswe/bounswe2025group4/issues/479)
