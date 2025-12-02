@@ -48,3 +48,7 @@
 - I have contributed to the UX feedback and planned improvements part of the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning). I have also compiled our collaborative notes into markdown and placed it in the wiki.
 - I have been assigned for the issue [#480](https://github.com/bounswe/bounswe2025group4/issues/480)
 - I have created issue [#483](https://github.com/bounswe/bounswe2025group4/issues/483) about updating the mentorship flow.
+
+## Hande Karabul
+- I contributed to the [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- I took ownership of the frontend panel update issue by assigning it to myself [#275](https://github.com/bounswe/bounswe2025group4/issues/275)
