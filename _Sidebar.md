@@ -120,6 +120,7 @@
 - [11-10-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90EnverEren)
 - [11-17-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90EnverEren)
 - [11-24-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90EnverEren)
+- [12-01-EnverEren](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90EnverEren)
 
 
 </details>
