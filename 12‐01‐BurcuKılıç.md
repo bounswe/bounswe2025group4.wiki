@@ -1,0 +1,5 @@
+| No | Contribution                                                                                                             | Reference                                                                                                                                          |
+|----|--------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1  | Contributed to the [Lab 8: Requirements Review & Acceptance Planning Report]. |  [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)  |
+| 2  | Created the issue for creating unit tests for the mentorship in mobile.  | [#482](https://github.com/bounswe/bounswe2025group4/issues/482)  |
+| 3  | Worked on the implementations for the mentorship in mobile. | |
