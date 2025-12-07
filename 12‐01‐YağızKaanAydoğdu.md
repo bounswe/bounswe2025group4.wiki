@@ -1,0 +1,6 @@
+| No | Contribution | Reference | 
+|----|----|----|
+| 1  | I completed the frontend implementation for adding helpful count UI in workplace reviews. | Issue: [#485](https://github.com/bounswe/bounswe2025group4/issues/485), PR: [#486](https://github.com/bounswe/bounswe2025group4/pull/486)         | 
+| 2  | I reviewed the backend implementation of the helpful count for workplace reviews, ensuring all the required features are provided. | Issue: [#481](https://github.com/bounswe/bounswe2025group4/issues/481), PR: [#484](https://github.com/bounswe/bounswe2025group4/pull/484)         | 
+| 3  | I have completed the complete refactoring of the frontend project structure, ensuring a module based folder structure. I have updated all imports and ensured tests run correctly and all of them pass. | PR: [#487](https://github.com/bounswe/bounswe2025group4/pull/487)         | 
+| 4  | I have opened a PR about restructuring the header of the frontend, migrating to a module based dropdown structure. | PR: [#488](https://github.com/bounswe/bounswe2025group4/pull/488)         | 
