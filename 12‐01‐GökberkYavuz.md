@@ -1,0 +1,5 @@
+| No | Contribution                                                                                                             | Reference                                                                                                                                          |
+|----|--------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1  | Contributed to the endpoint issue for the forum page by suggesting an update for response parameters. | [#479](https://github.com/bounswe/bounswe2025group4/issues/479)  |
+| 2  | Created the issue for the update of the register endpoint in backend. | [#475](https://github.com/bounswe/bounswe2025group4/issues/475)  |
+| 3  | Created the Current Compliance Status for the Lab 8 | [Lab 8: Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)  |
