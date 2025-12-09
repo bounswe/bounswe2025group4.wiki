@@ -2,7 +2,7 @@
 
 ## İsmail Tarık Erkan
 - I participated in development of the demo scenarios and sample data to effectively demonstrate the new platform features delivered in this milestone.
-- I helped in creation of Demo Plan Timeline in [Milestone 3 Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
+- I helped in creation of Demo Plan Timeline in [Milestone 3 Demo Plan](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation).
 
 ## Enver Eren
 - I contributed to the Demo Plan section in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document by proposing which parts of the demo should run concurrently across mobile and web platforms.
