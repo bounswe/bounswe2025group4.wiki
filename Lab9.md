@@ -7,3 +7,7 @@
 ## Enver Eren
 - I contributed to the Demo Plan section in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document by proposing which parts of the demo should run concurrently across mobile and web platforms.
 - I actively contributed to the preparation of the demo flow for the user scenario named **Koray**, specifically in structuring and refining the demo plan in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation).
+
+## Gökberk Yavuz
+- Contributed to the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation). Especially big contributions to the Mobile Story part.
+- Created [#492](https://github.com/bounswe/bounswe2025group4/issues/492) for the update on Mentorship Request in Backend. 
