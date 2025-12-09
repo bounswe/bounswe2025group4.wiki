@@ -13,6 +13,7 @@
 - [Frontend Testing Suite Documentation](https://github.com/bounswe/bounswe2025group4/wiki/Frontend-Testing-Suite-Documentation)
 - [Lab7: Milestone 2 Demo Preperation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group4/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 
 ## 📦 Milestone Reports
 - [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group4/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
