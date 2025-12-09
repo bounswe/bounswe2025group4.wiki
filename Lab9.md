@@ -19,3 +19,7 @@
 
 ## Mehmet Batuhan Çok
 - I contributed to the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) by supporting the preparation and refinement of the mobile-side demo flow.
+
+## Yağız Kaan Aydoğdu
+- I contributed to the User Roles and Pre-Populated state sections in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document by proposing some user personas (like the employers of the Evil Corp) to demonstrate our features.
+- I actively contributed to the preparation of the demo flow for the user scenario named **Arda**, specifically in structuring and refining the demo plan in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation). Furthermore, I proposed an edge case data about banned users.
