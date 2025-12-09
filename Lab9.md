@@ -30,4 +30,4 @@
 - Participated in the discussions for the remaining requirements in the mobile team.
 
 ## Asaf Kanlıpıçak
-- I contributed to the Demo Data Strategy section in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document and joined the discussions on how should the pre-populated state be.
+- I contributed to the Demo Data Strategy section in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document and joined the discussions on how should the pre-populated state be to have realistic demo scenarios.
