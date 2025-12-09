@@ -28,3 +28,6 @@
 - Contributed to the Demo Plan for the milestone 3 [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation).  
 - Created the Lab 9 Meeting Notes [2. Term ‐ Meeting #9](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%239).  
 - Participated in the discussions for the remaining requirements in the mobile team.
+
+## Asaf Kanlıpıçak
+- I contributed to the Demo Data Strategy section in the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) document and joined the discussions on how should the pre-populated state be.
