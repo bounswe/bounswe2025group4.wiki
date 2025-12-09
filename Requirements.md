@@ -130,11 +130,12 @@ By integrating these features, the platform empowers individuals to build their 
 - **1.2.4.3** The system shall notify mentees when their mentorship application status changes (Pending → Approved/Rejected).  
 - **1.2.4.4** The system shall notify employers when they receive a new job application.  
 - **1.2.4.5** The system shall notify employees when their job application status changes (Pending → Approved/Rejected), including optional feedback from employers.  
-- **1.2.4.6** The system shall notify users when they receive comments, replies, or reports related to their forum posts or threads.  
+- **1.2.4.6** The system shall notify users when they receive comments, or reports related to their forum posts or threads.  
 - **1.2.4.7** The system shall notify users when they are awarded a badge (e.g., activity-based, top-rated mentor, top-rated company).  
 - **1.2.4.8** Notifications shall be accessible through a centralized notification center within the application, with real-time updates.  
 - **1.2.4.9** Notifications shall be stored persistently in the backend to ensure users can review past notifications.  
 - **1.2.4.10** Users shall be able to mark notifications as read/unread and clear them individually or in bulk.  
+- **1.2.4.11** The system shall notify users when they receive a new message.
 
 #### 1.2.5 Forum Management
 - **1.2.5.1** The system shall provide moderation tools for managing forum content.  
