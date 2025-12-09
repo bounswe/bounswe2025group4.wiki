@@ -15,7 +15,13 @@
 ## Ömer Faruk Koramaz
 
 - I actively participated in the development of the demo scenarios and created some pre-populated states for [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation). 
-- I discussed and refined notification requirements with Sezer. [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements) [#492](https://github.com/bounswe/bounswe2025group4/issues/492)
+- I discussed and refined notification requirements with Sezer. [Requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements) [#480](https://github.com/bounswe/bounswe2025group4/issues/480)
+
+## Sezer Çot
+
+- I contributed to building the demo scenarios and prepared several pre-populated states for [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation). 
+- I collaborated with Ömer to review and refine the [notification requirements](https://github.com/bounswe/bounswe2025group4/wiki/Requirements), referencing the documented specifications and [Issue: #480](https://github.com/bounswe/bounswe2025group4/issues/480)
+- I coordinated with the mobile and frontend teams to shape the notification flow for the demo scenario.
 
 ## Mehmet Batuhan Çok
 - I contributed to the [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) by supporting the preparation and refinement of the mobile-side demo flow.
