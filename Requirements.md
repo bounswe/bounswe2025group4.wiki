@@ -95,7 +95,7 @@ By integrating these features, the platform empowers individuals to build their 
 - **1.1.6.7** Users shall be able to dislike forum comments.  
 
 #### 1.1.7 Moderation
-- **1.1.7.1** The admin shall review the reported user and either ban or suspend them.  
+- **1.1.7.1** The admin shall review the reported user and able to ban them.  
 - **1.1.7.2** The admin shall delete posts or messages on the forum.  
 - **1.1.7.3** Users shall be able to report inappropriate behavior or content via a report button.  
 - **1.1.7.4** Reported content shall be reviewed by admins or moderators, who can take actions (approve, remove, ban user).  
