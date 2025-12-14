@@ -1,0 +1,8 @@
+| No | Contribution | Reference |
+|----|--------------|-----------|
+| 1 | I have performed a complete overhaul of the service layer of the frontend application, migrating as much as many calls to Tanstack Query to use its features such as caching and invalidating. This enabled to reduce the logic that must be handled in components. | [#491](https://github.com/bounswe/bounswe2025group4/pull/491) |
+| 2 | I have implemented a full navigation restructure, including modifying header and implementing access guards based on the module structure I have implemented [#487](https://github.com/bounswe/bounswe2025group4/pull/481) in the previous week. | [#488](https://github.com/bounswe/bounswe2025group4/pull/488) |
+| 3 | I have reviewed a PR about updating the registration schema. | [#500](https://github.com/bounswe/bounswe2025group4/pull/500) |
+| 4 | I have attended the lab to discuss and propose scenarios that can be presented in the final milestone presentation | [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) |
+| 5 | I have reviewed the frontend implementation of the admin dashboard feature and gave feedback about registration issues, modifying the UI to remove all unneccessary elements to provide an accessible and easily understandable interface. | [#512](https://github.com/bounswe/bounswe2025group4/pull/512)
+| 6 | I have reviewed and gave feedback to the mentorship module update for the frontend app. | [#510](https://github.com/bounswe/bounswe2025group4/pull/510)
