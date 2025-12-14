@@ -73,6 +73,7 @@
 - [11‐17‐GökberkYavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90G%C3%B6kberkYavuz)
 - [11‐24‐GökberkYavuz](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90G%C3%B6kberkYavuz)
 - [12‐01‐GökberkYavuz](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90G%C3%B6kberkYavuz)
+- [12‐08‐GökberkYavuz](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90G%C3%B6kberkYavuz)
 
 </details>
 
