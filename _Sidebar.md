@@ -56,6 +56,7 @@
 - [11-17-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [11-24-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [12-01-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [12-08-YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 
 </details>
 
