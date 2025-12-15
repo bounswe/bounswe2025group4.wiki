@@ -5,3 +5,4 @@
 | 3 | Created the issue & implemented account deletion. | Issue [#520](https://github.com/bounswe/bounswe2025group4/issues/520) and PR [#524](https://github.com/bounswe/bounswe2025group4/pull/524) |
 | 4 | Reviewed and did a contribution to API documentation. | Issue [#516](https://github.com/bounswe/bounswe2025group4/issues/516) and PR [#525](https://github.com/bounswe/bounswe2025group4/pull/525) |
 | 5 | Reviewed notification system implementation | PR: [#506](https://github.com/bounswe/bounswe2025group4/pull/506) |
+| 6 | I contributed to the Demo Data Strategy in Lab 9.| Wiki: [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation) |
