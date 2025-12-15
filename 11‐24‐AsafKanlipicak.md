@@ -1,0 +1,4 @@
+| No | Contribution                                                                                                   | Reference                                                                 |
+|----|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1  | I have participated on the Milestone 2: MVP demo. ||
+| 2  | I have implemented the issues for docker containers and compose. | ISSUES: [#419](https://github.com/bounswe/bounswe2025group4/issues/419) [#420](https://github.com/bounswe/bounswe2025group4/issues/420) [#421](https://github.com/bounswe/bounswe2025group4/issues/421) PR: [#474](https://github.com/bounswe/bounswe2025group4/pull/474) |
