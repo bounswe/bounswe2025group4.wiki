@@ -20,11 +20,11 @@ Edge Case Data: We have included a forum post by a banned user to demonstrate wh
 
 ## Demo plan (Presentation flow & Key scenarios)
 Demo Timeline - 15 Minutes    
-- 0:00 - 2:00 | KORAY (Mobile): Browses mentor profiles, selects Ayşe Yılmaz, and submits a mentorship request explaining his need for CV review after - leaving Evil Corp.  
-- 2:00 - 4:30 | AYŞE (Web): Reviews her 5 pending requests, rejects Dilara’s request that doesn't fit her expertise, then accepts Koray's request after reviewing his profile. She sends the first DM to him.  
-- 4:30 - 6:30 | KORAY (Mobile): Receives the acceptance notification, responds to Ayşe's message, and discovers he earned the "First Mentorship" badge in his profile.  
+- 0:00 - 2:00 | KORAY (Mobile): Browses mentor profiles, selects Arda Karakaş, and submits a mentorship request explaining his need for CV review after - leaving Evil Corp.  
+- 2:00 - 4:30 | ARDA (Web): Reviews his 5 pending requests, rejects Dilara’s request that doesn't fit his expertise, then accepts Koray's request after reviewing his profile. She sends the first DM to him.
+- 4:30 - 6:30 | KORAY (Mobile): Receives the acceptance notification, responds to Arda's message, and discovers he earned the "First Mentorship" badge in his profile.  
 - 6:30 - 8:30 | KORAY (Mobile): Browses the forum, finds a toxic post from Dr. Frank targeting him personally, leaves a professional comment, and reports the post for harassment.  
-- 8:30 - 10:30 | AYŞE (Web): Opens Koray's CV, adds detailed inline comments on multiple sections, then views community statistics and her personal activity stream.  
+- 8:30 - 10:30 | ARDA (Web): Opens Koray's CV, adds detailed inline comments on multiple sections, then views community statistics and his personal activity stream.  
 - 10:30 - 12:00 | ADMIN: Reviews Koray's report, checks Dr. Frank’s history of violations, and permanently bans the user while removing the toxic post.  
 - 12:00 - 13:00 | Dr. Frank (Web): Shows Dr. Frank attempting to log in, with the system displaying a ban message and blocking access completely.  
 - 13:00 - 15:00 | Question & Answer: Answer the given questions from the class and teacher.  
