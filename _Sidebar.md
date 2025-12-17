@@ -224,6 +224,7 @@
 - [11-10-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90SezerCot)
 - [11-17-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90SezerCot)
 - [11-24-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90SezerCot)
+- [12-01-SezerCot](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90SezerCot)
 </details>
 
 
