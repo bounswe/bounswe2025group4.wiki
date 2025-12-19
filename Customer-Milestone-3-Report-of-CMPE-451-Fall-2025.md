@@ -1,0 +1,366 @@
+# Customer Milestone 3 Report of CMPE 451 Fall 2025
+
+**Deliverable:** Status  
+**Report Date:** 21.12.2025, 17:00  
+**Group Number:** 4
+
+
+## 1. Weekly Reports and Meeting Notes
+- **Weekly Reports:** [Weekly Reports Link](https://github.com/bounswe/bounswe2025group4/wiki/Weekly-Reports)
+- **Meeting Notes:** [Meeting Notes Link](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes)
+
+---
+
+## 2. Project Documentation
+- **Final SRS:** [Updated SRS Link](https://github.com/bounswe/bounswe2025group4/wiki/Requirements)
+- **Final Design:** 
+  - [Class Diagram Link](https://github.com/bounswe/bounswe2025group4/wiki/Updated-Class-Diagram)
+  - [Use Case Diagram Link](https://github.com/bounswe/bounswe2025group4/wiki/Use-Case-Diagram-Final)
+  - [Sequence Diagrams Link](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
+- **API Documentation:** [Swagger link](https://jobboard-backend-728855696411.europe-west1.run.app/swagger-ui/index.html)
+- **Deployed Web App:** https://bounswe-jobboard.pages.dev
+- **Mobile Release:** [1.0.0 (Official release)](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-3_cmpe451-fall2025)
+---
+
+## 3. Project Review
+
+### Executive Summary
+1. **Project Status Summary:**
+2. **Deliverable Status:**
+3. **Final Release Notes:**
+4. **Process Improvements:**
+5. **Final Milestone Demo Reflections:**
+6. **What Could Have Been Done Differently:**
+
+---
+
+## 4. Progress Based on Teamwork
+
+### 4.1 Team Contribution Summary
+
+| Team Member | Contributions (Summary) | Major PRs / Issues |
+|------------|-------------------------|--------------------|
+| [Name] | [Summary] | [Link #1], [Link #2] |
+| [Name] | [Summary] | [Link #1], [Link #2] |
+
+
+### 4.2 Status of Requirements
+- **Completed:** [List Requirement IDs]
+- **In Progress:** [List Requirement IDs]
+- **Not Started:** [List Requirement IDs]
+
+### 4.3 API Endpoints
+
+#### API Documentation
+- [Swagger link](https://jobboard-backend-728855696411.europe-west1.run.app/swagger-ui/index.html)
+
+
+#### Sample Usage Scenarios
+
+##### Scenario 1: Admin Resolves a Report with Moderation Actions
+- **Endpoint:** `POST /api/admin/report/{id}/resolve`
+- **Scenario Description:** An administrator resolves a pending report related to an unethical workplace by approving the report, deleting the reported content, banning the workplace owner, and providing a reason for the ban.
+- **The Request:**
+```
+curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/admin/report/1/resolve' \
+  -H 'accept: application/json' \
+  -H 'Authorization: Bearer <ADMIN_JWT_TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "status": "APPROVED",
+    "adminNote": "Workplace deleted and owner is banned.",
+    "deleteContent": true,
+    "banUser": true,
+    "banReason": "Unethical workplace"
+  }'
+```
+- **The Response:**
+```
+{
+  "message": "Report resolved successfully"
+}
+```
+
+##### Scenario 2: User Creates a Report with Reason Tag
+- **Endpoint:** `POST /api/report`
+- **Scenario Description:** A user reports a profile for impersonation by tagging it with the appropriate reason type to categorize the violation for administrative moderation.
+- **The Request:**
+```
+curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/report' \
+  -H 'accept: application/json' \
+  -H 'Authorization: Bearer <USER_JWT_TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "entityType": "PROFILE",
+    "entityId": 54,
+    "reasonType": "FAKE",
+    "description": "The profile uses another person's name and identity details, suggesting impersonation without consent."
+  }'
+```
+- **The Response:**
+```
+{
+  "id": 5,
+  "entityType": "PROFILE",
+  "entityId": 54,
+  "entityName": "Profile: michael.jackson",
+  "createdByUserId": 6,
+  "createdByUsername": "robert.taylor",
+  "reasonType": "FAKE",
+  "description": "The profile uses another person's name and identity details, suggesting impersonation without consent.",
+  "status": "PENDING",
+  "adminNote": null,
+  "createdAt": "2025-12-15T17:04:42.856562Z",
+  "updatedAt": "2025-12-15T17:04:42.856611Z"
+}
+```
+
+##### Scenario 3: User Creates a Workplace Review with Ethical Policy Ratings
+- **Endpoint:** `POST /api/workplace/{workplaceId}/review`
+- **Scenario Description:** A user submits an anonymous workplace review that includes a specific ethical policy rating for Inclusive Hiring Practices.
+- **The Request:**
+```
+curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/workplace/20/review' \
+  -H 'accept: application/json' \
+  -H 'Authorization: Bearer <USER_JWT_TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "title": "Lack of Inclusive Hiring Practices",
+    "content": "The hiring process does not appear to be inclusive or accessible to candidates from diverse backgrounds. There is limited accommodation for different needs, and diversity considerations are not clearly reflected in recruitment decisions.",
+    "ethicalPolicyRatings": {
+      "Inclusive Hiring Practices": 1
+    },
+    "anonymous": true
+  }'
+```
+- **The Response:**
+```
+{
+  "id": 32,
+  "workplaceId": 20,
+  "userId": null,
+  "username": "",
+  "nameSurname": "anonymousUser",
+  "title": "Lack of Inclusive Hiring Practices",
+  "content": "The hiring process does not appear to be inclusive or accessible to candidates from diverse backgrounds. There is limited accommodation for different needs, and diversity considerations are not clearly reflected in recruitment decisions.",
+  "anonymous": true,
+  "helpfulCount": 0,
+  "overallRating": 1,
+  "ethicalPolicyRatings": {
+    "Inclusive Hiring Practices": 1
+  },
+  "reply": null,
+  "createdAt": "2025-12-15T18:04:59.438531Z",
+  "updatedAt": "2025-12-15T18:04:59.488866Z",
+  "helpfulByUser": false
+}
+```
+
+## 4.4 User Interface / User Experience
+
+### Artifacts
+- **Link to Frontend Code:** [Link]
+- **Screenshots:**
+  - [Link] & [Description]
+  - [Link] & [Description]
+
+### UX & Accessibility Analysis (New Work Only)
+- **Accessibility & Inclusivity:**
+- **Ethical Considerations:**
+
+
+## 4.5 Utilized Standards
+
+### Compliance Summary
+- [Standard name]: [Brief explanation]
+
+### Deep Dive (New Implementations)
+**Standard:**
+- **Evidence:**
+- **Reasoning:**
+
+
+## 4.6 Testing & Quality Assurance
+
+### Test Execution Reports
+- **Backend API:** [Link to HTML Report] | [Link to XML]
+- **Web App:** [Link to HTML Report] | [Link to XML]
+- **Mobile App:** [Link to HTML Report] | [Link to XML]
+
+### New Test Evidence
+- **Integration Tests:** [Link to source code]
+- **End-to-end (E2E) Tests:** [Link to source code]
+- **UI/UX Tests:** [Link to source code]
+
+### Impact Analysis
+- **Coverage:**
+- **Bug Detection:**
+  1.
+  2.
+- **Readiness:**
+
+---
+
+## 5. Individual Contributions
+
+### Yağız Kaan Aydoğdu (Frontend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Mehmet Batuhan Çok (Mobile)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Sezer Çot (Backend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Enver Eren (Backend)
+1. **Responsibilities:** During Milestone 3, I worked as a backend developer, focusing primarily on admin moderation, content reporting functionality, and API documentation. I was responsible for implementing and validating backend features related to report handling and administrative actions, while also reviewing frontend-related pull requests to ensure smooth backend–frontend integration for admin and report functionalities. 
+2. **Main Contributions:** I implemented the backend endpoints required for admin moderation and user-generated content reporting. In addition, I added backend support for displaying helpful vote counts on workplace reviews. I also prepared and finalized the API documentation using Swagger, ensuring that the documentation accurately reflected the implemented endpoints. Moreover, I contributed to improving the overall system consistency by helping populate the system with meaningful mock data, which was used during testing and demonstration to better reflect realistic user scenarios and workflows.
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #520](https://github.com/bounswe/bounswe2025group4/issues/520): I reviewed and tested the delete account endpoint to ensure proper functionality and security.
+     - [Issue #260](https://github.com/bounswe/bounswe2025group4/issues/260): I implemented the report and admin moderation endpoints, enabling users to submit reports and allowing administrators to manage reported content and enforce moderation actions.
+     - [Issue #481](https://github.com/bounswe/bounswe2025group4/issues/481): I added helpful count functionality to workplace reviews on the backend.
+   - **Non-Code-Related:**
+     - [Issue #516](https://github.com/bounswe/bounswe2025group4/issues/516): I finalized the Swagger documentation to ensure all backend endpoints are clearly documented with accurate request and response examples.
+4. **Pull Requests:**
+   - [PR #525](https://github.com/bounswe/bounswe2025group4/pull/525): (Created & Merged) I finalized the API documentation using Swagger.
+   - [PR #501](https://github.com/bounswe/bounswe2025group4/pull/501): (Created & Merged) I implemented the report and admin moderation endpoints.
+   - [PR #484](https://github.com/bounswe/bounswe2025group4/pull/484): (Created & Merged) I implemented backend logic to calculate and expose helpful counts for workplace reviews.
+   - [PR #533](https://github.com/bounswe/bounswe2025group4/pull/533): (Reviewed) I reviewed and tested the Frontend UI changes to ensure consistency and responsiveness.
+   - [PR #529](https://github.com/bounswe/bounswe2025group4/pull/529): (Reviewed) I reviewed and tested the forum statistics implementation in the frontend to validate correctness of aggregated data.
+   - [PR #524](https://github.com/bounswe/bounswe2025group4/pull/524): (Reviewed) I reviewed and tested the delete account endpoint to ensure proper functionality and security.
+   - [PR #515](https://github.com/bounswe/bounswe2025group4/pull/515): (Reviewed) I reviewed and tested the forum statistics feature in the backend to ensure accurate data representation (mock data used in former milestones due to Forum feature is planned and implemented in the 3rd milestone).
+   - [PR #512](https://github.com/bounswe/bounswe2025group4/pull/512): (Reviewed) I reviewed and tested the admin panel frontend implementation for correct usage of moderation endpoints.
+   - [PR #498](https://github.com/bounswe/bounswe2025group4/pull/498): (Reviewed) I reviewed and tested the required changes to Forum module in backend to enhance functionality and user engagement.
+   - [PR #494](https://github.com/bounswe/bounswe2025group4/pull/494): (Reviewed) I reviewed and tested the addition of user profile fields to the registration process to improve user experience and data completeness.
+   - [PR #486](https://github.com/bounswe/bounswe2025group4/pull/486): (Reviewed) I reviewed and tested the helpful count functionality to workplace reviews on the frontend to ensure user interaction works as intended.
+5. **Additional Information:** I actively participated in code reviews across backend and frontend modules to improve code quality and ensure consistency before Milestone 3 delivery.
+
+### İsmail Tarık Erkan (Frontend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Asaf Kanlıpıçak (Backend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Hande Karabul (Frontend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Burcu Kılıç (Mobile)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Ömer Faruk Koramaz (Mobile)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Burak Tigin (Backend)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+
+### Gökberk Yavuz (Mobile)
+1. **Responsibilities:**
+2. **Main Contributions:**
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+   - **Non-Code-Related:**
+     - [Issue #ID]: [Brief explanation]
+4. **Pull Requests:**
+   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+5. **Additional Information:**
+---
+
+## 6. Final Software Release & Setup
+- **Release Tag:** customer-milestone-3_cmpe451-fall2025
+- **Live Deployment:** [URL]
+- **README Instructions:** [Link to README.md]
+- **Docker Setup:** [Link to docker-compose.yml]
+- **Mobile APK:** [Link to release asset]
