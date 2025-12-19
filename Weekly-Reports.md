@@ -168,7 +168,7 @@
 ---
 
 ## Week 12 (12.08)
-- [YağızKaanAydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
+- [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
 - [Mehmet Batuhan Çok]()
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90SezerCot)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90EnverEren)
