@@ -42,6 +42,7 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2025group4/wiki/Sequence-Diagrams)
 
 ## 🧑‍🤝‍🧑 Personal Folders
+- [Weekly Reports (All)](https://github.com/bounswe/bounswe2025group4/wiki/Weekly-Reports)
 <details>
     <summary>Yağız Kaan Aydoğdu</summary>
 
@@ -231,9 +232,8 @@
 </details>
 
 
-
-
 ## 📅 Meeting Notes
+- [Meeting Notes (All)](https://github.com/bounswe/bounswe2025group4/wiki/Meeting-Notes)
 - [2. Term - Meeting #1](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%231)
 - [2. Term - Meeting #2](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%232)
 - [2. Term - Meeting #3](https://github.com/bounswe/bounswe2025group4/wiki/2.-Term-%E2%80%90-Meeting-%233)
