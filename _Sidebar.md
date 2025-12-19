@@ -112,6 +112,9 @@
 - [11-03-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90BurakTigin)
 - [11-10-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90BurakTigin)
 - [11-17-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90BurakTigin)
+- [11-24-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90BurakTigin)
+- [12-01-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90BurakTigin)
+- [12-08-BurakTigin](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90BurakTigin)
 
 </details>
 <details>
