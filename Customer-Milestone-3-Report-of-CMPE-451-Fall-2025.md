@@ -345,17 +345,21 @@ curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/w
 5. **Additional Information:**
 
 ### Gökberk Yavuz (Mobile)
-1. **Responsibilities:**
-2. **Main Contributions:**
+1. **Responsibilities:** During this milestone, I worked as a mobile application developer, primarily responsible for implementing and maintaining core mobile features. My main focus was the complete development of the Forum page on the mobile application, ensuring correct UI behavior, data flow, and backend integration. Additionally, I was responsible for updating the mobile registration flow to align with changes made to the backend Register endpoint. Alongside development tasks, I actively followed ongoing mobile-related improvements and reviewed pull requests to ensure consistency, correctness, and alignment with backend changes.
+2. **Main Contributions:** I fully implemented the Forum page on the mobile application, covering UI structure, navigation, and integration with backend forum-related endpoints. I updated the mobile Register flow to reflect backend-side changes in the registration endpoint, ensuring compatibility and preventing breaking issues for new users. Furthermore, I contributed to overall mobile code quality by reviewing and monitoring other mobile developments, identifying potential issues early, and providing feedback through pull request reviews.
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-   - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #286](https://github.com/bounswe/bounswe2025group4/issues/286): I implemented and integrated the Forum page on the mobile application, ensuring correct data rendering and user interaction.
+     - [Issue #502](https://github.com/bounswe/bounswe2025group4/issues/502): I updated the mobile registration flow to match the modified backend Register endpoint and verified correct request–response handling.
+     - [Issue #475](https://github.com/bounswe/bounswe2025group4/issues/475): I addressed mobile-side integration and UI consistency issues related to newly added or updated backend functionalities.
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+   - [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509): (Created & Merged) I implemented the Forum page on the mobile application, including UI and backend integration.
+   - [PR #503](https://github.com/bounswe/bounswe2025group4/pull/503): (Created & Merged) I updated the mobile Register flow to reflect backend Register endpoint changes.
+   - [PR #531](https://github.com/bounswe/bounswe2025group4/pull/531): (Reviewed) I reviewed mobile-related changes to ensure correctness and consistency with existing features.
+   - [PR #513](https://github.com/bounswe/bounswe2025group4/pull/513): (Reviewed) I reviewed and tested mobile functionality updates to verify proper backend integration.
+   - [PR #497](https://github.com/bounswe/bounswe2025group4/pull/497): (Reviewed) I reviewed changes affecting user-related flows to ensure a smooth mobile user experience.
+   - [PR #494](https://github.com/bounswe/bounswe2025group4/pull/494): (Reviewed) I reviewed and tested updates impacting mobile registration and profile-related features.
+5. **Additional Information:** Throughout the milestone, I closely collaborated with both backend and mobile team members, proactively tracking changes that could impact the mobile application. By combining feature development with continuous code review, I helped maintain stability and consistency across the mobile codebase before the milestone delivery.
 ---
 
 ## 6. Final Software Release & Setup
