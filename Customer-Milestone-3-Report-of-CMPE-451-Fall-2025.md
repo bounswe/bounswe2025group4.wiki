@@ -353,17 +353,18 @@ curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/w
 
 
 ### Burak Tigin (Backend)
-1. **Responsibilities:**
-2. **Main Contributions:**
+1. **Responsibilities:** During Milestone 3, I worked as a backend developer, focusing primarily on the badge system and community dashboard integration. I was responsible for designing and implementing the badge feature, including defining the badge criteria and types. Additionally, I worked on connecting the community dashboard's forum statistics to real data after the forum feature was implemented.
+2. **Main Contributions:** I implemented the backend endpoints and logic required for the badge system, including determining which badges would be available in the platform and their earning criteria. I also updated the community dashboard to replace mock forum data with real data from the implemented forum feature, ensuring accurate statistics and seamless integration between the forum and dashboard components.
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #261](https://github.com/bounswe/bounswe2025group4/issues/261): I implemented badge system functionality that allows users to earn badges based on their activity.
+     - [Issue #514](https://github.com/bounswe/bounswe2025group4/issues/514): I replaced mock forum data to real data for Community Dashboard forum stats.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #495](https://github.com/bounswe/bounswe2025group4/issues/495): I determined which badges will be available in the platform.
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+   - [PR #496](https://github.com/bounswe/bounswe2025group4/pull/496): (Created & Merged) I implemented badge system to reward users for platform activities.
+   - [PR #515](https://github.com/bounswe/bounswe2025group4/pull/515): (Created & Merged) I implemented real forum statistics in the community dashboard, replacing the previously mocked data.
 
 ### Gökberk Yavuz (Mobile)
 1. **Responsibilities:** During this milestone, I worked as a mobile application developer, primarily responsible for implementing and maintaining core mobile features. My main focus was the complete development of the Forum page on the mobile application, ensuring correct UI behavior, data flow, and backend integration. Additionally, I was responsible for updating the mobile registration flow to align with changes made to the backend Register endpoint. Alongside development tasks, I actively followed ongoing mobile-related improvements and reviewed pull requests to ensure consistency, correctness, and alignment with backend changes.
