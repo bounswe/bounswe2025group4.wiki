@@ -40,8 +40,17 @@
 
 | Team Member | Contributions (Summary) | Major PRs / Issues |
 |------------|-------------------------|--------------------|
-| [Name] | [Summary] | [Link #1], [Link #2] |
-| [Name] | [Summary] | [Link #1], [Link #2] |
+| Yağız Kaan Aydoğdu | [Summary] | [Link #1], [Link #2] |
+| Mehmet Batuhan Çok | [Summary] | [Link #1], [Link #2] |
+| Sezer Çot | [Summary] | [Link #1], [Link #2] |
+| Enver Eren | I implemented backend admin moderation and reporting endpoints, added helpful count logic for workplace reviews, and finalized Swagger documentation; additionally reviewed and validated multiple PRs for backend–frontend consistency. | [PR #525](https://github.com/bounswe/bounswe2025group4/pull/525), [Issue #516](https://github.com/bounswe/bounswe2025group4/issues/516), [PR #501](https://github.com/bounswe/bounswe2025group4/pull/501), [Issue #260](https://github.com/bounswe/bounswe2025group4/issues/260), [PR #484](https://github.com/bounswe/bounswe2025group4/pull/484), [Issue #481](https://github.com/bounswe/bounswe2025group4/issues/481) |
+| İsmail Tarık Erkan | [Summary] | [Link #1], [Link #2] |
+| Asaf Kanlıpıçak | [Summary] | [Link #1], [Link #2] |
+| Hande Karabul | [Summary] | [Link #1], [Link #2] |
+| Burcu Kılıç | [Summary] | [Link #1], [Link #2] |
+| Ömer Faruk Koramaz | [Summary] | [Link #1], [Link #2] |
+| Burak Tigin | [Summary] | [Link #1], [Link #2] |
+| Gökberk Yavuz | [Summary] | [Link #1], [Link #2] |
 
 
 ### 4.2 Status of Requirements
