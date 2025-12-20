@@ -48,7 +48,7 @@
 | Asaf Kanlıpıçak | [Summary] | [Link #1], [Link #2] |
 | Hande Karabul | [Summary] | [Link #1], [Link #2] |
 | Burcu Kılıç | [Summary] | [Link #1], [Link #2] |
-| Ömer Faruk Koramaz | [Summary] | [Link #1], [Link #2] |
+| Ömer Faruk Koramaz | I developed and integrated the mobile notification and navigation system, reviewed backend–mobile notification compatibility, tested core mobile modules (mentorship, forum, DM), and prepared and published the final APK to ensure a stable milestone release. | [Issue #477](https://github.com/bounswe/bounswe2025group4/issues/477), [PR #531](https://github.com/bounswe/bounswe2025group4/pull/531), [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506), [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509), [PR #522](https://github.com/bounswe/bounswe2025group4/pull/522), [APK Release](https://github.com/bounswe/bounswe2025group4/releases/tag/milestone3-apk-release) |
 | Burak Tigin | [Summary] | [Link #1], [Link #2] |
 | Gökberk Yavuz | [Summary] | [Link #1], [Link #2] |
 
@@ -328,17 +328,29 @@ curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/w
 5. **Additional Information:**
 
 ### Ömer Faruk Koramaz (Mobile)
-1. **Responsibilities:**
-2. **Main Contributions:**
-3. **Significant Issues (Top 3 per category):**
+
+1. **Responsibilities:**  
+   During this milestone, I served as a mobile application developer, taking an active role in the design, implementation, and stabilization of critical mobile features. My responsibilities primarily included developing the notification and navigation infrastructure, ensuring seamless user interaction across the application, reviewing backend–mobile integrations, and preparing the final deliverable APK for release.
+
+2. **Main Contributions:**  
+   I designed and implemented a fully functional notification and navigation system that significantly enhanced the usability and responsiveness of the mobile application. This system ensured accurate screen transitions, real-time notification handling, and a smooth overall user experience. In addition, I closely reviewed the backend-side notification implementation and provided constructive feedback to improve compatibility and reliability on the mobile platform.  
+   Beyond feature development, I actively reviewed and tested several core modules—including mentership, forum, and direct messaging (DM)—to verify correct behavior, data flow, and user interaction. Finally, I compiled, validated, and published the final [APK version](https://github.com/bounswe/bounswe2025group4/releases/tag/milestone3-apk-release) of the mobile application, ensuring that the release met stability and functionality requirements for the milestone.
+
+3. **Significant Issues:**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #477](https://github.com/bounswe/bounswe2025group4/issues/477): Development and integration of the mobile notification and navigation system, enabling consistent and reliable in-app communication and screen routing.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506): Reviewing and providing detailed feedback on the backend notification system to ensure seamless mobile integration and prevent potential runtime issues.
+
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+   - [PR #531](https://github.com/bounswe/bounswe2025group4/pull/531): *(Created & Merged)* Implemented the complete notification and navigation system for the mobile application.
+   - [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506): *(Reviewed)* Evaluated the notification system implementation and provided feedback to improve robustness and integration quality.
+   - [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509): *(Reviewed)* Reviewed and tested mentership-related features on the mobile application.
+   - [PR #522](https://github.com/bounswe/bounswe2025group4/pull/522): *(Reviewed)* Reviewed and tested forum and direct messaging (DM) functionalities to ensure correctness and usability.
+
+5. **Additional Information:**  
+   Throughout the milestone, I maintained a quality-oriented development approach by combining feature implementation with extensive review and testing processes. By overseeing both the functional and release aspects of the mobile application, I contributed to delivering a stable, polished, and user-ready mobile product for the final milestone submission.
+
 
 ### Burak Tigin (Backend)
 1. **Responsibilities:**
