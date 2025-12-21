@@ -769,11 +769,11 @@ In addition to my direct contributions, I actively participated in reviewing fro
    - **Non-Code-Related:**
      - Wiki: [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation): I have contributed to the Demo Data Strategy
 4. **Pull Requests:**
-   - PR [#498](https://github.com/bounswe/bounswe2025group4/pull/498): (Created & Merged) Forum module changes and fixes – None
-   - PR [#508](https://github.com/bounswe/bounswe2025group4/pull/508): (Created & Merged) Activity stream implementation – None
-   - PR [#524](https://github.com/bounswe/bounswe2025group4/pull/524): (Created & Merged) Account deletion implementation – None
-   - PR [#525](https://github.com/bounswe/bounswe2025group4/pull/525): (Contributed & Reviewed) API documentation review and contribution – None
-   - PR [#506](https://github.com/bounswe/bounswe2025group4/pull/506): (Reviewed) Review of notification system implementation – N/A
+   - PR [#498](https://github.com/bounswe/bounswe2025group4/pull/498): (Created & Merged) Forum module changes and fixes
+   - PR [#508](https://github.com/bounswe/bounswe2025group4/pull/508): (Created & Merged) Activity stream implementation
+   - PR [#524](https://github.com/bounswe/bounswe2025group4/pull/524): (Created & Merged) Account deletion implementation
+   - PR [#525](https://github.com/bounswe/bounswe2025group4/pull/525): (Contributed & Reviewed) API documentation review and contribution
+   - PR [#506](https://github.com/bounswe/bounswe2025group4/pull/506): (Reviewed) Review of notification system implementation
 5. **Additional Information:** I did not experience any merge conflicts. I rebased my branches properly.
 
 
