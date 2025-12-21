@@ -139,7 +139,7 @@
 
 ## Week 10 (11.24)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
-- [Mehmet Batuhan Çok]()
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90SezerCot)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90EnverEren)
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90IsmailTarikErkan)
@@ -154,7 +154,7 @@
 
 ## Week 11 (12.01)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
-- [Mehmet Batuhan Çok]()
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90SezerCot)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90EnverEren)
 - [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90IsmailTarikErkan)
@@ -169,7 +169,7 @@
 
 ## Week 12 (12.08)
 - [Yağız Kaan Aydoğdu](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90Ya%C4%9F%C4%B1zKaanAydo%C4%9Fdu)
-- [Mehmet Batuhan Çok]()
+- [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90SezerCot)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90EnverEren)
 - [İsmail Tarık Erkan]()
