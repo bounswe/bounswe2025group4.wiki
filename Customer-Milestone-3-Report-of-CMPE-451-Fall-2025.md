@@ -693,17 +693,16 @@ Throughout Milestone 3, I contributed to frontend development by implementing as
 
 
 ### Burcu Kılıç (Mobile)
-1. **Responsibilities:**
-2. **Main Contributions:**
+1. **Responsibilities:** During the 3rd milestone, I was mainly responsible for the mentor-mentee functionalities in hte mobile app. I implemented a smooth system for viewing mentor and mentee profiles, creating a direct messaging system, sending a request as well as accepting or rejecting the request with a response message. I also tested the other mobile functionalities like the forum page and the changed register endpoint.
+2. **Main Contributions:** I implemented the system for sending/accepting/rejecting a mentorship request in the mobile. I created the mentor profile and mentee profiles in the mentorship section. I developed the direct messaging between the mentor and the mentee. I fixed the previous problem with the rating of the mentors. I created a system to send/review the resume pdf. 
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-   - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #478](https://github.com/bounswe/bounswe2025group4/issues/478): Closed the issue for the badges implementation in the mobile.  
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+   - [PR #522](https://github.com/bounswe/bounswe2025group4/pull/522): (Created & Merged) I implemented mentorship & direct messaging functionalities.  
+   - [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509): (Reviewed) I reviewed and approved the PR for the forum in mobile.  
+   - [PR #503](https://github.com/bounswe/bounswe2025group4/pull/503): (Reviewed) I tested and reviewed the PR for the changed register endpoint.
+5. **Additional Information:** During the milestone 3, I actively participated in the development of the mobile app. I actively engaged in the development of the milestone plan and moderated the mobile app during the milestone presentation.
 
 ### Ömer Faruk Koramaz (Mobile)
 
