@@ -104,11 +104,57 @@ Despite these points, the project demonstrates steady improvement across milesto
 | Burak Tigin | [Summary] | [Link #1], [Link #2] |
 | Gökberk Yavuz | [Summary] | [Link #1], [Link #2] |
 
-
 ### 4.2 Status of Requirements
-- **Completed:** [List Requirement IDs]
-- **In Progress:** [List Requirement IDs]
-- **Not Started:** [List Requirement IDs]
+#### **Completed**
+**Functional Requirements**
+- **1.1.1.1 – 1.1.1.7** (Registration, login, logout, password reset, account deletion)
+- **1.1.2.1 – 1.1.2.6.1** (User profiles, profile editing, profile picture, experiences, badges)
+- **1.1.3.1 – 1.1.3.9** (Job posting, ethical tags, salary, filtering, applications, approval/rejection with feedback)
+- **1.1.4.1 – 1.1.4.4** (Workplace reviews, anonymous reviews, ratings, aggregation)
+- **1.1.5.1 – 1.1.5.9** (Mentorship profiles, requests, capacity, notifications, messaging, ratings)
+- **1.1.6.1 – 1.1.6.4, 1.1.6.6, 1.1.6.7** (Forum threads, comments, edit/delete, like/dislike)
+- **1.1.7.1 – 1.1.7.5** (Admin moderation, reporting, banning, content deletion)
+- **1.2.1.1 – 1.2.1.3** (Authentication security, RBAC, GDPR-compliant deletion)
+- **1.2.2.1 – 1.2.2.6** (Job posting/application backend support)
+- **1.2.3.1 – 1.2.3.2** (Mentorship logging and direct messaging)
+- **1.2.4.1 – 1.2.4.11** (In-app notification system, persistence, read/unread, real-time access)
+- **1.2.5.1 – 1.2.5.2** (Forum moderation tools and report queue)
+- **1.2.6.1 – 1.2.6.3** (Activity stream logging and API exposure)
+- **1.2.7.1 – 1.2.7.4** (Public community dashboard with aggregated statistics)
+
+**Non-Functional Requirements**
+- **2.1.1 – 2.1.5** (Performance targets – validated through design and testing)
+- **2.2.1 – 2.2.5** (Security, privacy, anonymous reviews, consent)
+- **2.4.1.1** (Availability target by design)
+- **2.4.2.1** (Modular architecture)
+- **2.4.3.1** (Web + Android compatibility)
+- **2.4.4.1** (Reusability)
+- **2.4.5.1** (Robustness and error handling)
+- **2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.6, 2.5.7, 2.5.9, 2.5.10** (Accessibility basics, i18n, theming, navigation)
+
+---
+
+#### **In Progress**
+(Partially implemented or implemented but not fully validated against requirement)
+
+- **1.2.1.4** (Two-factor authentication – deployed but removed due to problems with the mailing service and the request of the customer)
+- **1.2.5.3** (Tracking user nationality for diversity metrics)
+- **1.2.5.4** (Forum posting rate limits – backend logic partial, not fully enforced)
+- **2.3.1 – 2.3.2** (Backup and disaster recovery – infrastructure-level, partially validated)
+- **2.5.8** (Full keyboard navigation across all screens)
+
+---
+
+#### **Not Started**
+- **Advanced analytics on diversity metrics beyond basic counters**
+- **Automated enforcement and monitoring of uptime SLA (2.4.1.1)**
+- **Formal accessibility audits against WCAG standards**
+- **Automated load testing to empirically validate performance limits**
+
+---
+
+**Summary Note:**  
+The vast majority of core functional requirements are completed and demonstrable in the Final Milestone. Remaining items are primarily advanced security (2FA), infrastructure-level guarantees, and extended accessibility features, which were deprioritized in favor of delivering a stable, integrated, and testable end-to-end system within the course timeline.
 
 ### 4.3 API Endpoints
 
