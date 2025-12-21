@@ -763,10 +763,11 @@ In addition to my direct contributions, I actively participated in reviewing fro
 2. **Main Contributions:** I fully implemented the Activity Stream functionality and the Account Deletion feature, covering logic design and database integration. I finalized all requested changes and fixes for the Forum module to ensure seamless operation. Furthermore, I contributed to the API documentation and maintained system consistency by reviewing peer pull requests and aligning them with project standards.
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - Issue [#479](https://github.com/bounswe/bounswe2025group4/issues/479): [I have implemented the requested changes and fixes for forum module.	]
+     - Issue [#507](https://github.com/bounswe/bounswe2025group4/issues/507): [I have created the issue & implemented the activity stream module.]
+     - Issue [#520](https://github.com/bounswe/bounswe2025group4/issues/520): [I have created the issue & implemented account deletion feature.]
+   - **Non-Code-Related:**
+     - Wiki: [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation): I have contributed to the Demo Data Strategy
 4. **Pull Requests:**
    - PR [#498](https://github.com/bounswe/bounswe2025group4/pull/498): (Created & Merged) Forum module changes and fixes – None
    - PR [#508](https://github.com/bounswe/bounswe2025group4/pull/508): (Created & Merged) Activity stream implementation – None
