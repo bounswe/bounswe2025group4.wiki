@@ -176,7 +176,7 @@
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90AsafKanlipicak)
 - [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90HandeKarabul)
 - [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
-- [Ömer Faruk Koramaz]()
+- [Ömer Faruk Koramaz](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90%C3%96merFarukKoramaz)
 - [Burak Tigin](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90BurakTigin)
 - [Gökberk Yavuz](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90G%C3%B6kberkYavuz)
 
