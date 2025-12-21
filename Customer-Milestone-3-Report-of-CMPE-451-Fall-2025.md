@@ -524,16 +524,27 @@ The front-end work in PR #528 specifically fulfills the “consumer” side of t
 - **Mobile App:** [Link to HTML Report] | [Link to XML]
 
 ### New Test Evidence
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
+- **Unit Tests:**
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/shared/hooks/useReportModal.test.tsx
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/shared/hooks/useReviewHelpful.test.tsx
+- **Integration Tests:**  
+  - https://github.com/bounswe/bounswe2025group4/tree/main/apps/jobboard-frontend/src/__tests__/integration
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/profile/pages/ProfilePage.test.tsx
+- **End-to-end (E2E) Tests:**  
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/tests/e2e/selenium/specs/jobs/04-job-application.test.ts
 - **UI/UX Tests:** [Link to source code]
 
 ### Impact Analysis
-- **Coverage:**
-- **Bug Detection:**
-  1.
-  2.
-- **Readiness:**
+
+**Coverage:**  
+The improvements in the frontend test suite covers the changes done in the profile page, as activity streams, badges and actual forum data implementation has significantly changed the structure of the profile. Other than that, the moderation and the reporting hooks are investigated to ensure every reportable content can be reported using the same structure and necessary information is provided to the user and to the admin.
+
+**Bug Detection:**  
+1. An end-to-end test uncovered a case where backend schema changes in job application due to the workplace feature introduction were not reflected in the UI, resulting in silent failures. The issue was resolved by improving frontend error-state handling, redesigning the job detail and application UI.
+2. Integration tests detected a cache invalidation issue where an employer user would see no workplaces screen even if they have just created a new one. Issue could be solved by refreshing the page but that would have made the UX significantly worse. This happened because of a key issue with the Tanstack Query.
+
+**Readiness:**  
+The combination of integration, UI, and E2E tests confirms that the web application is stable for a 1.0.0 release. Core workflows behave consistently under real backend responses, regressions from previous milestones are prevented, and newly added features do not introduce breaking changes, providing strong confidence in production readiness. However, some main parts done in the last milestone has not been tested in a standard that meets the other modules, this was due to the tighter schedule in the last milestone and preparing for the final release. Especially forum and mentorship parts could be tested more extensively.
 
 ---
 
