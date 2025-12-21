@@ -277,7 +277,8 @@ This interface displays all in-app notifications related to job applications, me
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/notifications/components/NotificationBell.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1489" height="774" alt="bell" src="https://github.com/user-attachments/assets/cf11bb1e-5b46-4a42-913c-40ea22f84d28" />
+
 
 ---
 
@@ -289,7 +290,8 @@ The user profile page presents user information, activity history, badges, and f
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/pages/ProfilePage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1486" height="775" alt="profile" src="https://github.com/user-attachments/assets/5b93f60e-2c4f-4a62-8ac9-6235268b9e88" />
+
 
 ---
 
@@ -301,7 +303,8 @@ The activity stream displays a chronological list of user actions such as job ap
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/components/profile/ActivityTab.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1487" height="774" alt="activitystream" src="https://github.com/user-attachments/assets/85b57fc3-4aa5-477b-89a4-878c04a15af2" />
+
 
 ---
 
@@ -313,7 +316,8 @@ This page lists all available badges, including earned and locked ones, grouped 
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/pages/BadgesPage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1488" height="775" alt="badges" src="https://github.com/user-attachments/assets/638e7517-6622-4824-8841-0a2f3eeda78b" />
+
 
 ---
 
@@ -325,7 +329,8 @@ The community dashboard is a publicly accessible element in the home page that d
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/home/pages/HomePage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1488" height="773" alt="communitydashboard" src="https://github.com/user-attachments/assets/6eea0368-21c8-4490-b7b2-a338fd7e8d62" />
+
 
 ---
 
@@ -337,7 +342,8 @@ This interface allows users to view and interact with workplace reviews. Helpful
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/workplace/pages/WorkplaceProfilePage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1486" height="777" alt="workplacereview" src="https://github.com/user-attachments/assets/b3f4abba-b18b-4b05-b558-d3077696e20b" />
+
 
 ---
 
@@ -349,7 +355,8 @@ This page is where the actual mentoring happens. Mentee can upload their resume 
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/mentorship/pages/ChatPage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1491" height="774" alt="resumereview" src="https://github.com/user-attachments/assets/29280e49-bcd1-4643-bc83-bff2592b181f" />
+
 
 ---
 
@@ -361,7 +368,8 @@ This interface extends the mentorship page by allowing users to search and disco
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/mentorship/pages/MentorshipPage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1488" height="774" alt="mentorsearch" src="https://github.com/user-attachments/assets/4f049234-8f49-4d72-8a46-2b083a205eee" />
+
 
 ---
 
@@ -373,7 +381,8 @@ The forum home page lists discussion threads along with associated tags, engagem
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/forum/pages/ForumPage.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1488" height="774" alt="forumhome" src="https://github.com/user-attachments/assets/8c8387cb-9bda-49fb-b216-29b9740af154" />
+
 
 ---
 
@@ -385,7 +394,8 @@ This page displays the full content of a discussion thread along with its commen
 https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/forum/pages/ForumPostDetail.tsx
 
 **Screenshot:**  
-*(Insert screenshot here)*
+<img width="1489" height="777" alt="forumthread" src="https://github.com/user-attachments/assets/c5b5eebe-a302-4df3-9c97-2d4fc3559b10" />
+
 
 #### Mobile
 
