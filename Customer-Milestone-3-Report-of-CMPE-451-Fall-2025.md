@@ -604,7 +604,7 @@ The front-end work in PR #528 specifically fulfills the “consumer” side of t
 ## 4.6 Testing & Quality Assurance
 
 ### Test Execution Reports
-- **Backend API:** [Link to HTML Report] | [Link to XML]
+- **Backend API:** [Maven Surefire Report](https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-backend/target/reports/surefire.html) | [Link to XML]
 - **Web App:** [Link to HTML Report](https://github.com/bounswe/bounswe2025group4/tree/main/apps/jobboard-frontend/reports/html) Coverage: [Link to HTML Report](https://github.com/bounswe/bounswe2025group4/tree/main/apps/jobboard-frontend/reports/html/coverage) | [Link to XML](https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/reports/junit.xml)
 - **Mobile App:** [Link to HTML Report] | [Link to XML]
 
