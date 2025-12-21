@@ -266,26 +266,255 @@ curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/w
 ## 4.4 User Interface / User Experience
 
 ### Artifacts
-- **Link to Frontend Code:** [Link]
-- **Screenshots:**
-  - [Link] & [Description]
-  - [Link] & [Description]
+#### Frontend
+- **Link to Frontend Code:** https://bounswe-jobboard.pages.dev
 
-### UX & Accessibility Analysis (New Work Only)
-- **Accessibility & Inclusivity:**
-- **Ethical Considerations:**
+1. Notification Bell
+**Description:**  
+This interface displays all in-app notifications related to job applications, mentorship requests, forum interactions, badge awards, and system feedback. Notifications are fetched from the backend, stored persistently, and rendered in chronological order. Also, new notifications arrive in real time without any need for refreshing the page. Users can mark notifications as read individually or in bulk. Visual indicators clearly distinguish read and unread notifications, and timestamps are formatted consistently.
 
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/notifications/components/NotificationBell.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+2. User Profile Page
+**Description:**  
+The user profile page presents user information, activity history, badges, and forum participation metrics. During this milestone, the layout was refined, profile sections were reorganized for better readability, and real backend data replaced placeholder values. Badge visibility was improved by prioritizing key badges directly on the profile.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/pages/ProfilePage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+3. Activity Stream (Profile)
+**Description:**  
+The activity stream displays a chronological list of user actions such as job applications, mentorship interactions, forum posts, and reviews. It is populated via backend activity stream APIs and improves transparency by allowing users to track their own platform engagement.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/components/profile/ActivityTab.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+4. Badges Overview Page
+**Description:**  
+This page lists all available badges, including earned and locked ones, grouped by category or rarity. Each badge includes visual indicators and short descriptions. The page encourages engagement by clearly showing progression paths.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/profile/pages/BadgesPage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+5. Community Dashboard
+**Description:**  
+The community dashboard is a publicly accessible element in the home page that displays aggregated platform statistics such as total users, job postings, forum posts, accepted applications, and active mentorships. During this milestone, it was improved using forum data.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/home/pages/HomePage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+6. Workplace Reviews & Helpful Votes
+**Description:**  
+This interface allows users to view and interact with workplace reviews. Helpful vote counts are displayed alongside reviews, and UI feedback confirms user interactions. The feature is fully synchronized with backend logic.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/workplace/pages/WorkplaceProfilePage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+7. Resume Review & Mentorship Page
+**Description:**  
+This page is where the actual mentoring happens. Mentee can upload their resume which will be shown to the mentor on the left hand side, then they can chat in real time based on that resume and mentee can upload the updated versions to keep the mentor updated. This provides a real time mentoring experience.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/mentorship/pages/ChatPage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+8. Mentor Search & Discovery UI
+**Description:**  
+This interface extends the mentorship page by allowing users to search and discover mentors based on criteria such as skills, experience, or availability. The UI focuses on discoverability and clarity, helping users quickly identify suitable mentors. Search and filtering interactions update the mentor list dynamically, improving usability for larger mentor pools.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/mentorship/pages/MentorshipPage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+9. Networking Forum – Forum Home
+**Description:**  
+The forum home page lists discussion threads along with associated tags, engagement metrics (comments, votes), and timestamps. During this milestone, the UI was connected to real backend data and enhanced to improve readability, tag visibility, and navigation between threads.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/forum/pages/ForumPage.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+---
+
+10. Networking Forum – Thread Detail View
+**Description:**  
+This page displays the full content of a discussion thread along with its comments. Users can like or dislike comments, edit or delete their own content, and view moderation indicators when applicable. UI improvements focused on clearer separation between posts and comments, as well as better feedback for user actions.
+
+**Code Link:**  
+https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/modules/forum/pages/ForumPostDetail.tsx
+
+**Screenshot:**  
+*(Insert screenshot here)*
+
+#### Mobile
+
+### 4.4.2 UX & Accessibility Analysis
+
+#### 4.4.2.1 Accessibility & Inclusivity
+
+Several accessibility and inclusivity mechanisms had already been implemented before Milestone 2, such as providing text alternatives for non-text content, enforcing minimum contrast ratios, and supporting dark/light themes. In this milestone, main focus was on completing the product and hence we ensured aforementioned approaches are applied to all features and components of the application.
+
+Main example from the frontend is [PR #511](https://github.com/bounswe/bounswe2025group4/pull/511) which implements theme support for the toast notifications. These were introduced in the second milestone, but they did not support the dark theme until now. In the new features, implementation of a friendly, intuitive UI is prioritized. We have worked hard to make UIs feel natural and support the intended user and data flows.
+
+Aria-labels and keyboard navigation is essential and preserved in the implementation of new modules, such as mentorship module. Some forms which were implemented in previous iterations were polished and many of them are transformed into dialogs rather than being seperate pages to improve clarity for the users.
+
+In order to improve the inclusivity of the application, we have changed the registration schema, adding support for different pronouns for the users to declare their pronouns which would enable a more smooth communication between individuals. [PR #500](https://github.com/bounswe/bounswe2025group4/pull/500) [PR #494](https://github.com/bounswe/bounswe2025group4/pull/494)
+
+#### 4.4.2.2 Ethical Considerations
+
+In Milestone 3, ethical considerations were addressed primarily through **risk mitigation mechanisms** rather than introducing entirely new ethical features. The most significant improvement was the addition of **post and comment reporting functionality**, supported by administrative moderation tools.
+
+Users can now report inappropriate or harmful content directly from the interface. These reports are routed to moderators and administrators, who can review reported content and take appropriate actions such as removal or user banning. By enabling community-driven reporting and centralized moderation, the system actively mitigates risks related to harassment, misinformation, and abusive behavior.
+
+Beyond reporting and moderation, the application maintains its previously established ethical foundations. The system continues to collect **only the minimum data necessary** to deliver its core functionality. All sensitive data is encrypted both in transit and at rest, and users are explicitly asked for consent under Personal Data Protection Law (KVKK) terms during registration.
+
+User autonomy and privacy are further supported through:
+- Account deletion mechanisms
+- Persistent consent handling
+- Anonymous workplace reviews to protect vulnerable users
+
+No additional invasive data collection was introduced in Milestone 3. Instead, the final release reinforces trust by ensuring transparency, user control, and accountability mechanisms remain central to the platform.
+
+Lastly, we have created transparent [Terms of Service](https://bounswe-jobboard.pages.dev/terms) and [Security](https://bounswe-jobboard.pages.dev) texts to inform users about our policies. Upon registration, users accept those terms apply.
 
 ## 4.5 Utilized Standards
 
-### Compliance Summary
-- [Standard name]: [Brief explanation]
+### 4.5.1 Compliance Summary
+
+#### Internalization (i18n)
+
+During the development of the Ethical Job Board & Resume Mentorship platform, internationalization was treated as a core architectural concern rather than a late-stage enhancement. This is due to the nature of the domain of this app, enabling international users to connect with each other is a must. The system was designed in line with the [W3C Internationalization guidelines](https://www.w3.org/International) and [BCP 47 language tagging conventions](https://www.rfc-editor.org/info/bcp47), with the primary goal of supporting multilingual usage in a maintainable and extensible manner.
+
+For the v1.0.0 release, the platform provides full support for **English, Turkish, and Arabic(RTL)** across both the web and mobile applications. The emphasis was placed on building a solid localization infrastructure, including content decoupling and runtime language switching. RTL support is also implemented throughout the app.
+
+The following table summarizes how the identified internationalization requirements are addressed within the current system.
+
+| Internationalization Requirement | Implementation in the Project |
+|----------------------------------|-------------------------------|
+| **Language and Locale Identification** | The application consistently uses standardized language identifiers following BCP 47 (e.g., `en`, `tr`, `ar`). These tags are applied across both frontend and backend layers to ensure a unified language context. Frontend implementation uses `i18n-next` to provide these functionalities. |
+| **Runtime Language Switching** | Users can switch between supported languages at runtime without requiring a page reload. The selected language is applied globally across navigation, forms, notifications, and feedback messages. |
+| **Content Decoupling** | All user-facing text is externalized into language-specific resource files. UI components reference translation keys instead of hardcoded strings, enabling maintainable and scalable localization. |
+| **Dynamic Text Interpolation** | Translated messages support variable interpolation, allowing dynamic content such as usernames, counts, and status messages to be localized correctly. |
+| **Fallback Strategy** | A default fallback language (English) is configured to ensure that missing or incomplete translations do not break user flows. |
+
+#### WCAG 2.1 Level AA
+
+Throughout the development of the Ethical Job Board & Resume Mentorship platform, internationally recognized accessibility and usability standards were taken as a reference point, with a particular focus on WCAG 2.1 Level AA](https://www.w3.org/TR/WCAG21). Rather than aiming for exhaustive coverage, the project prioritized the criteria most relevant to our user flows, technology stack, and supported platforms (web and mobile). The final release reflects a deliberate effort to align critical user interactions such as navigation, content consumption, form usage, and notifications with accessibility best practices.
+
+The following summary outlines how selected WCAG 2.1 AA principles were incorporated into the system and mapped to our project requirements. Except for criteria that are inherently platform-specific, the listed standards are addressed consistently across both the web and mobile applications.
+
+| Project Requirement ID | Project Requirement Description | Related WCAG 2.1 Criterion | Application in the Project |
+|------------------------|---------------------------------|----------------------------|-----------------------------|
+| **2.5.1** | Text alternatives must be provided for non-text content | **1.1.1 Non-text Content** | Icons, images, badges, and charts include meaningful text alternatives; mobile components expose descriptive accessibility labels for screen readers. |
+| **2.5.6** | User interface should follow accessibility guidelines | **1.3.1 Info and Relationships** | Logical heading structure, grouped form controls, and consistent layout hierarchy were used to preserve meaning independent of visual presentation. |
+| **2.5.6** |  The user interface shall be designed following accessibility guidelines. | **1.4.3 Contrast (Minimum)** | Dark and light themes were refined to guarantee adequate contrast for text, buttons, notifications, and status indicators. |
+| **2.5.8** | The system shall support full keyboard navigation. | **2.1.1 Keyboard** | All core web interactions (menus, dialogs, forms, notification panels) are operable using keyboard-only navigation. |
+| **2.5.9** | The system shall follow consistent and predictable navigation patterns | **3.2.3 Consistent Navigation** | Shared navigation elements maintain consistent placement and ordering across pages and routes. |
+| **2.5.9** | The system shall follow consistent and predictable navigation patterns. | **3.2.1 On Focus** | Interactive elements do not trigger unexpected context changes when receiving focus, reducing confusion for keyboard and screen reader users. |
+| **2.5.10** | The system shall provide dark/light theme options for the UI. | **1.4.8 Visual Presentation** | Theme switching preserves readability, spacing, and contrast preferences without altering content structure or functionality. |
+
+#### ActivityStreams 2.0
+
+For activity tracking and user-facing notifications, the project adopts the [core concepts of the W3C ActivityStreams 2.0 specification](https://www.w3.org/TR/activitystreams-core), with an emphasis on internal consistency and practical usability rather than full external interoperability. The goal was to model user actions in a structured, predictable format that can be reliably consumed by internal services such as the notification system, profile activity stream, and community statistics.
+
+Each activity generated by the system follows a consistent structure inspired by ActivityStreams 2.0. Activities are wrapped in a collection-like response and include a clear activity type, an identified actor, a target object, and a publication timestamp. The `@context` field references the official ActivityStreams namespace to preserve semantic meaning, while identifiers and types are adapted to match the application’s internal domain model.
+
+Although the implementation aligns closely with the standard, certain recommendations—such as strict vocabulary validation and universal IRI usage—are intentionally relaxed. These deviations are acceptable within a closed system where activities are not exchanged with external federated services.
+
+| Requirement | ActivityStreams / JSON-LD Alignment |
+|------------|--------------------------------------|
+| **1. Context and Core Fields** | Activity payloads include an ActivityStreams context reference and define core fields such as activity type, actor, object, and publication time, ensuring a recognizable semantic structure. |
+| **2. Collection Representation** | Activities are exposed as an ordered collection, allowing consumers to process events chronologically while also supporting pagination and aggregation if needed. |
+| **3. Actor Modeling** | Actors are represented as `Person` entities with stable identifiers and human-readable names, enabling consistent attribution of actions across the system. |
+| **4. Object Representation** | Target objects reflect domain concepts (e.g., applications, posts, mentorship actions) and are modeled as typed entities rather than raw identifiers. |
+| **5. Timestamp Handling** | All activities include a publication timestamp encoded in ISO-8601 format, providing precise temporal ordering and compatibility with time-based UI components. |
+| **6. Identifier Strategy** | Resource identifiers follow URL-like structures that uniquely identify users and activities within the application, supporting internal traceability without requiring global IRIs. |
+| **7. Activity Type Usage** | Activity types are mapped to meaningful action names (e.g., join, apply, review), prioritizing clarity for internal consumers over strict vocabulary enforcement. |
+| **8. Serialization and Stability** | JSON serialization is handled by a standardized frontend mapper to reduce the stress on the server with generating streams on demand. |
+| **9. Error Handling and Robustness** | Failures during activity generation are handled gracefully and logged, preventing activity tracking issues from affecting primary user workflows. |
+| **10. Notification Integration** | Logged activities serve as the primary input for persistent user notifications, preserving a direct relationship between recorded actions and user-visible updates. |
 
 ### Deep Dive (New Implementations)
-**Standard:**
-- **Evidence:**
-- **Reasoning:**
 
+#### Web Content Accessibility Guidelines (WCAG 2.1 AA)
+
+**Evidence (Milestone 3 artifacts):**
+- **[PR #533](https://github.com/bounswe/bounswe2025group4/pull/533)** Frontend UI polish, improved error handling, and edge-case fixes (includes accessibility-oriented UI refinements such as consistent interactive behavior, usability improvements in dynamic components, and reduced ambiguity in user feedback states).
+- **[PR #521](https://github.com/bounswe/bounswe2025group4/pull/521)** Notification system frontend (new complex interactive UI with a notification dropdown/center that required clear semantics, readable status indicators, and predictable behavior).
+- **[PR #523](https://github.com/bounswe/bounswe2025group4/pull/523)** Badges UI (new interactive badge cards and overview page; requires meaningful labeling and consistent navigation behavior).
+- **[PR #528](https://github.com/bounswe/bounswe2025group4/pull/528)** Activity stream frontend (new dynamic list UI where each item represents structured user activity; requires accessible presentation and consistent list semantics).
+- **[PR #487](https://github.com/bounswe/bounswe2025group4/pull/487)** Frontend architecture and routing restructuring (supports consistent navigation placement and predictable route patterns).
+- **[PR #511](https://github.com/bounswe/bounswe2025group4/pull/511)** Theme support for toast notifications (dark/light readability and contrast improvements for transient UI messages).
+
+**Reasoning:**  
+After Milestone 2, the project introduced and stabilized multiple **dynamic, stateful UI surfaces** (notifications, badges, activity stream). These features raise accessibility risk because they frequently involve icon-only controls, changing states (read/unread), and list-based navigation with nested interactions. The Milestone 3 work mitigated these risks by ensuring that interactive elements expose clear user intent and consistent behavior.
+
+- **Name / Role / Value (WCAG 2.1 — 4.1.2):** The new UIs rely on consistent component design patterns so that assistive technologies can interpret what an element *is* (role), what it *does* (name), and what its *current state* is (value/state). Notifications, for example, require a clear distinction between read vs unread states; badges require meaningful textual representation rather than icon-only interpretation.
+- **Keyboard and focus considerations (WCAG 2.1 — 2.1.1 / 2.4.7):** Routing and UI refactors contributed to more predictable navigation and reduced “focus traps” in menus/modals. UI polish PR work focused on reducing edge-case breakdowns that often cause inaccessible states (e.g., missing feedback, unclear error states, inconsistent navigation paths).
+- **Contrast and theme reliability (WCAG 2.1 — 1.4.3):** Toast and notification surfaces are easy to miss for users with low vision, especially under dark mode. Theme work ensured that transient messages and interactive UI states remain readable and distinguishable.
+
+---
+
+#### ActivityStreams 2.0
+
+**Evidence (Milestone 3 artifacts):**
+- **[Issue #518](https://github.com/bounswe/bounswe2025group4/issues/518)**  Display user activity stream in profile (frontend consumer requirement).
+- **[PR #528](https://github.com/bounswe/bounswe2025group4/pull/528)** Activity stream frontend implementation (renders ActivityStreams-like events into a user-facing timeline).
+- **[Issue #507](https://github.com/bounswe/bounswe2025group4/issues/507)** Implement activity stream on backend with logged activity types and retrieval endpoint `/api/activities/user/{userId}`.
+- **[PR #529](https://github.com/bounswe/bounswe2025group4/pull/529)** Forum statistics on homepage dashboard (consumes aggregated activity-derived metrics; ensures consistent event-driven counters in UI).
+
+**Reasoning:**  
+The ActivityStreams 2.0 standard encourages expressing user actions as structured activities with clear semantics, enabling both machine consumption and human-friendly presentation. During Milestone 3, the system adopted this approach end-to-end: backend logs user actions as activity entries and exposes them through an API, while the frontend consumes and displays these events on the user profile.
+
+Based on the provided example output, the implementation aligns with ActivityStreams intent in the following ways:
+
+- **Standard context and structure:** Activities are returned with an ActivityStreams context (`@context`) and are wrapped in a collection structure (`OrderedCollection`) to support ordered retrieval and timeline rendering.
+- **Typed activities:** Each item includes a meaningful `type` (e.g., `Join`) to represent what happened, enabling consistent rendering rules on the frontend.
+- **Actor and object modeling:** The payload includes a structured `actor` (as `Person`) and a structured `object` representing the target of the action (e.g., an `Application`), which makes activities self-descriptive and reduces the need for fragile client-side inference.
+- **Temporal ordering:** A `published` timestamp exists at both the collection and item level, enabling stable chronological sorting and consistent “time ago” presentation in the UI.
+
+The front-end work in PR #528 specifically fulfills the “consumer” side of the standard by turning machine-readable activity objects into a readable activity feed without losing semantic information (type/actor/object/time).
 
 ## 4.6 Testing & Quality Assurance
 
