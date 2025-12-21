@@ -755,16 +755,23 @@ Throughout Milestone 3, I collaborated closely with backend and mobile team memb
 
 ### İsmail Tarık Erkan (Frontend)
 1. **Responsibilities:**
+As a frontend developer for this project, in milestone 3, my main responsibility was to implement the Forum page and its features. I was responsible for checking the endpoints to see if they cover all requirements and made contact with the backend if there are any problems or missing endpoints. Also I was responsible for checking my team's contributions as well.
 2. **Main Contributions:**
+My main contribution was the Forum page. I first corrected the forum endpoints by contacting with the backend team. After that I implemented the endpoints with the requirements in mind. I thought about the UI/UX while constructing the page and it's components. Also I corrected the theme for the toast notifications and checked my team's PR's.
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #267](https://github.com/bounswe/bounswe2025group4/issues/267): I have implemented the Forum page and its components.
+     - [Issue #489](https://github.com/bounswe/bounswe2025group4/issues/489): I have corrected the UI theme for the toast notifications.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #479](https://github.com/bounswe/bounswe2025group4/issues/479): I have created an issue for the backend to implement missing endpoints.
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+   - [PR #511](https://github.com/bounswe/bounswe2025group4/pull/511): (Created & Merged) Correction for the toast notifications.
+   - [PR #505](https://github.com/bounswe/bounswe2025group4/pull/505): (Created & Merged) Implementation for the forum page and its components. - Some backend endpoints were missing so I created an issue for it and resolved it.
+   - [PR #523](https://github.com/bounswe/bounswe2025group4/pull/523): (Reviewed) Review of frontend badges implementation
+   - [PR #528](https://github.com/bounswe/bounswe2025group4/pull/528): (Reviewed) Review of frontend activity stream implementation
+
 5. **Additional Information:**
+For the milestone 3, my development process was without any conflict. I have recieved some feedback from my team members and fixed the issues that I had.
 
 
 ### Asaf Kanlıpıçak (Backend)
