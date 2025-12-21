@@ -761,11 +761,11 @@ In addition to my direct contributions, I actively participated in reviewing fro
 ### Asaf Kanlıpıçak (Backend)
 1. **Responsibilities:** During this milestone, I worked as backend developer responsible for implementing core system features and maintaining existing modules. My primary focus was the development of the activity stream and account deletion systems, while also ensuring the forum module remained stable. Additionally, I took an active role in managing API documentation and performing code reviews to maintain high code quality across the backend repository.
 2. **Main Contributions:** I fully implemented the Activity Stream functionality and the Account Deletion feature, covering logic design and database integration. I finalized all requested changes and fixes for the Forum module to ensure seamless operation. Furthermore, I contributed to the API documentation and maintained system consistency by reviewing peer pull requests and aligning them with project standards.
-3. **Significant Issues (Top 3 per category):**
+3. **Significant Issues:**
    - **Code-Related:**
-     - Issue [#479](https://github.com/bounswe/bounswe2025group4/issues/479): [I have implemented the requested changes and fixes for forum module.	]
-     - Issue [#507](https://github.com/bounswe/bounswe2025group4/issues/507): [I have created the issue & implemented the activity stream module.]
-     - Issue [#520](https://github.com/bounswe/bounswe2025group4/issues/520): [I have created the issue & implemented account deletion feature.]
+     - Issue [#479](https://github.com/bounswe/bounswe2025group4/issues/479): I have implemented the requested changes and fixes for forum module.
+     - Issue [#507](https://github.com/bounswe/bounswe2025group4/issues/507): I have created the issue & implemented the activity stream module.
+     - Issue [#520](https://github.com/bounswe/bounswe2025group4/issues/520): I have created the issue & implemented account deletion feature.
    - **Non-Code-Related:**
      - Wiki: [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group4/wiki/Lab-9:-Milestone-3-Demo-Preparation): I have contributed to the Demo Data Strategy
 4. **Pull Requests:**
