@@ -461,8 +461,8 @@ In addition to my direct contributions, I actively participated in reviewing fro
 ---
 
 ## 6. Final Software Release & Setup
-- **Release Tag:** customer-milestone-3_cmpe451-fall2025
-- **Live Deployment:** [URL]
-- **README Instructions:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [Link to release asset]
+- **Release Tag:** [customer-milestone-3_cmpe451-fall2025](https://github.com/bounswe/bounswe2025group4/tree/customer-milestone-3_cmpe451-fall2025)
+- **Live Deployment:** https://bounswe-jobboard.pages.dev
+- **README Instructions:** [README.md](https://github.com/bounswe/bounswe2025group4/blob/main/README.md)
+- **Docker Setup:** [docker-compose.yml](https://github.com/bounswe/bounswe2025group4/blob/main/docker-compose.yml)
+- **Mobile APK:** [app-release.apk](https://github.com/bounswe/bounswe2025group4/releases/download/customer-milestone-3_cmpe451-fall2025/app-release.apk)
