@@ -664,17 +664,33 @@ In addition to my direct contributions, I actively participated in reviewing fro
 5. **Additional Information:**
 
 ### Hande Karabul (Frontend)
-1. **Responsibilities:**
-2. **Main Contributions:**
+
+1. **Responsibilities:**  
+During Milestone 3, I worked as a frontend developer focusing on implementing and integrating core frontend features. My responsibilities mainly included contributing to the mentorship flow rework, working on admin and report-related UI components, and ensuring correct state handling and UI consistency across user flows.
+
+2. **Main Contributions:**  
+I contributed to the mentorship flow rework, improvements in mentorship navigation, and admin/report-related frontend functionality. I also reviewed selected frontend changes to help maintain consistency, correctness, and alignment with backend requirements.
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - **[Issue #275](https://github.com/bounswe/bounswe2025group4/issues/275):** Implemented frontend components for the Admin Dashboard, including protected routing and moderation-related UI elements.
+     - **[Issue #483](https://github.com/bounswe/bounswe2025group4/issues/483):** Worked on the mentorship flow UI rework and integrations, focusing on combining resume preview and chat functionality.
+     - **[Issue #499](https://github.com/bounswe/bounswe2025group4/issues/499):** Updated the registration flow to support additional required and optional profile fields to resolve backend validation issues.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+     - **[Issue #441](https://github.com/bounswe/bounswe2025group4/issues/441):** Reviewed and closed the issue by validating frontend behavior and ensuring alignment with expected user flows.
+     - **[Issue #429](https://github.com/bounswe/bounswe2025group4/issues/429):** Reviewed and validated the module-based frontend architecture refactor to ensure routing correctness and overall build stability.
+
+4. **Pull Requests:**  
+   - **[PR #500](https://github.com/bounswe/bounswe2025group4/pull/500):** (Created & Merged) Improved mentorship navigation and state handling across mentorship list, active mentorship, and chat views.  
+   - **[PR #505](https://github.com/bounswe/bounswe2025group4/pull/505):** (Reviewed & Merged) Reviewed and merged the Networking Forum module, enabling thread and comment creation, editing, deletion, reactions, and real-time interaction updates.  
+   - **[PR #510](https://github.com/bounswe/bounswe2025group4/pull/510):** (Created & Merged) Reworked the mentorship flow UI and integrations by implementing the updated UI structure and combined resume and chat flow.  
+   - **[PR #512](https://github.com/bounswe/bounswe2025group4/pull/512):** (Created & Merged) Implemented admin and report-related frontend improvements, focusing on simplifying the UI and supporting moderation workflows.  
+   - **[PR #491](https://github.com/bounswe/bounswe2025group4/pull/491):** (Reviewed) Reviewed the TanStack Query migration to validate correct data fetching, caching, and invalidation behavior.  
+   - **[PR #511](https://github.com/bounswe/bounswe2025group4/pull/511):** (Reviewed) Reviewed frontend UI theming updates to ensure visual consistency and accessibility.
+
+5. **Additional Information:**  
+Throughout Milestone 3, I contributed to frontend development by implementing assigned features, participating in UI improvements, and reviewing frontend changes when needed. My work focused on ensuring correct behavior, usability, and consistency across the application.
+
 
 ### Burcu Kılıç (Mobile)
 1. **Responsibilities:**
