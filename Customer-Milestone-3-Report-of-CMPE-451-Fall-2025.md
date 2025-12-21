@@ -698,6 +698,7 @@ Throughout Milestone 3, I contributed to frontend development by implementing as
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
      - [Issue #478](https://github.com/bounswe/bounswe2025group4/issues/478): Closed the issue for the badges implementation in the mobile.  
+     - [Issue #290](https://github.com/bounswe/bounswe2025group4/issues/290): Resolved and linked the issue for mentorship DM.
 4. **Pull Requests:**
    - [PR #522](https://github.com/bounswe/bounswe2025group4/pull/522): (Created & Merged) I implemented mentorship & direct messaging functionalities.  
    - [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509): (Reviewed) I reviewed and approved the PR for the forum in mobile.  
