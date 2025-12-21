@@ -213,17 +213,41 @@ curl -X 'POST' 'https://jobboard-backend-728855696411.europe-west1.run.app/api/w
 ## 5. Individual Contributions
 
 ### Yağız Kaan Aydoğdu (Frontend)
-1. **Responsibilities:**
-2. **Main Contributions:**
+
+1. **Responsibilities:**  
+During Milestone 3, I worked as a frontend developer with a strong focus on system-wide frontend architecture, feature implementation, testing infrastructure, and UI/UX quality. My responsibilities covered implementing the badge features, ensuring and creating a unified report system for scalability in the UI, designing and integrating the notification system from scratch, ensuring correctness through automated testing, and polishing the user interface to handle edge cases and error scenarios gracefully. In addition, I took ownership of refactoring existing frontend structures like implementing a module structure and seperation of the services, types etc. and also migration to Tanstack Query to improve long-term maintainability. In this process, I have actively collaborated with backend developers to ensure seamless frontend–backend alignment, especially for newly introduced features such as notifications, activity streams, badges, and forum-related functionality.
+
+2. **Main Contributions:**  
+I implemented several major user-facing features that are central to the platform’s engagement and transparency goals. These include the frontend notification system, user badges and badge overview pages, the user activity stream displayed on profiles, and real forum statistics integrated into the homepage dashboard. To improve data consistency, performance, and developer experience, I led the migration of API calls to TanStack Query and restructured the API service layer accordingly. Beyond feature development, I established the frontend end-to-end testing framework using Selenium and implemented E2E tests for critical flows such as the job application process. I also contributed to frontend unit and integration testing planning to ensure test coverage is aligned with project quality requirements. Additionally, I carried out a significant refactor of the frontend folder structure, routing, and module organization, which reduced technical debt and improved scalability for future milestones. Throughout the milestone, I focused heavily on UI polish, localization improvements, routing enhancements, and handling of edge cases to deliver a more robust and production-ready frontend experience.
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - **[Issue #371](https://github.com/bounswe/bounswe2025group4/issues/371):** Migrated frontend API calls to TanStack Query and overhauled the API service layer, enabling standardized data fetching, caching, and error handling across the application.
+     - **[Issue #518](https://github.com/bounswe/bounswe2025group4/issues/518):** Implemented the user activity stream on profile pages, allowing users to view their historical actions and increasing transparency and engagement.
+     - **[Issue #504](https://github.com/bounswe/bounswe2025group4/issues/504):** Displayed user badges on profile pages and implemented a dedicated badges overview page, supporting the platform’s gamification and engagement mechanisms.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+     - **[Issue #395](https://github.com/bounswe/bounswe2025group4/issues/395):** Planned and set up the frontend end-to-end testing framework, defining testing scope, tooling, and best practices.
+     - **[Issue #372](https://github.com/bounswe/bounswe2025group4/issues/372):** Planned frontend unit and integration testing strategy, including tooling selection and coverage goals.
+     - **[Issue #480](https://github.com/bounswe/bounswe2025group4/issues/480):** Contributed to revisiting and clarifying notification system requirements to ensure consistent frontend behavior and alignment with backend design.
+
+4. **Pull Requests:**  
+   - **[PR #533](https://github.com/bounswe/bounswe2025group4/pull/533):** (Created & Merged) Frontend polish, UI cleanup, improved error handling, and resolution of multiple edge cases – No conflicts.
+   - **[PR #532](https://github.com/bounswe/bounswe2025group4/pull/532):** (Created & Merged) Added end-to-end tests for the job application flow using Selenium – No conflicts.
+   - **[PR #529](https://github.com/bounswe/bounswe2025group4/pull/529):** (Created & Merged) Integrated real forum statistics into the homepage dashboard – No conflicts.
+   - **[PR #528](https://github.com/bounswe/bounswe2025group4/pull/528):** (Created & Merged) Implemented the frontend activity stream feature – No conflicts.
+   - **[PR #523](https://github.com/bounswe/bounswe2025group4/pull/523):** (Created & Merged) Implemented the frontend badge system and badges overview page – Some conflicts due to refactored mentorship rework resolved with rebase.
+   - **[PR #521](https://github.com/bounswe/bounswe2025group4/pull/521):** (Created & Merged) Implemented the notification system frontend, including UI components and state management – No conflicts.
+   - **[PR #491](https://github.com/bounswe/bounswe2025group4/pull/491):** (Created & Merged) Refactored frontend data layer using TanStack Query – Minor merge conflicts resolved during rebase.
+   - **[PR #487](https://github.com/bounswe/bounswe2025group4/pull/487):** (Created & Merged) Refactored frontend architecture and routing structure to improve maintainability – No conflicts.
+   - **[PR #486](https://github.com/bounswe/bounswe2025group4/pull/486):** (Created & Merged) Added helpful vote functionality to workplace reviews on the frontend – No conflicts.
+   - **[PR #527](https://github.com/bounswe/bounswe2025group4/pull/527):** (Reviewed) Reviewed backend fix to make Community Dashboard publicly accessible and verified frontend compatibility.  
+   - **[PR #512](https://github.com/bounswe/bounswe2025group4/pull/512):** (Reviewed) Reviewed admin panel frontend implementation for correct routing, permissions, and UI consistency.  
+   - **[PR #511](https://github.com/bounswe/bounswe2025group4/pull/511):** (Reviewed) Reviewed theme support for toast notifications and ensured dark/light mode compatibility.  
+   - **[PR #510](https://github.com/bounswe/bounswe2025group4/pull/510):** (Reviewed) Reviewed mentorship flow UI rework and dashboard integration for frontend consistency and edge cases.  
+   - **[PR #500](https://github.com/bounswe/bounswe2025group4/pull/500):** (Reviewed) Reviewed registration form updates adding user profile fields and verified frontend validation logic.  
+
+5. **Additional Information:**  
+In addition to my direct contributions, I actively participated in reviewing frontend-related changes and coordinating with backend developers to ensure API compatibility and correct data flow. All contributions were completed and merged under Milestone 3 and are fully verifiable via closed issues and merged pull requests. My work primarily emphasized frontend quality, maintainability, scalability, and alignment with the platform’s non-functional requirements such as robustness, usability, and performance.
 
 ### Mehmet Batuhan Çok (Mobile)
 1. **Responsibilities:**
