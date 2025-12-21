@@ -172,7 +172,7 @@
 - [Mehmet Batuhan Çok](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90MehmetBatuhanCok)
 - [Sezer Çot](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90SezerCot)
 - [Enver Eren](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90EnverEren)
-- [İsmail Tarık Erkan]()
+- [İsmail Tarık Erkan](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90IsmailTarikErkan)
 - [Asaf Kanlıpıçak](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90AsafKanlipicak)
 - [Hande Karabul](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90HandeKarabul)
 - [Burcu Kılıç](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90BurcuK%C4%B1l%C4%B1%C3%A7)
