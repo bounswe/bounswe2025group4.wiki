@@ -94,7 +94,7 @@ Despite these points, the project demonstrates steady improvement across milesto
 |------------|-------------------------|--------------------|
 | **Yağız Kaan Aydoğdu** | Led frontend development during Milestone 3 by implementing core user-facing features such as notifications, badges, activity stream, forum statistics, and helpful votes UI. Refactored frontend architecture and data layer using TanStack Query to improve maintainability and performance. Established end-to-end testing infrastructure with Selenium and implemented E2E tests for critical flows (e.g., job application). Focused on UI/UX polish, localization, routing improvements, and edge-case handling, while coordinating closely with backend developers to ensure API consistency and stable integration. | [PR #533](https://github.com/bounswe/bounswe2025group4/pull/533), [PR #532](https://github.com/bounswe/bounswe2025group4/pull/532), [PR #529](https://github.com/bounswe/bounswe2025group4/pull/529), [PR #528](https://github.com/bounswe/bounswe2025group4/pull/528), [PR #523](https://github.com/bounswe/bounswe2025group4/pull/523), [PR #521](https://github.com/bounswe/bounswe2025group4/pull/521), [PR #491](https://github.com/bounswe/bounswe2025group4/pull/491), [Issue #371](https://github.com/bounswe/bounswe2025group4/issues/371), [Issue #518](https://github.com/bounswe/bounswe2025group4/issues/518) |
 | Mehmet Batuhan Çok | [Summary] | [Link #1], [Link #2] |
-| Sezer Çot | [Summary] | [Link #1], [Link #2] |
+| Sezer Çot | I implemented a complete **real-time** notification system using. I updated the registration flow to require some fields, and to simultaneously create a user profile. I also updated the mentorship request and related flows. In addition, I reviewed and validated multiple pull requests, including the enhanced API documentation, the activity stream implementation (verifying its overall flow and functionality), and the badge system implementation, ensuring correct behavior and end-to-end integration. | [Issue #271](https://github.com/bounswe/bounswe2025group4/issues/271), [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506), [Issue #475](https://github.com/bounswe/bounswe2025group4/issues/475), [PR #494](https://github.com/bounswe/bounswe2025group4/pull/494), [Issue #492](https://github.com/bounswe/bounswe2025group4/issues/492), [PR #497](https://github.com/bounswe/bounswe2025group4/pull/497) |
 | Enver Eren | I implemented backend admin moderation and reporting endpoints, added helpful count logic for workplace reviews, and finalized Swagger documentation; additionally reviewed and validated multiple PRs for backend–frontend consistency. | [PR #525](https://github.com/bounswe/bounswe2025group4/pull/525), [Issue #516](https://github.com/bounswe/bounswe2025group4/issues/516), [PR #501](https://github.com/bounswe/bounswe2025group4/pull/501), [Issue #260](https://github.com/bounswe/bounswe2025group4/issues/260), [PR #484](https://github.com/bounswe/bounswe2025group4/pull/484), [Issue #481](https://github.com/bounswe/bounswe2025group4/issues/481) |
 | İsmail Tarık Erkan | [Summary] | [Link #1], [Link #2] |
 | Asaf Kanlıpıçak | [Summary] | [Link #1], [Link #2] |
@@ -694,17 +694,31 @@ In addition to my direct contributions, I actively participated in reviewing fro
 5. **Additional Information:**
 
 ### Sezer Çot (Backend)
-1. **Responsibilities:**
-2. **Main Contributions:**
+1. **Responsibilities:** During Milestone 3, I worked on the backend team, focusing primarily on the real-time notification system and refactoring parts of the registration and mentorship flows. I was responsible for implementing and validating backend features related to notification activities, while working closely with the mobile and frontend teams.
+2. **Main Contributions:** I implemented the backend endpoints required for the notification system (WebSocket, STOMP, and REST). In addition, I added profile creation to the registration flow and refactored the mentorship models to require motivation during requests and a response message upon responding. Moreover, I helped populate the system with meaningful mock data, which was used during testing and demonstrations to better reflect realistic user scenarios and workflows.
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #271](https://github.com/bounswe/bounswe2025group4/issues/271): I implemented a complete `real-time` notification system using `STOMP`, `WebSocket`, and `REST`.
+     - [Issue #475](https://github.com/bounswe/bounswe2025group4/issues/475): I updated the registration flow to require `firstName`, `lastName`, `pronun`, and `bio` fields, and to simultaneously create a user profile.
+     - [Issue #492](https://github.com/bounswe/bounswe2025group4/issues/492): I updated the mentorship request and related flows by adding `motivation` and `responseMessage` fields.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #476](https://github.com/bounswe/bounswe2025group4/issues/476): I revisited the `Resume Review & Mentorship Requirements` to ensure alignment with customer expectations.
+     - [Issue #480](https://github.com/bounswe/bounswe2025group4/issues/480): I revisited the `Notification System Requirements` to ensure alignment with customer expectations.
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+
+   - [PR #494](https://github.com/bounswe/bounswe2025group4/pull/494): (Created & Merged) I updated the registration flow to require `firstName`, `lastName`, `pronun`, and `bio` fields, and to simultaneously create a user profile.
+   - [PR #497](https://github.com/bounswe/bounswe2025group4/pull/497): (Created & Merged) I updated the mentorship request and related flows by adding `motivation` and `responseMessage` fields.
+   - [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506): (Created) I implemented a complete `real-time` notification system using `STOMP`, `WebSocket`, and `REST`.
+   - [PR #536](https://github.com/bounswe/bounswe2025group4/pull/536): (Created & Merged) I removed the `ROLE_ADMIN` from user registration to prevent users from registering as administrators.
+   - [PR #537](https://github.com/bounswe/bounswe2025group4/pull/537): (Created & Merged) I merged the latest changes from the `dev` branch into the `main` branch to prepare and deploy a `production release`.
+   - [PR #539](https://github.com/bounswe/bounswe2025group4/pull/539): (Created & Merged) I deactivated `OTP` and `2FA` in the production environment.
+   - [PR #496](https://github.com/bounswe/bounswe2025group4/pull/496): (Reviewed) I reviewed and tested the badge system implementation and its end-to-end flow to ensure correct behavior and integration.
+   - [PR #508](https://github.com/bounswe/bounswe2025group4/pull/508): (Reviewed) I reviewed and tested the activity stream implementation, verifying its overall flow and functionality.
+   - [PR #534](https://github.com/bounswe/bounswe2025group4/pull/534): (Reviewed) I reviewed and tested the enhanced API documentation PR
+   - [PR #493](https://github.com/bounswe/bounswe2025group4/pull/493): (Conflict) Conflicts occurred. After rebasing from `origin/dev`, conflicts unexpectedly appeared from the frontend branch, which should not have happened according to our branch policy. Even after resolving these conflicts during the rebase, Git continued to report conflicts, and similar issues also appeared on the mobile side. At this point, I concluded that Git might have entered an inconsistent state, so instead of force-resolving the existing branch, I created a [`new branch`](https://github.com/bounswe/bounswe2025group4/pull/506), migrated the changes there, and resolved the issue.
+    
+5. **Additional Information:** I actively communicated with mobile and frontend team members to clearly align on component ownership and integration points for the features I implemented. I also provided multiple reviews to ensure consistency between backend logic and UI behavior. Additionally, to effectively test and verify my backend implementations—especially real-time features—I implemented supporting UI components to enable end-to-end, real-time testing and validation.
 
 ### Enver Eren (Backend)
 1. **Responsibilities:** During Milestone 3, I worked as a backend developer, focusing primarily on admin moderation, content reporting functionality, and API documentation. I was responsible for implementing and validating backend features related to report handling and administrative actions, while also reviewing frontend-related pull requests to ensure smooth backend–frontend integration for admin and report functionalities. 
