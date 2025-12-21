@@ -758,17 +758,24 @@ In addition to my direct contributions, I actively participated in reviewing fro
 5. **Additional Information:**
 
 ### Asaf Kanlıpıçak (Backend)
-1. **Responsibilities:**
-2. **Main Contributions:**
+1. **Responsibilities:** During this milestone, I worked as backend developer responsible for implementing core system features and maintaining existing modules. My primary focus was the development of the activity stream and account deletion systems, while also ensuring the forum module remained stable. Additionally, I took an active role in managing API documentation and performing code reviews to maintain high code quality across the backend repository.
+2. **Main Contributions:** I fully implemented the Activity Stream functionality and the Account Deletion feature, covering logic design and database integration. I finalized all requested changes and fixes for the Forum module to ensure seamless operation. Furthermore, I contributed to the API documentation and maintained system consistency by reviewing peer pull requests and aligning them with project standards.
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
      - [Issue #ID]: [Brief explanation]
      - [Issue #ID]: [Brief explanation]
-   - **Non-Code-Related:**
      - [Issue #ID]: [Brief explanation]
+     - [Issue #ID]: [Brief explanation]
+***
+
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
-5. **Additional Information:**
+   - [PR #498]: (Created & Merged) Forum module changes and fixes – None
+   - [PR #508]: (Created & Merged) Activity stream implementation – None
+   - [PR #524]: (Created & Merged) Account deletion implementation – None
+   - [PR #525]: (Contributed & Reviewed) API documentation review and contribution – None
+   - [PR #506]: (Reviewed) Review of notification system implementation – N/A
+5. **Additional Information:** I did not experience any merge conflicts. I rebased my branches properly.
+
 
 ### Hande Karabul (Frontend)
 
