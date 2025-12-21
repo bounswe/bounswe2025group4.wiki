@@ -1,6 +1,6 @@
 # Customer Milestone 3 Report of CMPE 451 Fall 2025
 
-**Deliverable:** Status  
+**Deliverable:** Done   
 **Report Date:** 21.12.2025, 17:00  
 **Group Number:** 4
 
@@ -22,15 +22,67 @@
 - **Mobile Release:** [1.0.0 (Official release)](https://github.com/bounswe/bounswe2025group4/releases/tag/customer-milestone-3_cmpe451-fall2025)
 ---
 
-## 3. Project Review
-
 ### Executive Summary
-1. **Project Status Summary:**
-2. **Deliverable Status:**
-3. **Final Release Notes:**
-4. **Process Improvements:**
-5. **Final Milestone Demo Reflections:**
-6. **What Could Have Been Done Differently:**
+
+#### 1. **Project Status Summary:**  
+The project has reached a stable and feature-complete state aligned with the objectives defined at the beginning of the term. By the Final Milestone, the system evolved into a cohesive, end-to-end application that integrates backend services, frontend web interfaces, mobile application, and supporting infrastructure in a consistent and testable manner. Core functionalities such as ethical job listings, job applications, volunteering, mentorship and resume review workflows, workplace reviews, networking forum interactions, notifications, activity tracking, and administrative moderation are implemented and integrated across the system.
+
+From a technical perspective, the project demonstrates a mature software engineering process: requirements were translated into modular components, APIs were documented and consumed consistently, and critical user flows were validated through testing. The final state reflects a shift from feature construction to stabilization, polish, and verification, indicating readiness for demonstration and evaluation rather than continued exploratory development.
+
+#### 2. **Deliverable Status:**  
+All major deliverables required for the Final Milestone have been completed and are traceable through the repository:
+
+- **Requirements & Design Artifacts:** Functional and non-functional requirements are documented and reflected in implemented features such as role-based access, notification handling, moderation tools, and ethical filtering mechanisms.
+- **Implementation:**  
+  - Backend delivers RESTful APIs supporting job postings, applications, mentorship, reviews, forum activities, notifications, activity streams, and admin moderation.
+  - Frontend and Mobile implement user-facing workflows including job search and application, profile management, badges, activity streams, forum statistics, notifications, and mentorship dashboards.
+  - Frontend additionaly implements an interface for the administration, accessed only by the admin users.
+- **Testing:** Unit, integration, and end-to-end testing frameworks are established, with E2E tests covering critical flows such as job applications.
+- **Documentation:** API documentation via Swagger is finalized, and repository artifacts (issues, PRs, wiki pages) reflect verifiable individual and group contributions.
+- **Demo Readiness:** The system is populated with realistic mock data, enabling meaningful demonstration of end-to-end user scenarios.
+
+Overall, the deliverables are complete, integrated, and aligned with the expectations of the Final Milestone.
+
+#### 3. **Final Release Notes:**  
+The final release consolidates features introduced incrementally throughout the milestones into a stable version of the platform. Key highlights include:
+- Fully functional job posting and application flow with ethical policy tagging.
+- Enabling non-profit volunteering positions to be opened, as well as the support for disabled individuals.
+- Mentorship and resume review workflows with notifications and status tracking.
+- Workplace reviews with helpful vote counts and aggregated statistics.
+- Networking forum with activity logging and community dashboard statistics.
+- User profiles enriched with badges, activity streams, and extended personal information.
+- Admin moderation and reporting tools enabling content governance.
+- Notification system integrated across backend and frontend.
+- Refactored frontend architecture and standardized data fetching using TanStack Query.
+- Improved UI/UX consistency, localization, error handling, and edge-case management.
+- Established testing infrastructure supporting quality assurance for critical flows.
+
+This release focuses on completeness, consistency, and demonstrability rather than introducing experimental features.
+
+#### 4. **Process Improvements:**  
+Based on feedback from earlier milestones, the team introduced several process-level improvements:
+- **Stronger Issue and PR Discipline:** Tasks were broken down more granularly, with clearer acceptance criteria and tighter linkage between issues and pull requests. This improved traceability and evaluation readiness.
+- **More Domain Specific and Defined Features:** Features that mean something to the app based on the domain rather than generic features are prioritized, new flows added such as resume review screens.
+- **Earlier Focus on Refactoring:** Architectural refactors, especially on the frontend and API service layers, were prioritized before adding new features. This reduced technical debt and simplified later integrations.
+- **Testing as a First-Class Concern:** Testing frameworks (unit, integration, E2E) were planned and set up earlier compared to previous milestones, improving confidence in feature stability.
+- **Improved Cross-Team Coordination:** Backend–frontend alignment improved through clearer API contracts, Swagger documentation, and systematic code reviews, reducing late-stage integration issues.
+
+These changes led to smoother final integration, fewer regressions near the deadline, and a more polished demo experience.
+
+#### 5. **Final Milestone Demo Reflections:**  
+The Final Milestone Demo highlighted the importance of realistic data and coherent user journeys. Populating the system with meaningful mock data significantly improved the clarity of the demo, allowing customers to understand feature interactions rather than isolated components. The demo also showed that UI polish and error handling are as critical as core functionality when presenting a system to an external audience.
+
+One key lesson learned is that integration and demo preparation require dedicated time. Even when features are “implemented,” aligning them into a seamless narrative for demonstration exposed minor gaps that were not apparent during isolated development. The demo reinforced the value of end-to-end testing and early demo rehearsals.
+
+#### 6. **What Could Have Been Done Differently:**  
+In hindsight, several adjustments at the start of the project could have further improved the outcome:
+- **Earlier End-to-End Perspective:** Designing user flows and demo scenarios earlier could have guided implementation priorities more effectively and reduced last-minute adjustments.
+- **Earlier Testing Strategy Definition:** While testing was eventually integrated, defining coverage goals and E2E scenarios from the first milestone could have further reduced integration risk.
+- **Stronger Initial Architecture Decisions:** Some refactors later in the project indicate that earlier architectural discussions—especially around frontend module boundaries and API service design—could have saved time.
+- **More Structured Demo Planning:** Treating the demo itself as a deliverable earlier would have allowed incremental validation of presentation readiness, not just feature completeness.
+
+Despite these points, the project demonstrates steady improvement across milestones and reflects a learning-oriented development process consistent with the goals of the course.
+
 
 ---
 
@@ -40,7 +92,7 @@
 
 | Team Member | Contributions (Summary) | Major PRs / Issues |
 |------------|-------------------------|--------------------|
-| Yağız Kaan Aydoğdu | [Summary] | [Link #1], [Link #2] |
+| **Yağız Kaan Aydoğdu** | Led frontend development during Milestone 3 by implementing core user-facing features such as notifications, badges, activity stream, forum statistics, and helpful votes UI. Refactored frontend architecture and data layer using TanStack Query to improve maintainability and performance. Established end-to-end testing infrastructure with Selenium and implemented E2E tests for critical flows (e.g., job application). Focused on UI/UX polish, localization, routing improvements, and edge-case handling, while coordinating closely with backend developers to ensure API consistency and stable integration. | [PR #533](https://github.com/bounswe/bounswe2025group4/pull/533), [PR #532](https://github.com/bounswe/bounswe2025group4/pull/532), [PR #529](https://github.com/bounswe/bounswe2025group4/pull/529), [PR #528](https://github.com/bounswe/bounswe2025group4/pull/528), [PR #523](https://github.com/bounswe/bounswe2025group4/pull/523), [PR #521](https://github.com/bounswe/bounswe2025group4/pull/521), [PR #491](https://github.com/bounswe/bounswe2025group4/pull/491), [Issue #371](https://github.com/bounswe/bounswe2025group4/issues/371), [Issue #518](https://github.com/bounswe/bounswe2025group4/issues/518) |
 | Mehmet Batuhan Çok | [Summary] | [Link #1], [Link #2] |
 | Sezer Çot | [Summary] | [Link #1], [Link #2] |
 | Enver Eren | I implemented backend admin moderation and reporting endpoints, added helpful count logic for workplace reviews, and finalized Swagger documentation; additionally reviewed and validated multiple PRs for backend–frontend consistency. | [PR #525](https://github.com/bounswe/bounswe2025group4/pull/525), [Issue #516](https://github.com/bounswe/bounswe2025group4/issues/516), [PR #501](https://github.com/bounswe/bounswe2025group4/pull/501), [Issue #260](https://github.com/bounswe/bounswe2025group4/issues/260), [PR #484](https://github.com/bounswe/bounswe2025group4/pull/484), [Issue #481](https://github.com/bounswe/bounswe2025group4/issues/481) |
