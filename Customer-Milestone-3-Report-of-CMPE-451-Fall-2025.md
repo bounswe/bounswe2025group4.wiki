@@ -101,7 +101,8 @@ Despite these points, the project demonstrates steady improvement across milesto
 | Hande Karabul | [Summary] | [Link #1], [Link #2] |
 | Burcu Kılıç | [Summary] | [Link #1], [Link #2] |
 | Ömer Faruk Koramaz | I developed and integrated the mobile notification and navigation system, reviewed backend–mobile notification compatibility, tested core mobile modules (mentorship, forum, DM), and prepared and published the final APK to ensure a stable milestone release. | [Issue #477](https://github.com/bounswe/bounswe2025group4/issues/477), [PR #531](https://github.com/bounswe/bounswe2025group4/pull/531), [PR #506](https://github.com/bounswe/bounswe2025group4/pull/506), [PR #509](https://github.com/bounswe/bounswe2025group4/pull/509), [PR #522](https://github.com/bounswe/bounswe2025group4/pull/522), [APK Release](https://github.com/bounswe/bounswe2025group4/releases/tag/milestone3-apk-release) |
-| Burak Tigin | [Summary] | [Link #1], [Link #2] |
+| Burak Tigin | In this milestone, I implemented the badge system on the backend. I defined which badges would be available in the system and created the mechanism for users to automatically earn badges based on their activities such as forum participation, job applications, and mentorship. Additionally, I integrated the community dashboard's forum statistics with real data after the forum feature was implemented, replacing the previously mocked data.
+ | [Link #1], [Link #2] |
 | Gökberk Yavuz | [Summary] | [Link #1], [Link #2] |
 
 ### 4.2 Status of Requirements
