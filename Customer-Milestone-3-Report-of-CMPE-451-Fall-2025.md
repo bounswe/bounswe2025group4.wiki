@@ -526,13 +526,21 @@ The front-end work in PR #528 specifically fulfills the “consumer” side of t
 ### New Test Evidence
 - **Unit Tests:**
   - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/shared/hooks/useReportModal.test.tsx
-https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/shared/hooks/useReviewHelpful.test.tsx
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/shared/hooks/useReviewHelpful.test.tsx
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/unit/forum_comment_test.dart
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/unit/forum_post_test.dart
 - **Integration Tests:**  
   - https://github.com/bounswe/bounswe2025group4/tree/main/apps/jobboard-frontend/src/__tests__/integration
   - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/src/__tests__/profile/pages/ProfilePage.test.tsx
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/integration/forum_integration_test.dart
 - **End-to-end (E2E) Tests:**  
   - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/tests/e2e/selenium/specs/jobs/04-job-application.test.ts
-- **UI/UX Tests:** [Link to source code]
+- **UI/UX Tests:**
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/features/forum/thread_tile_test.dart
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/features/forum/comment_tile_test.dart
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/features/forum/create_thread_screen_test.dart
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/features/forum/forum_page_test.dart
+  - https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/test/features/forum/thread_detail_screen_test.dart
 
 ### Impact Analysis
 
