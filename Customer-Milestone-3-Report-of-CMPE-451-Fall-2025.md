@@ -681,17 +681,26 @@ I implemented several major user-facing features that are central to the platfor
 In addition to my direct contributions, I actively participated in reviewing frontend-related changes and coordinating with backend developers to ensure API compatibility and correct data flow. All contributions were completed and merged under Milestone 3 and are fully verifiable via closed issues and merged pull requests. My work primarily emphasized frontend quality, maintainability, scalability, and alignment with the platform’s non-functional requirements such as robustness, usability, and performance.
 
 ### Mehmet Batuhan Çok (Mobile)
+
 1. **Responsibilities:**
+During Milestone 3, I worked as a mobile application developer, focusing primarily on the implementation of the mobile badge system and ensuring alignment between backend changes and mobile-side functionality. My responsibilities included designing and implementing badge-related UI components, integrating backend badge APIs, handling localization, and reviewing mobile-related tasks to ensure smooth backend–mobile integration.
+
 2. **Main Contributions:**
+I fully implemented the badge system on the mobile application, enabling users to view, track, and earn badges based on their activities across the platform. This included creating reusable badge UI components, integrating backend badge endpoints, managing badge state centrally, and supporting animated feedback when new badges are earned. I also ensured full localization support (English, Turkish, and Arabic) and proper handling of loading and error states. In addition to development, I reviewed and validated tasks related to badge definition and mobile registration flow updates to maintain consistency with backend changes.
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - **Issue #478:** Implemented the complete mobile badge system, including UI components, animations, backend integration, and profile-level badge display.
+     - **Issue #502:** Reviewed and validated the updated mobile registration logic to ensure compatibility with backend register endpoint changes and correct profile data rendering.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - **Issue #495:** Reviewed and approved the definition of badge types, categories, earning criteria, and thresholds to ensure meaningful and achievable user rewards.
+
 4. **Pull Requests:**
-   - [PR #ID]: [Description] – [Conflict Resolution if applicable]
+   - **PR #513:** (Created & Merged) Implemented the full mobile badge system, including badge state management, UI components, localization support, backend API integration, and profile-to-badges navigation.
+
 5. **Additional Information:**
+Throughout Milestone 3, I collaborated closely with backend and mobile team members to ensure that badge-related features were correctly aligned across platforms. I actively participated in reviews to catch integration issues early and contributed to improving the overall user experience by ensuring visual consistency, smooth navigation, and reliable state handling within the mobile application.
+
 
 ### Sezer Çot (Backend)
 1. **Responsibilities:** During Milestone 3, I worked on the backend team, focusing primarily on the real-time notification system and refactoring parts of the registration and mentorship flows. I was responsible for implementing and validating backend features related to notification activities, while working closely with the mobile and frontend teams.
