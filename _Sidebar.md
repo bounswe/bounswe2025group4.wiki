@@ -217,6 +217,10 @@
 - [11-03-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9003%E2%80%90MehmetBatuhanCok)
 - [11-10-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9010%E2%80%90MehmetBatuhanCok)
 - [11-17-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9017%E2%80%90MehmetBatuhanCok)
+- [11-24-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/11%E2%80%9024%E2%80%90MehmetBatuhanCok)
+- [12-01-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9001%E2%80%90MehmetBatuhanCok)
+- [12-08-MehmetBatuhanCok](https://github.com/bounswe/bounswe2025group4/wiki/12%E2%80%9008%E2%80%90MehmetBatuhanCok)
+
 </details>
 
 <details>
