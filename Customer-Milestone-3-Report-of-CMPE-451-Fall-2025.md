@@ -389,6 +389,91 @@ https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-frontend/sr
 
 #### Mobile
 
+
+#### 1. Notification Bell
+**Description:**  
+The mobile notification bell provides users with real-time in-app notifications related to job applications, mentorship activities, forum interactions, badge achievements, and system updates. Notifications are fetched from the backend and stored persistently on the device. They are displayed in chronological order with clear visual indicators distinguishing read and unread items. Users can mark notifications as read individually, and the interface is optimized for small-screen interaction with consistent timestamp formatting.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/notifications/screens/notifications_screen.dart*
+
+**Screenshot:**  
+*[<img width="200" alt="screenshot preview" src="https://github.com/user-attachments/assets/68afa9ae-4f9f-4a40-908f-b3b862ea31f8" />](https://github.com/user-attachments/assets/68afa9ae-4f9f-4a40-908f-b3b862ea31f8)*
+
+---
+
+#### 2. User Profile Page
+**Description:**  
+The mobile user profile page displays essential user information, activity summaries, earned badges, and forum participation metrics in a compact and scroll-friendly layout. The page is fully integrated with backend services, replacing placeholder data with real-time user information. UI components were optimized for mobile usability, ensuring clear hierarchy and smooth navigation across profile sections.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/profile/screens/profile_page.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 1" src="https://github.com/user-attachments/assets/130e2563-6c14-400c-ab2a-242b6a75d070" />](https://github.com/user-attachments/assets/130e2563-6c14-400c-ab2a-242b6a75d070)
+
+---
+
+#### 3. Badges Overview Page
+**Description:**  
+This mobile page presents all available badges, including both earned and locked ones, using a visually engaging and touch-friendly layout. Badges are grouped by category or rarity, and each badge includes a short description and visual indicators of progress. The design encourages continued engagement by clearly showing achievement paths and progression.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/profile/screens/badges_page.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 2" src="https://github.com/user-attachments/assets/b10be7d2-7aca-4bf3-b065-5b49d2a85204" />](https://github.com/user-attachments/assets/b10be7d2-7aca-4bf3-b065-5b49d2a85204)
+
+---
+
+#### 4. Resume Review & Mentorship Page
+**Description:**  
+This page enables real-time mentorship interactions on mobile devices. Mentees can upload their resumes, which are displayed for mentors within the chat interface. Both parties can communicate in real time, and mentees can upload updated resume versions throughout the mentoring process. The mobile UI is optimized for document viewing and messaging, providing a seamless mentoring experience on smaller screens.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/mentorship/screens/direct_message_screen.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 3" src="https://github.com/user-attachments/assets/1628e19c-ac3c-4e91-a0d9-fb3890df0443" />](https://github.com/user-attachments/assets/1628e19c-ac3c-4e91-a0d9-fb3890df0443)
+
+---
+
+#### 5. Mentor Search & Discovery UI
+**Description:**  
+The mobile mentor discovery interface allows users to search and browse mentors based on criteria such as skills, experience, and availability. Search results update dynamically as filters are applied, ensuring fast and intuitive discovery. The UI prioritizes clarity and accessibility, making it easy for users to explore mentor profiles and initiate mentorship requests on mobile devices.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/mentorship/screens/mentorship_page.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 4" src="https://github.com/user-attachments/assets/302038d2-e5ef-4505-89d3-24f76907dce1" />](https://github.com/user-attachments/assets/302038d2-e5ef-4505-89d3-24f76907dce1)
+
+---
+
+#### 6. Networking Forum – Forum Home
+**Description:**  
+The mobile forum home page lists discussion threads along with associated tags, engagement metrics (such as comments and votes), and timestamps. The interface is connected to real backend data and optimized for mobile readability, with improved spacing, tag visibility, and smooth navigation between threads.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/forum/screens/forum_page.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 5" src="https://github.com/user-attachments/assets/c3630498-c23b-402f-a03c-cbdac25b5d3c" />](https://github.com/user-attachments/assets/c3630498-c23b-402f-a03c-cbdac25b5d3c)
+
+---
+
+#### 7. Networking Forum – Thread Detail View
+**Description:**  
+This page displays the full content of a forum thread along with its comments in a mobile-friendly layout. Users can like or dislike comments, edit or delete their own posts, and view moderation indicators when applicable. UI improvements focus on clear separation between posts and comments, responsive feedback for user actions, and comfortable reading on mobile screens.
+
+**Code Link:**  
+*https://github.com/bounswe/bounswe2025group4/blob/main/apps/jobboard-mobile/lib/features/forum/screens/thread_detail_screen.dart*
+
+**Screenshot:**  
+[<img width="200" alt="screenshot 6" src="https://github.com/user-attachments/assets/56693af1-5255-48ab-9a78-7ed65fb526cf" />](https://github.com/user-attachments/assets/56693af1-5255-48ab-9a78-7ed65fb526cf)
+
+---
+
 ### 4.4.2 UX & Accessibility Analysis
 
 #### 4.4.2.1 Accessibility & Inclusivity
